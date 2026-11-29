@@ -708,6 +708,8 @@
     "isHomeGame": false,
     "date": "Sat Nov 28 2026 12:00:00 GMT-0500",
     "espnGameId": 401858314,
+    "highlightsYouTubeVideoId": "QEsA-fMuHxo",
+    "headCoach": "Marcus Freeman",
     "coverage": ["ABC"],
     "opponentId": "SYR",
     "location": {
@@ -717,9 +719,56 @@
       "coordinates": [43.036062, -76.136434]
     },
     "records": {
-      "home": {"overall": "5-5", "home": "2-3", "away": "3-2", "neutral": "0-0"},
-      "away": {"overall": "9-1", "home": "5-0", "away": "2-1", "neutral": "2-0"}
+      "home": {"overall": "5-6", "home": "2-4", "away": "3-2", "neutral": "0-0"},
+      "away": {"overall": "10-1", "home": "5-0", "away": "3-1", "neutral": "2-0"}
     },
+    "stats": {
+      "away": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 520,
+        "passYards": 293,
+        "passCompletions": 17,
+        "passAttempts": 26,
+        "yardsPerPass": 11.3,
+        "interceptionsThrown": 1,
+        "rushYards": 227,
+        "rushAttempts": 33,
+        "yardsPerRush": 6.9,
+        "penalties": 6,
+        "penaltyYards": 58,
+        "possession": "26:56",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 3,
+        "totalYards": 357,
+        "passYards": 211,
+        "passCompletions": 12,
+        "passAttempts": 23,
+        "yardsPerPass": 9.2,
+        "interceptionsThrown": 3,
+        "rushYards": 146,
+        "rushAttempts": 46,
+        "yardsPerRush": 3.2,
+        "penalties": 1,
+        "penaltyYards": 15,
+        "possession": "33:04",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    },
+    "score": {"home": 17, "away": 52},
+    "linescore": {"home": [7, 3, 0, 7], "away": [21, 14, 14, 3]},
+    "result": "W",
     "rankings": {"away": {"ap": 3, "coaches": 3, "cfbPlayoff": 4}}
   }
 ]
