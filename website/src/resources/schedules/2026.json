@@ -770,5 +770,20 @@
     "linescore": {"home": [7, 3, 0, 7], "away": [21, 14, 14, 3]},
     "result": "W",
     "rankings": {"away": {"ap": 3, "coaches": 3, "cfbPlayoff": 4}}
+  },
+  {
+    "isBowlGame": true,
+    "isHomeGame": false,
+    "isNeutralSiteGame": true,
+    "date": "Fri Jan 01 2027 11:00:00 GMT-0600",
+    "nickname": "CFP Quarterfinal - Cotton Bowl",
+    "location": {
+      "city": "Arlington",
+      "state": "TX",
+      "stadium": "AT&T Stadium",
+      "coordinates": [32.747176, -97.094719]
+    },
+    "opponentId": "CFP",
+    "rankings": {"away": {"cfbPlayoff": 3}}
   }
 ]
