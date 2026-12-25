@@ -50,15 +50,23 @@
     />
     <meta name="twitter:image:src" content="https://notreda.me/social.png" />
 
-    <!-- Firebase / Google Analytics.  -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-GB2H4X9YPX"></script>
+    <!-- Firebase / Google Analytics. -->
     <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag() {
-        dataLayer.push(arguments);
+      if (['notreda.me', 'www.notreda.me'].includes(location.hostname)) {
+        const script = document.createElement('script');
+        script.async = true;
+        script.src = 'https://www.googletagmanager.com/gtag/js?id=G-EQ616F6B8Y';
+        document.head.appendChild(script);
+
+        window.dataLayer = window.dataLayer || [];
+        function gtag() {
+          window.dataLayer.push(arguments);
+        }
+        gtag('js', new Date());
+        gtag('config', 'G-EQ616F6B8Y', {
+          page_location: location.origin + location.pathname,
+        });
       }
-      gtag('js', new Date());
-      gtag('config', 'G-GB2H4X9YPX');
     </script>
   </head>
 
