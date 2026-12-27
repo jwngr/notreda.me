@@ -92,6 +92,12 @@ export interface GameInfo {
 
   readonly score?: GameScore;
   readonly linescore?: GameLinescore;
+  /** Public URLs or bibliographic citations for individual schedule fields. */
+  readonly sources?: {
+    readonly date?: readonly string[];
+    readonly score?: readonly string[];
+    readonly linescore?: readonly string[];
+  };
   readonly stats?: GameStats;
   readonly weather?: GameWeather;
   readonly records?: GameRecords;
