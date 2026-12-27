@@ -95,8 +95,8 @@ export const GameStatsRow: React.FC<{
   readonly statName: string;
   readonly awayTeam: Team;
   readonly homeTeam: Team;
-  readonly awayValue: string | number;
-  readonly homeValue: string | number;
+  readonly awayValue: string | number | undefined;
+  readonly homeValue: string | number | undefined;
   readonly isStatsGroupRow?: boolean;
   readonly reverseComparison?: boolean;
 }> = ({
@@ -111,7 +111,14 @@ export const GameStatsRow: React.FC<{
   let isAwayHighlighted;
   let isHomeHighlighted;
 
-  if (statName === 'Possession') {
+  if (
+    awayValue === undefined ||
+    homeValue === undefined ||
+    [awayValue, homeValue].some((value) => value.toString().includes('—'))
+  ) {
+    isAwayHighlighted = false;
+    isHomeHighlighted = false;
+  } else if (statName === 'Possession') {
     const awayTokens = awayValue.toString().split(':');
     const homeTokens = homeValue.toString().split(':');
 
@@ -186,14 +193,16 @@ export const GameStatsRow: React.FC<{
   );
   const isMiddle2 = useMediaQuery(`(max-width: ${STATS_SECTION_BREAKPOINTS[3]}px)`);
 
+  if (awayValue === undefined && homeValue === undefined) return null;
+
   return (
     <GameStatsRowWrapper>
       <StatName $isStatsGroupRow={isStatsGroupRow}>
         {isMiddle1 || isMiddle2 ? shortenedStatName : statName}
       </StatName>
 
-      <StatValue style={awayStyles}>{awayValue}</StatValue>
-      <StatValue style={homeStyles}>{homeValue}</StatValue>
+      <StatValue style={awayStyles}>{awayValue ?? '—'}</StatValue>
+      <StatValue style={homeStyles}>{homeValue ?? '—'}</StatValue>
     </GameStatsRowWrapper>
   );
 };

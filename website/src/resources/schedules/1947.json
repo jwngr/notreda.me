@@ -82,8 +82,98 @@
       ],
       "location": [
         "University of Notre Dame Archives, Army–Notre Dame series history, 1947 chapter, opening venue heading"
-      ]
-    }
+      ],
+      "stats": {
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 293, right page, Statistics table beneath the 27–7 linescore and officials"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 294, upper left page, continuation of the Statistics table above the closing series account"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 294, upper left page, continuation of the Statistics table above the closing series account"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 294, upper left page, continuation of the Statistics table above the closing series account"
+        ],
+        "firstDowns": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1947 game chapter, p. 293, Statistics table"
+        ],
+        "passYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1947 game chapter, p. 293, Statistics table"
+        ],
+        "passCompletions": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1947 game chapter, p. 293, Statistics table"
+        ],
+        "passAttempts": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1947 game chapter, p. 293, Statistics table"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "interceptionsThrown": 0,
+        "fumbles": 5,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "firstDowns": 22,
+        "passYards": 28,
+        "passCompletions": 4,
+        "passAttempts": 10
+      },
+      "away": {
+        "interceptionsThrown": 3,
+        "fumbles": 3,
+        "penalties": 2,
+        "penaltyYards": 30,
+        "firstDowns": 13,
+        "passYards": 40,
+        "passCompletions": 5,
+        "passAttempts": 14
+      }
+    },
+    "reportedStats": [
+      {
+        "label": "Own fumbles recovered",
+        "home": "4",
+        "away": "3",
+        "sources": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 294, upper left page, continuation of the Statistics table above the closing series account"
+        ]
+      },
+      {
+        "label": "Punts",
+        "home": "5",
+        "away": "8",
+        "sources": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 293, right page, Statistics table beneath the 27–7 linescore and officials"
+        ]
+      },
+      {
+        "label": "Average punt distance",
+        "home": "35",
+        "away": "35",
+        "sources": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 293, right page, Statistics table beneath the 27–7 linescore and officials"
+        ]
+      },
+      {
+        "label": "Punt return yards",
+        "home": "32",
+        "away": "4",
+        "sources": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 293, right page, Statistics table beneath the 27–7 linescore and officials"
+        ]
+      },
+      {
+        "label": "Rushing yards (as reported)",
+        "home": 361,
+        "away": 168,
+        "sources": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1947 game chapter, p. 293, Statistics table"
+        ]
+      }
+    ]
   },
   {
     "result": "W",

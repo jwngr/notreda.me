@@ -84,7 +84,48 @@
         "University of Notre Dame Archives, Army–Notre Dame series history, 1936 chapter, opening venue heading",
         "https://www.wikidata.org/wiki/Q675214",
         "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
-      ]
+      ],
+      "stats": {
+        "passYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "passCompletions": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "passAttempts": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ]
+      }
+    },
+    "reportedStats": [
+      {
+        "label": "Rushing first downs",
+        "home": 7,
+        "away": 4,
+        "sources": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ]
+      },
+      {
+        "label": "Passing first downs",
+        "home": 2,
+        "away": 5,
+        "sources": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ]
+      },
+      {
+        "label": "Rushing yards (as reported)",
+        "home": 157,
+        "away": 44,
+        "sources": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ]
+      }
+    ],
+    "stats": {
+      "home": {"passYards": 54, "passCompletions": 2, "passAttempts": 5},
+      "away": {"passYards": 105, "passCompletions": 9, "passAttempts": 16}
     }
   },
   {

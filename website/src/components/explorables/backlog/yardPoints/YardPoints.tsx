@@ -4,11 +4,25 @@ import TweetEmbed from 'react-tweet-embed';
 
 import {Schedules} from '../../../../lib/schedules';
 import {GameInfo, GameResult} from '../../../../models/games.models';
+import type {TeamStats} from '../../../../models/teams.models';
 import {Tooltip} from '../../../charts/Tooltip';
 import {Note} from '../../Note';
 import {Paragraph} from '../../Paragraph';
 
 import './YardPoints.css';
+
+const differentialFields = [
+  'rushYards',
+  'passYards',
+  'interceptionsThrown',
+  'fumblesLost',
+] as const;
+
+function hasDifferentialStats(
+  stats: Partial<TeamStats>
+): stats is Pick<TeamStats, (typeof differentialFields)[number]> {
+  return differentialFields.every((field) => stats[field] !== undefined);
+}
 
 interface YardPointsDatum {
   readonly year: number;
@@ -62,7 +76,13 @@ export class YardPoints extends Component<Record<string, never>, YardPointsState
 
       const currentData: (YardPointsDatum | undefined)[] = yearData.map(
         ({stats, score, opponentId, result, isHomeGame}: GameInfo) => {
-          if (typeof stats !== 'undefined' && result && score) {
+          if (
+            stats &&
+            result &&
+            score &&
+            hasDifferentialStats(stats.home) &&
+            hasDifferentialStats(stats.away)
+          ) {
             let rushYardsDifferential;
             let passYardsDifferential;
 

@@ -17,8 +17,15 @@ export enum GameResult {
 }
 
 export interface GameStats {
-  readonly away: TeamStats;
-  readonly home: TeamStats;
+  readonly away: Partial<TeamStats>;
+  readonly home: Partial<TeamStats>;
+}
+
+export interface ReportedTeamStat {
+  readonly label: string;
+  readonly away?: number | string;
+  readonly home?: number | string;
+  readonly sources: readonly string[];
 }
 
 export interface GameWeather {
@@ -95,12 +102,15 @@ export interface GameInfo {
   /** Public URLs or bibliographic citations for individual schedule fields. */
   readonly sources?: {
     readonly date?: readonly string[];
+    readonly headCoach?: readonly string[];
+    readonly stats?: Partial<Record<keyof TeamStats, readonly string[]>>;
     readonly location?: readonly string[];
     readonly score?: readonly string[];
     readonly linescore?: readonly string[];
     readonly weather?: {readonly temperature?: readonly string[]};
   };
   readonly stats?: GameStats;
+  readonly reportedStats?: readonly ReportedTeamStat[];
   readonly weather?: GameWeather;
   readonly records?: GameRecords;
   readonly rankings?: GameRankings;
