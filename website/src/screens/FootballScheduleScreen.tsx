@@ -8,6 +8,7 @@ import {Game} from '../components/Game';
 import {GameSummary} from '../components/gameSummary/GameSummary';
 import {NavMenu} from '../components/navMenu/NavMenu';
 import {useMediaQuery} from '../hooks/useMediaQuery';
+import {useAnalyticsAfterRender} from '../lib/analytics';
 import {LATEST_SEASON} from '../lib/constants';
 import {Schedules} from '../lib/schedules';
 import {getSelectedGameIndexFromUrlParam, getSelectedSeasonFromUrlParam} from '../lib/urls';
@@ -290,6 +291,8 @@ export const FootballScheduleScreen: React.FC = () => {
     };
     fetchGames();
   }, [selectedSeason]);
+
+  useAnalyticsAfterRender(seasonSchedule !== null);
 
   if (!seasonSchedule) return null;
 
