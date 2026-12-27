@@ -8,6 +8,33 @@
     ],
     "headers": [
       {
+        "regex": "^/(?:index\\.html|[0-9]{4}(?:/[0-9]+)?/?|explorables(?:/[^/.]+)?/?)?$",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache"
+          }
+        ]
+      },
+      {
+        "regex": "^/assets/[^/]+-[A-Za-z0-9_-]{8}\\.(?:js|css|png|webp|woff2?|svg)(?:\\.map)?$",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "/404.html",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-store"
+          }
+        ]
+      },
+      {
         "source": "/service-worker.js",
         "headers": [
           {
@@ -68,7 +95,7 @@
         "destination": "/ndMichigan2018Screenshot.png"
       },
       {
-        "source": "**",
+        "regex": "^/(?:[0-9]{4}(?:/[0-9]+)?/?|explorables(?:/[^/.]+)?/?)?$",
         "destination": "/index.html"
       }
     ]
