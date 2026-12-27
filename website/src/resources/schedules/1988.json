@@ -2,19 +2,29 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sun Sep 11, 1988 00:00:00 GMT-0400",
+    "date": "Sat Sep 10, 1988 20:15:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 17, "home": 19},
     "linescore": {"away": [0, 7, 7, 3], "home": [10, 3, 0, 6]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 13}, "away": {"ap": 9}},
-    "weather": {"icon": "clear-night", "temperature": 59},
+    "weather": {"icon": "clear-night", "temperature": 72},
     "sources": {
+      "date": [
+        "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=2",
+        "https://www.timeanddate.com/time/change/usa/south-bend?year=1988"
+      ],
       "linescore": [
         "https://archives.nd.edu/Football/Football-1988.pdf#page=26",
         "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=2"
-      ]
+      ],
+      "weather": {
+        "temperature": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+        ]
+      }
     }
   },
   {
