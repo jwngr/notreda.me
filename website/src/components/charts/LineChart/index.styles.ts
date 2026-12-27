@@ -1,7 +1,7 @@
 import {darken} from 'polished';
 import styled from 'styled-components';
 
-import backgroundImage from '../../../images/background.png';
+import backgroundImage from '../../../images/background.webp';
 
 export const LineChartWrapper = styled.div`
   position: relative;

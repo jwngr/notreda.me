@@ -2,7 +2,7 @@ import {darken, lighten} from 'polished';
 import React, {useState} from 'react';
 import styled from 'styled-components';
 
-import backgroundImage from '../../images/background.png';
+import backgroundImage from '../../images/background.webp';
 import {FlexColumn} from './Flex';
 
 const Wrapper = styled(FlexColumn).attrs({align: 'center'})`
