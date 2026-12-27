@@ -1,19 +1,12 @@
 import React from 'react';
 import styled from 'styled-components';
 
-import clearDayIcon from '../../images/weather/clear-day.svg?no-inline';
-import clearNightIcon from '../../images/weather/clear-night.svg?no-inline';
-import cloudyIcon from '../../images/weather/cloudy.svg?no-inline';
-import fogIcon from '../../images/weather/fog.svg?no-inline';
-import partlyCloudyDayIcon from '../../images/weather/partly-cloudy-day.svg?no-inline';
-import partlyCloudyNightIcon from '../../images/weather/partly-cloudy-night.svg?no-inline';
-import rainIcon from '../../images/weather/rain.svg?no-inline';
-import snowIcon from '../../images/weather/snow.svg?no-inline';
 import {formatGameLocationAsString, getGameLocation} from '../../lib/locations';
 import {GameInfo} from '../../models/games.models';
 import {CollegeGameDayBadge} from '../CollegeGameDayBadge';
 import {FlexColumn, FlexRow} from '../common/Flex';
 import {StatsSection} from '../common/StatsSection';
+import {WeatherIcon} from '../common/WeatherIcon';
 import {ShamrockSeriesBadge} from '../ShamrockSeriesBadge';
 
 const DetailShamrockSeriesBadge = styled.span`
@@ -45,12 +38,6 @@ const WeatherWrapper = styled(FlexColumn).attrs({align: 'center'})`
   margin-right: 16px;
 `;
 
-const WeatherIcon = styled.img`
-  /* Keep the original 24px line box and the glyphs that extend beyond it. */
-  height: 34.7227px;
-  margin-block: -5.36135px;
-`;
-
 const Temperature = styled.p`
   margin-top: 4px;
   font-size: 18px !important;
@@ -68,53 +55,6 @@ const StadiumLocationWrapper = styled(FlexColumn).attrs({
   text-align: center;
 `;
 
-const _getWeatherInfo = (
-  weatherIcon: string
-): {readonly icon: string; readonly text: string} | null => {
-  let icon;
-  let text;
-  // TODO: Introduce a proper `WeatherType` enum.
-  switch (weatherIcon) {
-    case 'clear-day':
-      icon = clearDayIcon;
-      text = 'Clear, day';
-      break;
-    case 'clear-night':
-      icon = clearNightIcon;
-      text = 'Clear, night';
-      break;
-    case 'partly-cloudy-day':
-      icon = partlyCloudyDayIcon;
-      text = 'Partly cloudy';
-      break;
-    case 'partly-cloudy-night':
-      icon = partlyCloudyNightIcon;
-      text = 'Partly cloudy';
-      break;
-    case 'cloudy':
-      icon = cloudyIcon;
-      text = 'Cloudy';
-      break;
-    case 'fog':
-      icon = fogIcon;
-      text = 'Fog';
-      break;
-    case 'rain':
-      icon = rainIcon;
-      text = 'Rain';
-      break;
-    case 'snow':
-      icon = snowIcon;
-      text = 'Snow';
-      break;
-    case 'unknown':
-    default:
-      return null;
-  }
-
-  return {icon, text};
-};
-
 export const Location: React.FC<{readonly game: GameInfo; readonly season: number}> = (props) => {
   const {game, season} = props;
 
@@ -128,16 +68,9 @@ export const Location: React.FC<{readonly game: GameInfo; readonly season: numbe
 
   let weatherContent: React.ReactNode | null = null;
   if (game.weather) {
-    const weatherInfo = _getWeatherInfo(game.weather.icon);
     weatherContent = (
       <WeatherWrapper>
-        {weatherInfo && (
-          <WeatherIcon
-            src={weatherInfo.icon}
-            alt={weatherInfo.text}
-            title={`Weather forecast at kickoff: ${weatherInfo.text}`}
-          />
-        )}
+        <WeatherIcon condition={game.weather.icon} />
         <Temperature>{game.weather.temperature}&deg;F</Temperature>
       </WeatherWrapper>
     );
