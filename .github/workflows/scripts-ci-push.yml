@@ -1,9 +1,25 @@
-name: Run scripts CI on push
+name: Run scripts CI
 
 on:
-  push:
+  pull_request:
     paths:
       - 'scripts/**'
+      - 'website/src/resources/schedules/**'
+      - 'website/src/resources/teams.json'
+      - 'website/src/lib/datetime.ts'
+      - 'website/src/models/**'
+      - '.node-version'
+      - '.prettierrc'
+      - '.github/workflows/scripts-ci-push.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/**'
+      - 'website/src/resources/schedules/**'
+      - 'website/src/resources/teams.json'
+      - 'website/src/lib/datetime.ts'
+      - 'website/src/models/**'
+      - '.node-version'
       - '.prettierrc'
       - '.github/workflows/scripts-ci-push.yml'
 
@@ -21,7 +37,12 @@ jobs:
         with:
           node-version-file: .node-version
       - name: Install dependencies
-        run: npm install
+        run: npm ci
+        working-directory: scripts
+        env:
+          PUPPETEER_SKIP_DOWNLOAD: 'true'
+      - name: Validate football schedules
+        run: npm run validate:schedules
         working-directory: scripts
       - name: Lint
         run: npm run lint
