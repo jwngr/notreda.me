@@ -11,17 +11,17 @@ import {Paragraph} from '../../Paragraph';
 
 import './YardPoints.css';
 
-const differentialFields = [
+const requiredChartFields = [
   'rushYards',
   'passYards',
   'interceptionsThrown',
   'fumblesLost',
 ] as const;
 
-function hasDifferentialStats(
+function hasStatsForChart(
   stats: Partial<TeamStats>
-): stats is Pick<TeamStats, (typeof differentialFields)[number]> {
-  return differentialFields.every((field) => stats[field] !== undefined);
+): stats is Pick<TeamStats, (typeof requiredChartFields)[number]> {
+  return requiredChartFields.every((field) => stats[field] !== undefined);
 }
 
 interface YardPointsDatum {
@@ -80,8 +80,8 @@ export class YardPoints extends Component<Record<string, never>, YardPointsState
             stats &&
             result &&
             score &&
-            hasDifferentialStats(stats.home) &&
-            hasDifferentialStats(stats.away)
+            hasStatsForChart(stats.home) &&
+            hasStatsForChart(stats.away)
           ) {
             let rushYardsDifferential;
             let passYardsDifferential;
