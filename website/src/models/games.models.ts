@@ -97,6 +97,7 @@ export interface GameInfo {
     readonly date?: readonly string[];
     readonly score?: readonly string[];
     readonly linescore?: readonly string[];
+    readonly weather?: {readonly temperature?: readonly string[]};
   };
   readonly stats?: GameStats;
   readonly weather?: GameWeather;
