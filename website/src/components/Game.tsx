@@ -127,15 +127,16 @@ export const Game: React.FC<{
     );
   } else {
     const time = format(gameDate, 'h:mm a');
+    const primaryNetwork = game.coverage?.[0];
 
     lastColumnContent = (
       <TelevisionCoverage>
         <p>{time}</p>
-        {game.coverage?.map((network) => (
-          <TelevisionNetworkLogo key={network} $network={network}>
-            <TVNetworkLogo network={network} />
+        {primaryNetwork && (
+          <TelevisionNetworkLogo $network={primaryNetwork}>
+            <TVNetworkLogo network={primaryNetwork} />
           </TelevisionNetworkLogo>
-        ))}
+        )}
       </TelevisionCoverage>
     );
   }

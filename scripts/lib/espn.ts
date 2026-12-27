@@ -51,10 +51,6 @@ const _getEspnRankingsUrl = (season: number, weekIndex: number): string => {
   return `https://www.espn.com/college-football/rankings/_/week/${weekIndex}/year/${season}/seasontype/2`;
 };
 
-const _getEspnTeamScheduleUrl = (season: number, espnTeamId: number): string => {
-  return `https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/${espnTeamId}/schedule?season=${season}&seasontype=2`;
-};
-
 const _getEspnGameSummaryUrl = (gameId: number): string => {
   return `https://site.api.espn.com/apis/site/v2/sports/football/college-football/summary?event=${gameId}`;
 };
@@ -110,6 +106,23 @@ const _getEspnApiJson = async <T>(url: string): Promise<T> => {
 };
 
 const _getCompetition = (event: EspnEvent): EspnCompetition | undefined => event.competitions?.[0];
+
+const _fetchTeamEvents = async (
+  season: number,
+  espnTeamId: number,
+  includePostseason: boolean
+): Promise<readonly EspnEvent[]> => {
+  // ESPN serves the regular season (2) and postseason (3) separately.
+  const seasonTypes = includePostseason ? [2, 3] : [2];
+  const schedules = await Promise.all(
+    seasonTypes.map((seasonType) =>
+      _getEspnApiJson<EspnScheduleResponse>(
+        `https://site.api.espn.com/apis/site/v2/sports/football/college-football/teams/${espnTeamId}/schedule?season=${season}&seasontype=${seasonType}`
+      )
+    )
+  );
+  return schedules.flatMap(({events}) => events);
+};
 
 const _getTeamEspnId = (teamId: TeamId): number => {
   const {espnId} = Teams.getById(teamId);
@@ -279,10 +292,11 @@ const _getPollRankingsForWeek = (
 /**
  * Returns a list of ESPN game IDs for the provided season.
  */
-export const fetchGameIdsForSeason = async (season: number): Promise<number[]> => {
-  const {events} = await _getEspnApiJson<EspnScheduleResponse>(
-    _getEspnTeamScheduleUrl(season, _getTeamEspnId(TeamId.ND))
-  );
+export const fetchGameIdsForSeason = async (
+  season: number,
+  includePostseason = false
+): Promise<number[]> => {
+  const events = await _fetchTeamEvents(season, _getTeamEspnId(TeamId.ND), includePostseason);
 
   return events.map(({id}) => {
     const gameId = Number(id);
@@ -415,38 +429,37 @@ export const fetchStatsForGame = async (
  */
 export const fetchTeamRecordUpThroughNotreDameGameForSeason = async (
   season: number,
-  teamId: TeamId
+  teamId: TeamId,
+  espnGameId: number,
+  includePostseason = false
 ): Promise<TeamRecords> => {
   const teamEspnId = _getTeamEspnId(teamId);
-  const {events} = await _getEspnApiJson<EspnScheduleResponse>(
-    _getEspnTeamScheduleUrl(season, teamEspnId)
-  );
+  const events = await _fetchTeamEvents(season, teamEspnId, includePostseason);
   const record = _emptyTeamRecord();
-  const notreDameEspnId = _getTeamEspnId(TeamId.ND);
 
   for (const event of events) {
     const competition = _getCompetition(event);
     if (!competition) continue;
 
     _addFinalGameToRecord(record, competition, teamEspnId);
-    if (competition.competitors.some(({id}) => id === String(notreDameEspnId))) {
-      break;
+    // The playoff game may be a rematch of a regular-season game.
+    if (event.id === String(espnGameId)) {
+      return _toTeamRecords(record);
     }
   }
 
-  return _toTeamRecords(record);
+  throw new Error(`Missing ESPN game ${espnGameId} on the ${season} ${teamId} schedule.`);
 };
 
 /**
  * Returns Notre Dame's records at each week of the provided season.
  */
 export const fetchNotreDameWeeklyRecordsForSeason = async (
-  season: number
+  season: number,
+  includePostseason = false
 ): Promise<readonly TeamRecords[]> => {
   const teamEspnId = _getTeamEspnId(TeamId.ND);
-  const {events} = await _getEspnApiJson<EspnScheduleResponse>(
-    _getEspnTeamScheduleUrl(season, teamEspnId)
-  );
+  const events = await _fetchTeamEvents(season, teamEspnId, includePostseason);
   const record = _emptyTeamRecord();
 
   return events.map((event) => {

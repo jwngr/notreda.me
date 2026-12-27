@@ -72,7 +72,6 @@ export enum TeamId {
   CARL = 'CARL',
   CASE = 'CASE',
   CB = 'CB',
-  CFP = 'CFP',
   CHI = 'CHI',
   CINCY = 'CINCY',
   CLEM = 'CLEM',
