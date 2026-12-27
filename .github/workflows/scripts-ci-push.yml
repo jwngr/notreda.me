@@ -51,3 +51,6 @@ jobs:
           OPEN_WEATHER_API_KEY: ${{ secrets.OPEN_WEATHER_API_KEY }}
           SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
           IS_SENTRY_ENABLED: ${{ secrets.IS_SENTRY_ENABLED }}
+      - name: Test the schedule updater
+        run: node --import tsx --test ndSchedules/update.test.ts
+        working-directory: scripts

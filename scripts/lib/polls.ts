@@ -1,10 +1,11 @@
-import fs from 'fs';
+import fs from 'fs/promises';
 import path from 'path';
 import {fileURLToPath} from 'url';
 
 import type {Cheerio, CheerioAPI} from 'cheerio';
 import type {Element} from 'domhandler';
 import _ from 'lodash';
+import prettier from 'prettier';
 
 import {GameInfo} from '../../website/src/models/games.models';
 import {
@@ -52,10 +53,10 @@ function parseWikipediaWeeklyPolls(
 
   // Parse the header row. Ignore the first and last columns, which are just week numbers.
   const weeklyHeaderCells = tableRows.eq(0).find('th').slice(1, -1);
-  weeklyHeaderCells.each((_, cell) => {
+  weeklyHeaderCells.each((weekIndex, cell) => {
     const cellText = $(cell).text().trim();
     if (cellText.startsWith('Preseason')) {
-      weeklyRankings.push({date: 'Preseason', teams: {}});
+      weeklyRankings[weekIndex] = {date: 'Preseason', teams: {}};
     } else {
       const dateText = cellText
         .replace(/Week \d+/, '')
@@ -70,7 +71,7 @@ function parseWikipediaWeeklyPolls(
       // Ignore future polls.
       const isInFuture = date.getTime() > Date.now();
       if (isInFuture) return;
-      weeklyRankings.push({date: date.toISOString().split('T')[0], teams: {}});
+      weeklyRankings[weekIndex] = {date: date.toISOString().split('T')[0], teams: {}};
     }
   });
 
@@ -85,7 +86,8 @@ function parseWikipediaWeeklyPolls(
       .find('td')
       .each((weekIndex, cell) => {
         const cellText = $(cell).text().trim();
-        if (!cellText) return;
+        // Keep the original column index even if a header was undated or in the future.
+        if (!cellText || !weeklyRankings[weekIndex]) return;
 
         weeklyTieCounters[weekIndex] = weeklyTieCounters[weekIndex] ?? 0;
         currentWeeklyRankings[weekIndex] = currentWeeklyRankings[weekIndex] ?? 0;
@@ -219,7 +221,7 @@ export class Polls {
     return pollRankings;
   }
 
-  static updateForSeason = ({
+  static updateForSeason = async ({
     season,
     seasonPollsData,
     seasonScheduleData,
@@ -227,11 +229,10 @@ export class Polls {
     readonly season: number;
     readonly seasonPollsData: SeasonAllPollRankings;
     readonly seasonScheduleData: readonly GameInfo[];
-  }): void => {
-    fs.writeFileSync(
-      `${POLLS_DATA_DIRECTORY}/${season}.json`,
-      JSON.stringify(seasonPollsData, null, 2)
-    );
+  }): Promise<void> => {
+    if (!seasonPollsData.ap.length || !seasonPollsData.coaches.length) {
+      throw new Error(`Missing AP or Coaches poll for ${season}.`);
+    }
 
     // Copy the updated poll rankings into the ND season schedule data.
     seasonScheduleData.forEach((game) => {
@@ -276,12 +277,20 @@ export class Polls {
         }
       }
     });
+
+    const filePath = path.join(POLLS_DATA_DIRECTORY, `${season}.json`);
+    const config = await prettier.resolveConfig(filePath);
+    const formattedData = await prettier.format(JSON.stringify(seasonPollsData), {
+      ...config,
+      parser: 'json',
+    });
+    await fs.writeFile(filePath, formattedData);
   };
 
   static updateForCurrentSeason(
     seasonPollsData: SeasonAllPollRankings,
     seasonScheduleData: readonly GameInfo[]
-  ): void {
+  ): Promise<void> {
     return this.updateForSeason({season: CURRENT_SEASON, seasonPollsData, seasonScheduleData});
   }
 }

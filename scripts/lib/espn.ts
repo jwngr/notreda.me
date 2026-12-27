@@ -290,24 +290,6 @@ const _getPollRankingsForWeek = (
 };
 
 /**
- * Returns a list of ESPN game IDs for the provided season.
- */
-export const fetchGameIdsForSeason = async (
-  season: number,
-  includePostseason = false
-): Promise<number[]> => {
-  const events = await _fetchTeamEvents(season, _getTeamEspnId(TeamId.ND), includePostseason);
-
-  return events.map(({id}) => {
-    const gameId = Number(id);
-    if (!Number.isInteger(gameId)) {
-      throw new Error(`ESPN returned an invalid game ID: ${id}`);
-    }
-    return gameId;
-  });
-};
-
-/**
  * Returns a list of game stats and line scores from ESPN for the provided game.
  */
 export const fetchStatsForGame = async (
@@ -451,21 +433,23 @@ export const fetchTeamRecordUpThroughNotreDameGameForSeason = async (
   throw new Error(`Missing ESPN game ${espnGameId} on the ${season} ${teamId} schedule.`);
 };
 
-/**
- * Returns Notre Dame's records at each week of the provided season.
- */
-export const fetchNotreDameWeeklyRecordsForSeason = async (
+/** Keep IDs and cumulative records from the same ESPN snapshot. */
+export const fetchNotreDameScheduleForSeason = async (
   season: number,
   includePostseason = false
-): Promise<readonly TeamRecords[]> => {
+): Promise<readonly {espnGameId: number; records: TeamRecords}[]> => {
   const teamEspnId = _getTeamEspnId(TeamId.ND);
   const events = await _fetchTeamEvents(season, teamEspnId, includePostseason);
   const record = _emptyTeamRecord();
 
   return events.map((event) => {
+    const espnGameId = Number(event.id);
     const competition = _getCompetition(event);
-    if (competition) _addFinalGameToRecord(record, competition, teamEspnId);
-    return _toTeamRecords(record);
+    if (!Number.isSafeInteger(espnGameId) || espnGameId <= 0 || !competition) {
+      throw new Error(`Invalid ESPN event: ${event.id}`);
+    }
+    _addFinalGameToRecord(record, competition, teamEspnId);
+    return {espnGameId, records: _toTeamRecords(record)};
   });
 };
 

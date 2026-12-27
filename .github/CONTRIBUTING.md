@@ -63,6 +63,21 @@ $ cd scripts/
 $ npm run build
 ```
 
+## Refresh Notre Dame football data locally
+
+Use the Node version pinned in `.node-version`. From the repository root, run:
+
+```bash
+cd scripts
+PUPPETEER_SKIP_DOWNLOAD=true npm ci
+npm run update:schedules && npm run validate:schedules
+```
+
+Review changes under `data/polls` and `website/src/resources/schedules`. Verify new opponents,
+kickoff times, TV coverage, venues, and highlights separately. Revalidate after manual edits.
+
+From `scripts`, `npm run audit:schedules` reports future schedule discrepancies for manual review.
+
 ## Repo organization
 
 Here are some highlights of the directory structure and notable source files:
