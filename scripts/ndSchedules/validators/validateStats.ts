@@ -41,35 +41,13 @@ function hasModernTeamStats(team: Partial<TeamStats>): team is TeamStats {
 }
 
 export function validateStats(
-  {stats, reportedStats, isGameOver, isLatestGameCompletedGame, season}: ExtendedGameInfo,
+  {stats, isGameOver, isLatestGameCompletedGame, season}: ExtendedGameInfo,
   assert: AssertFn,
   ignoredAssert: IgnoredAssertFn
 ): void {
   const wrappedAssert = (statement: boolean, message: string) => {
     assert(statement, message, {stats, isGameOver, isLatestGameCompletedGame});
   };
-
-  if (reportedStats !== undefined) {
-    wrappedAssert(isGameOver, 'Only completed games can have reported team stats.');
-    const labels = new Set<string>();
-    for (const {label, home, away, sources} of reportedStats) {
-      wrappedAssert(
-        isNonEmptyString(label) && !labels.has(label),
-        'Reported team stat labels must be unique.'
-      );
-      labels.add(label);
-      wrappedAssert(
-        (home === undefined || isNumber(home) || isNonEmptyString(home)) &&
-          (away === undefined || isNumber(away) || isNonEmptyString(away)) &&
-          (home !== undefined || away !== undefined),
-        `Reported team stat "${label}" needs a value for at least one team.`
-      );
-      wrappedAssert(
-        sources.length > 0 && sources.every(isNonEmptyString),
-        `Reported team stat "${label}" needs a citation.`
-      );
-    }
-  }
 
   if (isGameOver) {
     // Completed game.

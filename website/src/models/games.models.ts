@@ -21,13 +21,6 @@ export interface GameStats {
   readonly home: Partial<TeamStats>;
 }
 
-export interface ReportedTeamStat {
-  readonly label: string;
-  readonly away?: number | string;
-  readonly home?: number | string;
-  readonly sources: readonly string[];
-}
-
 export interface GameWeather {
   readonly icon: WeatherIcon;
   readonly temperature: number;
@@ -110,7 +103,6 @@ export interface GameInfo {
     readonly weather?: {readonly temperature?: readonly string[]};
   };
   readonly stats?: GameStats;
-  readonly reportedStats?: readonly ReportedTeamStat[];
   readonly weather?: GameWeather;
   readonly records?: GameRecords;
   readonly rankings?: GameRankings;

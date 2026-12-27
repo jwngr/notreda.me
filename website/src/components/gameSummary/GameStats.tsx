@@ -4,7 +4,7 @@ import styled from 'styled-components';
 
 import {DEFAULT_TEAM_COLOR} from '../../lib/constants';
 import {Teams} from '../../lib/teams';
-import {GameStats, ReportedTeamStat} from '../../models/games.models';
+import {GameStats} from '../../models/games.models';
 import {TeamId, TeamStats} from '../../models/teams.models';
 import {FlexRow} from '../common/Flex';
 import {GameStatsRow} from './GameStatsRow';
@@ -84,36 +84,6 @@ const GameStatsHeaderSpacer = styled.div`
   }
 `;
 
-const ExtraStats = styled.details`
-  border-top: solid 3px ({theme}) => theme.colors.black;
-  padding: 8px;
-  font:
-    14px 'Inter',
-    sans-serif;
-
-  summary {
-    cursor: pointer;
-    font-weight: bold;
-  }
-
-  table {
-    width: 100%;
-    border-collapse: collapse;
-    margin-top: 8px;
-  }
-
-  td,
-  th {
-    padding: 5px;
-    text-align: center;
-  }
-
-  th[scope='row'] {
-    text-align: left;
-    font-weight: normal;
-  }
-`;
-
 type TeamStatValues = Partial<TeamStats>;
 type StatValue = number | string | undefined;
 
@@ -168,16 +138,14 @@ const baseRows = (needsPrintedYardage: boolean): readonly StatRow[] => [
 export const CompletedGameStats: React.FC<{
   readonly stats: GameStats | null;
   readonly season: number;
-  readonly reportedStats: readonly ReportedTeamStat[];
   readonly homeTeamId: TeamId;
   readonly awayTeamId: TeamId;
-}> = ({stats, season, reportedStats, homeTeamId, awayTeamId}) => {
+}> = ({stats, season, homeTeamId, awayTeamId}) => {
   const homeTeam = Teams.getTeam(homeTeamId);
   const awayTeam = Teams.getTeam(awayTeamId);
 
-  if (!stats && reportedStats.length === 0) return null;
-  const away = stats?.away ?? {};
-  const home = stats?.home ?? {};
+  if (!stats) return null;
+  const {away, home} = stats;
 
   const homeTeamColorStyles = {backgroundColor: homeTeam.color || DEFAULT_TEAM_COLOR};
 
@@ -237,30 +205,6 @@ export const CompletedGameStats: React.FC<{
           homeValue={value(home)}
         />
       ))}
-
-      {reportedStats.length > 0 && (
-        <ExtraStats>
-          <summary>More team stats</summary>
-          <table aria-label="More team stats">
-            <thead>
-              <tr>
-                <th scope="col">Stat</th>
-                <th scope="col">{awayTeamHeaderText}</th>
-                <th scope="col">{homeTeamHeaderText}</th>
-              </tr>
-            </thead>
-            <tbody>
-              {reportedStats.map(({label, away, home}) => (
-                <tr key={label}>
-                  <th scope="row">{label}</th>
-                  <td>{away ?? '—'}</td>
-                  <td>{home ?? '—'}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </ExtraStats>
-      )}
     </GameStatsWrapper>
   );
 };

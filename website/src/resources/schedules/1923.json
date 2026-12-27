@@ -63,17 +63,7 @@
     "stats": {
       "home": {"firstDowns": 13, "passYards": 89, "passCompletions": 4, "passAttempts": 6},
       "away": {"firstDowns": 2, "passYards": 0, "passCompletions": 0, "passAttempts": 11}
-    },
-    "reportedStats": [
-      {
-        "label": "Rushing yards (as reported)",
-        "home": 165,
-        "away": 49,
-        "sources": [
-          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1923 game chapter, p. 83, Statistics table"
-        ]
-      }
-    ]
+    }
   },
   {
     "result": "W",
@@ -108,24 +98,6 @@
         ]
       }
     },
-    "reportedStats": [
-      {
-        "label": "Rushing yards (end runs reported separately)",
-        "away": 241,
-        "home": 54,
-        "sources": [
-          "University of Notre Dame Archives, Dan Daniel, ‘Princeton Eleven Meets Waterloo,’ New York Herald, Princeton, Oct. 20, 1923, ‘Figures Showing How Hoosiers Beat Tigers’"
-        ]
-      },
-      {
-        "label": "Yards gained by end running",
-        "away": 155,
-        "home": 8,
-        "sources": [
-          "University of Notre Dame Archives, Dan Daniel, ‘Princeton Eleven Meets Waterloo,’ New York Herald, Princeton, Oct. 20, 1923, ‘Figures Showing How Hoosiers Beat Tigers’"
-        ]
-      }
-    ],
     "stats": {
       "home": {"passYards": 39, "totalYards": 101, "passCompletions": 5, "passAttempts": 21},
       "away": {"passYards": 66, "totalYards": 462, "passCompletions": 4, "passAttempts": 8}
