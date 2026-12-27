@@ -41,6 +41,9 @@ jobs:
         working-directory: scripts
         env:
           PUPPETEER_SKIP_DOWNLOAD: 'true'
+      - name: Validate football schedules
+        run: npm run validate:schedules
+        working-directory: scripts
       - name: Lint
         run: npm run lint
         working-directory: scripts
@@ -48,6 +51,3 @@ jobs:
           OPEN_WEATHER_API_KEY: ${{ secrets.OPEN_WEATHER_API_KEY }}
           SENTRY_DSN: ${{ secrets.SENTRY_DSN }}
           IS_SENTRY_ENABLED: ${{ secrets.IS_SENTRY_ENABLED }}
-      - name: Validate football schedules
-        run: npm run validate:schedules
-        working-directory: scripts
