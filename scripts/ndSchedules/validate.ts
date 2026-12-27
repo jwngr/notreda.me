@@ -44,6 +44,10 @@ async function main() {
   for (const season of ALL_SEASONS) {
     const seasonScheduleData = await NDSchedules.getForSeason(season);
 
+    if (season <= CURRENT_SEASON && seasonScheduleData.length === 0) {
+      throw new Error(`Missing or empty schedule for ${season}.`);
+    }
+
     let nextUnplayedGameWeekIndex: number | null = null;
     let latestCompletedGameWeekIndex: number | null = null;
     if (season === CURRENT_SEASON) {
