@@ -1,7 +1,15 @@
 import {createRootRoute, createRoute, createRouter, Outlet} from '@tanstack/react-router';
 import {lazy, Suspense} from 'react';
 
+import {Schedules} from './lib/schedules';
+import {getSelectedSeasonFromUrlParam} from './lib/urls';
+
 const rootRoute = createRootRoute({component: () => <Outlet />});
+
+function preloadSchedule(selectedYear?: string): void {
+  // Start the season import while the schedule screen loads.
+  void Schedules.getForSeason(getSelectedSeasonFromUrlParam(selectedYear));
+}
 
 const AsyncFootballScheduleScreen = lazy(() =>
   import('./screens/FootballScheduleScreen').then((module) => ({
@@ -16,6 +24,7 @@ const AsyncExplorablesScreen = lazy(() =>
 const indexRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/',
+  loader: () => preloadSchedule(),
   component: () => (
     <Suspense fallback={null}>
       <AsyncFootballScheduleScreen />
@@ -26,6 +35,7 @@ const indexRoute = createRoute({
 const yearRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/$selectedYear',
+  loader: ({params}) => preloadSchedule(params.selectedYear),
   component: () => (
     <Suspense fallback={null}>
       <AsyncFootballScheduleScreen />
@@ -36,6 +46,7 @@ const yearRoute = createRoute({
 const yearGameRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/$selectedYear/$selectedGameIndex',
+  loader: ({params}) => preloadSchedule(params.selectedYear),
   component: () => (
     <Suspense fallback={null}>
       <AsyncFootballScheduleScreen />
