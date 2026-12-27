@@ -244,25 +244,6 @@ export const ScoreTotals = styled.div<ScoreTotalsProps>`
 export const TelevisionCoverage = styled(FlexRow).attrs({justify: 'center'})`
   min-width: 120px;
 
-  /* Keep larger simulcasts within the schedule column. */
-  &:has(> span:nth-of-type(3)) {
-    flex-wrap: wrap;
-    gap: 2px 6px;
-
-    p {
-      width: 100%;
-      text-align: center;
-    }
-
-    span {
-      margin-left: 0;
-    }
-
-    img {
-      max-height: 20px;
-    }
-  }
-
   p {
     width: auto;
     font-size: 16px;

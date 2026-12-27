@@ -184,30 +184,25 @@ export const GameCoverage: React.FC<{readonly game: GameInfo; readonly season: n
         </ChannelLogos>
       );
     } else if (game.coverage && game.coverage.length > 0) {
-      // Otherwise, display the TV channel icons.
-      const networks = game.coverage;
-
-      const channelLogo = (
+      tvCoverageContent = (
         <ChannelLogos>
-          {networks.map((network, index) => (
-            <ChannelLogo key={`${network}-${index}`} $network={network}>
-              <TVNetworkLogo network={network} />
-            </ChannelLogo>
-          ))}
+          {game.coverage.map((network) => {
+            const channelUrl = isGameOver ? null : getTvChannelUrl(network);
+            const logo = <TVNetworkLogo network={network} />;
+            return (
+              <ChannelLogo key={network} $network={network}>
+                {channelUrl ? (
+                  <a href={channelUrl} target="_blank" rel="noopener noreferrer">
+                    {logo}
+                  </a>
+                ) : (
+                  logo
+                )}
+              </ChannelLogo>
+            );
+          })}
         </ChannelLogos>
       );
-
-      // For future games, link to the primary network's streaming site
-      const primaryNetwork = networks[0];
-      const channelUrl = getTvChannelUrl(primaryNetwork);
-      tvCoverageContent =
-        isGameOver || !channelUrl ? (
-          channelLogo
-        ) : (
-          <a href={channelUrl} target="_blank" rel="noopener noreferrer">
-            {channelLogo}
-          </a>
-        );
     }
 
     // TODO(feature): Add tooltip with game time info in both the user's local timezone and the
