@@ -2,7 +2,6 @@ import {createRoot} from 'react-dom/client';
 
 import {App} from './components/App';
 
-import './weather-icons.min.css';
 import './index.css';
 import '@fontsource/bungee';
 import '@fontsource/inter';

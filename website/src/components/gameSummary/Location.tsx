@@ -1,6 +1,14 @@
 import React from 'react';
 import styled from 'styled-components';
 
+import clearDayIcon from '../../images/weather/clear-day.svg?no-inline';
+import clearNightIcon from '../../images/weather/clear-night.svg?no-inline';
+import cloudyIcon from '../../images/weather/cloudy.svg?no-inline';
+import fogIcon from '../../images/weather/fog.svg?no-inline';
+import partlyCloudyDayIcon from '../../images/weather/partly-cloudy-day.svg?no-inline';
+import partlyCloudyNightIcon from '../../images/weather/partly-cloudy-night.svg?no-inline';
+import rainIcon from '../../images/weather/rain.svg?no-inline';
+import snowIcon from '../../images/weather/snow.svg?no-inline';
 import {formatGameLocationAsString, getGameLocation} from '../../lib/locations';
 import {GameInfo} from '../../models/games.models';
 import {CollegeGameDayBadge} from '../CollegeGameDayBadge';
@@ -37,16 +45,13 @@ const WeatherWrapper = styled(FlexColumn).attrs({align: 'center'})`
   margin-right: 16px;
 `;
 
-const WeatherIcon = styled.i`
-  font-size: 24px;
+const WeatherIcon = styled.img`
+  /* Keep the original 24px line box and the glyphs that extend beyond it. */
+  height: 34.7227px;
+  margin-block: -5.36135px;
 `;
 
-interface TemperatureProps {
-  readonly $isWeatherIconPresent: boolean;
-}
-
-const Temperature = styled.p<TemperatureProps>`
-  /* margin-left: ${({$isWeatherIconPresent}) => ($isWeatherIconPresent ? '8px' : 0)}; */
+const Temperature = styled.p`
   margin-top: 4px;
   font-size: 18px !important;
   font-family: 'Inter', serif;
@@ -71,35 +76,35 @@ const _getWeatherInfo = (
   // TODO: Introduce a proper `WeatherType` enum.
   switch (weatherIcon) {
     case 'clear-day':
-      icon = 'wi-day-sunny';
+      icon = clearDayIcon;
       text = 'Clear, day';
       break;
     case 'clear-night':
-      icon = 'wi-night-clear';
+      icon = clearNightIcon;
       text = 'Clear, night';
       break;
     case 'partly-cloudy-day':
-      icon = 'wi-day-cloudy';
-      text = 'Clear, night';
+      icon = partlyCloudyDayIcon;
+      text = 'Partly cloudy';
       break;
     case 'partly-cloudy-night':
-      icon = 'wi-night-cloudy';
+      icon = partlyCloudyNightIcon;
       text = 'Partly cloudy';
       break;
     case 'cloudy':
-      icon = 'wi-cloudy';
+      icon = cloudyIcon;
       text = 'Cloudy';
       break;
     case 'fog':
-      icon = 'wi-fog';
+      icon = fogIcon;
       text = 'Fog';
       break;
     case 'rain':
-      icon = 'wi-rain';
+      icon = rainIcon;
       text = 'Rain';
       break;
     case 'snow':
-      icon = 'wi-snow';
+      icon = snowIcon;
       text = 'Snow';
       break;
     case 'unknown':
@@ -128,13 +133,12 @@ export const Location: React.FC<{readonly game: GameInfo; readonly season: numbe
       <WeatherWrapper>
         {weatherInfo && (
           <WeatherIcon
-            className={`wi ${weatherInfo.icon}`}
+            src={weatherInfo.icon}
+            alt={weatherInfo.text}
             title={`Weather forecast at kickoff: ${weatherInfo.text}`}
           />
         )}
-        <Temperature $isWeatherIconPresent={!!weatherInfo}>
-          {game.weather.temperature}&deg;F
-        </Temperature>
+        <Temperature>{game.weather.temperature}&deg;F</Temperature>
       </WeatherWrapper>
     );
   }
