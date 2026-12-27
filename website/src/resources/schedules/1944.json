@@ -76,12 +76,28 @@
     "result": "L",
     "isHomeGame": true,
     "date": "11/11/1944",
+    "location": {
+      "city": "New York",
+      "state": "NY",
+      "stadium": "Yankee Stadium",
+      "coordinates": [40.82694, -73.92806]
+    },
     "opponentId": "ARMY",
     "score": {"away": 59, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [20, 13, 13, 13], "home": [0, 0, 0, 0]},
     "headCoach": "Edward McKeever",
     "rankings": {"home": {"ap": 5}, "away": {"ap": 1}},
-    "weather": {"temperature": 53, "icon": "unknown"}
+    "weather": {"temperature": 53, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1944 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1944 chapter, opening venue heading",
+        "https://www.wikidata.org/wiki/Q675214",
+        "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
+      ]
+    }
   },
   {
     "result": "W",

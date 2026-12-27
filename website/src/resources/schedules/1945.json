@@ -75,12 +75,28 @@
     "result": "L",
     "isHomeGame": true,
     "date": "11/10/1945",
+    "location": {
+      "city": "New York",
+      "state": "NY",
+      "stadium": "Yankee Stadium",
+      "coordinates": [40.82694, -73.92806]
+    },
     "opponentId": "ARMY",
     "score": {"away": 48, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 14, 14, 13], "home": [0, 0, 0, 0]},
     "headCoach": "Hugh Devore",
     "rankings": {"home": {"ap": 2}, "away": {"ap": 1}},
-    "weather": {"temperature": 60, "icon": "unknown"}
+    "weather": {"temperature": 60, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1945 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1945 chapter, opening venue heading",
+        "https://www.wikidata.org/wiki/Q675214",
+        "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
+      ]
+    }
   },
   {
     "result": "W",

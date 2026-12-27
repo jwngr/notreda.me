@@ -85,7 +85,7 @@ export interface GameInfo {
   /** The YouTube video ID for the game highlights. */
   readonly highlightsYouTubeVideoId?: string;
 
-  /** Stadium location information. Optional for Notre Dame home games (computed at runtime). */
+  /** An explicit venue overrides the usual home stadium for that season. */
   readonly location?: GameLocation | 'TBD';
 
   readonly numOvertimes?: number;
@@ -95,6 +95,7 @@ export interface GameInfo {
   /** Public URLs or bibliographic citations for individual schedule fields. */
   readonly sources?: {
     readonly date?: readonly string[];
+    readonly location?: readonly string[];
     readonly score?: readonly string[];
     readonly linescore?: readonly string[];
     readonly weather?: {readonly temperature?: readonly string[]};

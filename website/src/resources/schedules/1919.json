@@ -29,8 +29,13 @@
     },
     "opponentId": "NEB",
     "score": {"away": 14, "home": 9},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [7, 0, 7, 0], "home": [0, 6, 0, 3]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, 1919 Nebraska game, “Cornhuskers Bow to Notre Dame, 14 to 9,” score by periods"
+      ]
+    }
   },
   {
     "result": "W",
@@ -45,10 +50,25 @@
     "result": "W",
     "isHomeGame": true,
     "date": "11/01/1919",
+    "location": {
+      "city": "Indianapolis",
+      "state": "IN",
+      "stadium": "Washington Park",
+      "coordinates": [39.76694, -86.18167]
+    },
     "opponentId": "IND",
     "score": {"away": 3, "home": 16},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 3], "home": [0, 9, 7, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, John W. Head, 1919 Indiana game, lineup and summary, score by periods"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Notre Dame Record, 1919, p. 4, Indiana game report",
+        "https://en.wikipedia.org/wiki/Washington_Park_(Indianapolis)"
+      ]
+    }
   },
   {
     "result": "W",
@@ -62,8 +82,13 @@
     },
     "opponentId": "ARMY",
     "score": {"away": 12, "home": 9},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 6, 6, 0], "home": [6, 3, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1919 chapter, box score by quarter"
+      ]
+    }
   },
   {
     "result": "W",

@@ -78,10 +78,26 @@
     "result": "W",
     "isHomeGame": true,
     "date": "11/24/1934",
+    "location": {
+      "city": "New York",
+      "state": "NY",
+      "stadium": "Yankee Stadium",
+      "coordinates": [40.82694, -73.92806]
+    },
     "opponentId": "ARMY",
     "score": {"away": 6, "home": 12},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 6, 0, 0], "home": [6, 0, 0, 6]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1934 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1934 chapter, opening venue heading",
+        "https://www.wikidata.org/wiki/Q675214",
+        "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
+      ]
+    }
   },
   {
     "result": "W",

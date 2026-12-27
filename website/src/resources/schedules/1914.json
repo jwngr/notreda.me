@@ -62,8 +62,13 @@
     },
     "opponentId": "ARMY",
     "score": {"away": 7, "home": 20},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 7, 0], "home": [7, 7, 0, 6]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1914 chapter, box score by quarter"
+      ]
+    }
   },
   {
     "result": "W",

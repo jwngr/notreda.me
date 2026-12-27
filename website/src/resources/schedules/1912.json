@@ -54,11 +54,21 @@
     "result": "W",
     "isHomeGame": false,
     "date": "11/09/1912",
-    "location": {"city": "St. Louis", "state": "MO", "coordinates": [38.63028, -90.20031]},
+    "location": {
+      "city": "St. Louis",
+      "state": "MO",
+      "stadium": "Sportsman’s Park",
+      "coordinates": [38.63028, -90.20031]
+    },
     "opponentId": "SLU",
     "score": {"away": 47, "home": 7},
     "linescore": {"away": [], "home": []},
-    "headCoach": "John L. Marks"
+    "headCoach": "John L. Marks",
+    "sources": {
+      "location": [
+        "University of Notre Dame Archives, 1912 St. Louis game, “South Bend Hoosiers Beat Blue and White Aggregation,” opening paragraph"
+      ]
+    }
   },
   {
     "result": "W",

@@ -93,10 +93,25 @@
     "result": "W",
     "isHomeGame": true,
     "date": "11/29/1930",
+    "location": {
+      "city": "Chicago",
+      "state": "IL",
+      "stadium": "Soldier Field",
+      "coordinates": [41.862105, -87.616721]
+    },
     "opponentId": "ARMY",
     "score": {"away": 6, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 6], "home": [0, 0, 0, 7]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1930 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1930 chapter, opening venue heading",
+        "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
+      ]
+    }
   },
   {
     "result": "W",

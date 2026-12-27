@@ -8,15 +8,6 @@ const NOTRE_DAME_STADIUM_LOCATION: GameLocation = {
   coordinates: [41.698399, -86.233917],
 };
 
-const GREEN_STOCKING_BALL_PARK_DATE = new Date('04/20/1888');
-
-const GREEN_STOCKING_BALL_PARK_LOCATION: GameLocation = {
-  city: 'Notre Dame',
-  state: 'IN',
-  stadium: 'Green Stocking Ball Park',
-  coordinates: [41.673784, -86.265854],
-};
-
 const CARTIER_FIELD_LOCATION: GameLocation = {
   city: 'Notre Dame',
   state: 'IN',
@@ -25,11 +16,9 @@ const CARTIER_FIELD_LOCATION: GameLocation = {
 };
 
 /**
- * Returns the stadium location for a Notre Dame home game. Given how often these show up in the
- * season data, these are computed dynamically given some simple rules.
+ * Returns the default venue for home games without a location in the schedule.
  *
  * Historical context:
- * - Green Stocking Ball Park: April 20, 1888 (one game)
  * - Cartier Field: 1887 - 1929
  * - Notre Dame Stadium: 1930 - present (current stadium)
  */
@@ -43,11 +32,6 @@ export const getHomeGameLocation = (args: {
   // TODO: `date` should never be `undefined`. Update types to disallow it.
   if (!date || date === 'TBD') {
     return NOTRE_DAME_STADIUM_LOCATION;
-  }
-
-  // Green Stocking Ball Park era: once in 1888.
-  if (date.getTime() === GREEN_STOCKING_BALL_PARK_DATE.getTime()) {
-    return GREEN_STOCKING_BALL_PARK_LOCATION;
   }
 
   // Cartier Field era: 1887 - 1929.
@@ -69,14 +53,17 @@ export const getGameLocation = (args: {
 }): GameLocation | 'TBD' | undefined => {
   const {game, season} = args;
 
-  // Notre Dame home games (non-neutral site) have no stored location, so compute it.
+  // Some designated home games were played off campus.
+  if (game.location) {
+    return game.location;
+  }
+
   if (game.isHomeGame && !game.isNeutralSiteGame) {
     const gameDate = getDateFromGame(game.date);
     return getHomeGameLocation({date: gameDate, season});
   }
 
-  // For away games and neutral site games, use the provided location.
-  return game.location || 'TBD';
+  return 'TBD';
 };
 
 /**

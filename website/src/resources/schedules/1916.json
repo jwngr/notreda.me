@@ -48,8 +48,13 @@
     },
     "opponentId": "ARMY",
     "score": {"away": 10, "home": 30},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [3, 0, 7, 0], "home": [0, 6, 7, 17]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1916 chapter, box score by quarter"
+      ]
+    }
   },
   {
     "result": "W",

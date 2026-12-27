@@ -38,8 +38,13 @@
     },
     "opponentId": "ARMY",
     "score": {"away": 35, "home": 13},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [7, 7, 0, 21], "home": [6, 7, 0, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1913 chapter, box score by quarter"
+      ]
+    }
   },
   {
     "result": "W",
