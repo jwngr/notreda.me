@@ -13,7 +13,13 @@
     "isHomeGame": true,
     "date": "10/09/1920",
     "opponentId": "WMU",
-    "score": {"away": 0, "home": 42},
+    "score": {"away": 0, "home": 41},
+    "sources": {
+      "score": [
+        "https://fightingirish.com/news/2018/08/08/m-footbl-archive-m-footbl-sched-1920-html",
+        "https://archives.nd.edu/Football/Football-1921.pdf#page=6"
+      ]
+    },
     "linescore": {"away": [], "home": []},
     "headCoach": "Knute Rockne"
   },
