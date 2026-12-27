@@ -8,7 +8,7 @@
     ],
     "headers": [
       {
-        "source": "!/@(assets|*.png|*.xml|*.json|*.txt){,/**}",
+        "regex": "^/(?:index\\.html|[0-9]{4}(?:/[0-9]+)?/?|explorables(?:/[^/.]+)?/?)?$",
         "headers": [
           {
             "key": "Cache-Control",
@@ -86,7 +86,7 @@
         "destination": "/ndMichigan2018Screenshot.png"
       },
       {
-        "source": "!/assets{,/**}",
+        "regex": "^/(?:[0-9]{4}(?:/[0-9]+)?/?|explorables(?:/[^/.]+)?/?)?$",
         "destination": "/index.html"
       }
     ]
