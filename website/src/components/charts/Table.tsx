@@ -2,7 +2,7 @@ import {darken} from 'polished';
 import React from 'react';
 import styled from 'styled-components';
 
-import backgroundImage from '../../images/background.png';
+import backgroundImage from '../../images/background.webp';
 import {TableRowData} from '../../models/explorables.models';
 
 const TableWrapper = styled.div`

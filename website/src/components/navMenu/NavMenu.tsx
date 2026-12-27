@@ -3,7 +3,7 @@ import rangeRight from 'lodash/rangeRight';
 import React from 'react';
 import styled, {css} from 'styled-components';
 
-import backgroundImage from '../../images/background.png';
+import backgroundImage from '../../images/background.webp';
 import {FlexColumn, FlexRow} from '../common/Flex';
 import {MavMenuDecadeHeader, NavMenuDecade} from './NavMenuDecade';
 

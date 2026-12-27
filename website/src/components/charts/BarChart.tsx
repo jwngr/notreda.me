@@ -4,7 +4,7 @@ import {darken} from 'polished';
 import React, {useCallback, useEffect, useRef} from 'react';
 import styled from 'styled-components';
 
-import backgroundImage from '../../images/background.png';
+import backgroundImage from '../../images/background.webp';
 
 const DEFAULT_FORMATTER: (d: number) => string = d3.format(',.0f');
 const DEFAULT_CHART_HEIGHT = 300;

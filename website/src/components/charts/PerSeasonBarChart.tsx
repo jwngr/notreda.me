@@ -5,7 +5,7 @@ import {darken} from 'polished';
 import React, {useCallback, useEffect, useRef, useState} from 'react';
 import styled from 'styled-components';
 
-import backgroundImage from '../../images/background.png';
+import backgroundImage from '../../images/background.webp';
 import {PerSeasonChartData} from '../explorables/season1/episode2/models';
 import {Tooltip} from './Tooltip';
 
