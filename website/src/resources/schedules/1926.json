@@ -110,7 +110,13 @@
     },
     "opponentId": "USC",
     "score": {"away": 13, "home": 12},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 7, 0, 6], "home": [0, 6, 6, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, 1926 USC game, Lincoln Quarberg, “Irish Eleven Triumphs in Last Period,” score by periods",
+        "University of Notre Dame Archives, 1926 USC game, handwritten scorecard"
+      ]
+    }
   }
 ]

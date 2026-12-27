@@ -5,11 +5,17 @@
     "date": "Sun Sep 11, 1988 00:00:00 GMT-0400",
     "opponentId": "MICH",
     "score": {"away": 17, "home": 19},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 3], "home": [10, 3, 0, 6]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 13}, "away": {"ap": 9}},
-    "weather": {"icon": "clear-night", "temperature": 59}
+    "weather": {"icon": "clear-night", "temperature": 59},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/Football/Football-1988.pdf#page=26",
+        "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=2"
+      ]
+    }
   },
   {
     "result": "W",
@@ -23,11 +29,12 @@
     },
     "opponentId": "MSU",
     "score": {"away": 20, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 7, 7], "home": [3, 0, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 78}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 78},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"]}
   },
   {
     "result": "W",
@@ -35,10 +42,11 @@
     "date": "Sat Sep 24, 1988 15:00:00 GMT-0400",
     "opponentId": "PUR",
     "score": {"away": 7, "home": 52},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [14, 28, 3, 7]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 69}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 69},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"]}
   },
   {
     "result": "W",
@@ -46,11 +54,12 @@
     "date": "Sat Oct 01, 1988 22:00:00 GMT-0400",
     "opponentId": "STAN",
     "score": {"away": 14, "home": 42},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 0], "home": [6, 22, 7, 7]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "cloudy", "temperature": 65}
+    "weather": {"icon": "cloudy", "temperature": 65},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"]}
   },
   {
     "result": "W",
@@ -64,11 +73,12 @@
     },
     "opponentId": "PITT",
     "score": {"away": 30, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 3, 6, 7], "home": [7, 7, 3, 3]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 5}},
-    "weather": {"icon": "cloudy", "temperature": 45}
+    "weather": {"icon": "cloudy", "temperature": 45},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"]}
   },
   {
     "result": "W",
@@ -76,11 +86,12 @@
     "date": "Sat Oct 15, 1988 17:30:00 GMT-0400",
     "opponentId": "MIAMI",
     "score": {"away": 30, "home": 31},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 21, 0, 9], "home": [7, 14, 10, 0]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 4}, "away": {"ap": 1}},
-    "weather": {"icon": "clear-day", "temperature": 74}
+    "weather": {"icon": "clear-day", "temperature": 74},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"]}
   },
   {
     "result": "W",
@@ -88,10 +99,11 @@
     "date": "Sat Oct 22, 1988 15:00:00 GMT-0400",
     "opponentId": "AF",
     "score": {"away": 13, "home": 41},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 10, 0, 0], "home": [7, 13, 14, 7]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "cloudy", "temperature": 47}
+    "weather": {"icon": "cloudy", "temperature": 47},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"]}
   },
   {
     "result": "W",
@@ -99,10 +111,11 @@
     "date": "Sat Oct 29, 1988 15:00:00 GMT-0400",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 22},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 0], "home": [7, 9, 6, 0]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 54}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 54},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"]}
   },
   {
     "result": "W",
@@ -110,11 +123,12 @@
     "date": "Sat Nov 05, 1988 15:00:00 GMT-0500",
     "opponentId": "RICE",
     "score": {"away": 11, "home": 54},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 3, 0, 5], "home": [14, 17, 7, 16]},
     "coverage": ["WGN-TV"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "rain", "temperature": 44}
+    "weather": {"icon": "rain", "temperature": 44},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"]}
   },
   {
     "result": "W",
@@ -122,11 +136,12 @@
     "date": "Sat Nov 19, 1988 15:00:00 GMT-0500",
     "opponentId": "PSU",
     "score": {"away": 3, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 0, 0], "home": [7, 7, 7, 0]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "cloudy", "temperature": 44}
+    "weather": {"icon": "cloudy", "temperature": 44},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"]}
   },
   {
     "result": "W",
@@ -140,11 +155,12 @@
     },
     "opponentId": "USC",
     "score": {"away": 27, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 6, 0, 7], "home": [0, 7, 3, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 1}, "home": {"ap": 2}},
-    "weather": {"icon": "clear-day", "temperature": 63}
+    "weather": {"icon": "clear-day", "temperature": 63},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"]}
   },
   {
     "result": "W",
@@ -165,6 +181,7 @@
     "nickname": "Fiesta Bowl",
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 3}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 57}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 57},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"]}
   }
 ]
