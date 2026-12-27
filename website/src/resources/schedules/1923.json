@@ -44,7 +44,25 @@
         "University of Notre Dame Archives, Army–Notre Dame series history, 1923 chapter, opening venue heading",
         "https://en.wikipedia.org/wiki/Ebbets_Field",
         "https://fightingirish.com/news/2013/09/26/a-travel-party"
-      ]
+      ],
+      "stats": {
+        "firstDowns": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1923 game chapter, p. 83, Statistics table"
+        ],
+        "passYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1923 game chapter, p. 83, Statistics table"
+        ],
+        "passCompletions": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1923 game chapter, p. 83, Statistics table"
+        ],
+        "passAttempts": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1923 game chapter, p. 83, Statistics table"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 13, "passYards": 89, "passCompletions": 4, "passAttempts": 6},
+      "away": {"firstDowns": 2, "passYards": 0, "passCompletions": 0, "passAttempts": 11}
     }
   },
   {
@@ -64,7 +82,25 @@
     "sources": {
       "linescore": [
         "University of Notre Dame Archives, 1923 Princeton game, newspaper lineup and score by periods, 25–2"
-      ]
+      ],
+      "stats": {
+        "passYards": [
+          "University of Notre Dame Archives, Dan Daniel, ‘Princeton Eleven Meets Waterloo,’ New York Herald, Princeton, Oct. 20, 1923, ‘Figures Showing How Hoosiers Beat Tigers’"
+        ],
+        "totalYards": [
+          "University of Notre Dame Archives, Dan Daniel, ‘Princeton Eleven Meets Waterloo,’ New York Herald, Princeton, Oct. 20, 1923, ‘Figures Showing How Hoosiers Beat Tigers’"
+        ],
+        "passCompletions": [
+          "University of Notre Dame Archives, Dan Daniel, ‘Princeton Eleven Meets Waterloo,’ New York Herald, Princeton, Oct. 20, 1923, ‘Figures Showing How Hoosiers Beat Tigers’"
+        ],
+        "passAttempts": [
+          "University of Notre Dame Archives, Dan Daniel, ‘Princeton Eleven Meets Waterloo,’ New York Herald, Princeton, Oct. 20, 1923, ‘Figures Showing How Hoosiers Beat Tigers’"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"passYards": 39, "totalYards": 101, "passCompletions": 5, "passAttempts": 21},
+      "away": {"passYards": 66, "totalYards": 462, "passCompletions": 4, "passAttempts": 8}
     }
   },
   {
@@ -87,8 +123,13 @@
     "date": "11/03/1923",
     "opponentId": "PUR",
     "score": {"away": 7, "home": 34},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 7, 0, 0], "home": [7, 7, 7, 13]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Line-Up: Purdue vs. Notre Dame, November 3, 1923, handwritten Score by Periods table"
+      ]
+    }
   },
   {
     "result": "L",
@@ -107,8 +148,14 @@
     "sources": {
       "linescore": [
         "University of Notre Dame Archives, 1923 Nebraska game, newspaper period scores above the lineup, 14–7"
-      ]
-    }
+      ],
+      "stats": {
+        "passCompletions": [
+          "University of Notre Dame Archives, ‘Cornhuskers Upset Dope Sheet by Brilliant Win,’ Lincoln, Nov. 10, 1923, ‘Equal Number of First Downs’ section"
+        ]
+      }
+    },
+    "stats": {"home": {"passCompletions": 1}, "away": {"passCompletions": 15}}
   },
   {
     "result": "W",

@@ -1,5 +1,6 @@
 import _ from 'lodash';
 
+import type {TeamStats} from '../../../website/src/models/teams.models';
 import {CURRENT_SEASON} from '../../lib/constants';
 import {getPossessionInSeconds, isNonEmptyString, isNumber} from '../../lib/utils';
 import {ExtendedGameInfo} from '../../models';
@@ -30,6 +31,15 @@ const EXPECTED_STATS_KEYS = [
 const POSSESSION_REGEX = /^\d{1,2}:\d{1,2}$/;
 const HOME_AWAY_KEYS = ['home', 'away'] as const;
 
+function hasModernTeamStats(team: Partial<TeamStats>): team is TeamStats {
+  return EXPECTED_STATS_KEYS.every((key) => {
+    const value = team[key as keyof TeamStats];
+    if (key === 'possession') return typeof value === 'string';
+    if (key === 'fumbles' && value === undefined) return true;
+    return isNumber(value);
+  });
+}
+
 export function validateStats(
   {stats, isGameOver, isLatestGameCompletedGame, season}: ExtendedGameInfo,
   assert: AssertFn,
@@ -51,8 +61,67 @@ export function validateStats(
         'Stats object has unexpected keys.'
       );
 
+      // The pre-2004 box scores were recovered from sources with different coverage.
+      // Keep the existing complete-box requirements for ESPN-era schedules.
+      if (season < 2004) {
+        for (const side of HOME_AWAY_KEYS) {
+          const team = stats[side];
+          for (const [key, value] of Object.entries(team)) {
+            wrappedAssert(EXPECTED_STATS_KEYS.includes(key), `Unexpected ${side} stat "${key}".`);
+            const mayBeNegative = [
+              'rushYards',
+              'passYards',
+              'totalYards',
+              'yardsPerPass',
+              'yardsPerRush',
+            ].includes(key);
+            wrappedAssert(
+              key === 'possession'
+                ? typeof value === 'string' && /^\d{1,2}:[0-5]\d$/.test(value)
+                : isNumber(value) && Number.isFinite(value) && (mayBeNegative || value >= 0),
+              `Invalid ${side} stat "${key}".`
+            );
+          }
+          for (const [part, total] of [
+            [team.passCompletions, team.passAttempts],
+            [team.fumblesLost, team.fumbles],
+            [team.thirdDownConversions, team.thirdDownAttempts],
+            [team.fourthDownConversions, team.fourthDownAttempts],
+          ]) {
+            if (part !== undefined && total !== undefined) {
+              wrappedAssert(
+                part <= total,
+                `A ${side} stat count exceeds its total (${part} > ${total}).`
+              );
+            }
+          }
+          const {totalYards, rushYards, passYards} = team;
+          if (totalYards !== undefined && rushYards !== undefined && passYards !== undefined) {
+            wrappedAssert(
+              totalYards === rushYards + passYards,
+              `The ${side} offensive yardage does not add up.`
+            );
+          }
+        }
+        if (stats.home.possession !== undefined && stats.away.possession !== undefined) {
+          wrappedAssert(
+            getPossessionInSeconds(stats.home.possession) +
+              getPossessionInSeconds(stats.away.possession) ===
+              3600,
+            'Historical game possession times must add up to 60:00.'
+          );
+        }
+        return;
+      }
+
+      const {home, away} = stats;
+      if (!hasModernTeamStats(home) || !hasModernTeamStats(away)) {
+        wrappedAssert(false, 'A modern box score must include both teams’ standard stat values.');
+        return;
+      }
+      const completeStats = {home, away};
       HOME_AWAY_KEYS.forEach((homeOrAway) => {
-        const homeOrAwayStats = stats[homeOrAway];
+        const homeOrAwayStats = completeStats[homeOrAway];
 
         wrappedAssert(
           _.isEqual(Object.keys(homeOrAwayStats).sort(), EXPECTED_STATS_KEYS.sort()),
@@ -268,8 +337,8 @@ export function validateStats(
       /****************/
       /*  POSSESSION  */
       /****************/
-      const homePossession = _.get(stats, `home.possession`);
-      const awayPossession = _.get(stats, `away.possession`);
+      const homePossession = home.possession;
+      const awayPossession = away.possession;
       const actualTotalPossesssionInSeconds =
         getPossessionInSeconds(awayPossession) + getPossessionInSeconds(homePossession);
       const expectedTotalPossessionInSeconds = 60 * 60;

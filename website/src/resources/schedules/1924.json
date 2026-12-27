@@ -152,8 +152,10 @@
     "sources": {
       "linescore": [
         "University of Notre Dame Archives, 1924 Carnegie Tech game, newspaper lineup and score by periods, 40–19"
-      ]
-    }
+      ],
+      "stats": {"firstDowns": ["https://dailyiowan.lib.uiowa.edu/DI/1924/di1924-11-30.pdf#page=4"]}
+    },
+    "stats": {"home": {"firstDowns": 4}, "away": {"firstDowns": 30}}
   },
   {
     "result": "W",
@@ -178,7 +180,18 @@
         "temperature": [
           "https://fightingirish.com/wp-content/uploads/2019/06/Full_Supplement.pdf#page=145"
         ]
+      },
+      "stats": {
+        "firstDowns": [
+          "University of Notre Dame Archives, Maxwell Stiles, The Rose Bowl: A Complete Action and Pictorial Story of Rose Bowl Football, Sportsmaster Publications, p. 50, ‘The Statistics’",
+          "https://fightingirish.com/wp-content/uploads/2019/06/Full_Supplement.pdf#page=145"
+        ],
+        "passCompletions": [
+          "University of Notre Dame Archives, Maxwell Stiles, The Rose Bowl: A Complete Action and Pictorial Story of Rose Bowl Football, Sportsmaster Publications, p. 50, ‘The Statistics’",
+          "https://fightingirish.com/wp-content/uploads/2019/06/Full_Supplement.pdf#page=145"
+        ]
       }
-    }
+    },
+    "stats": {"home": {"firstDowns": 17}, "away": {"firstDowns": 7, "passCompletions": 3}}
   }
 ]

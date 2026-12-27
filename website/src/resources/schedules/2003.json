@@ -233,6 +233,111 @@
     "records": {
       "home": {"overall": "6-6", "home": "5-2", "away": "1-4", "neutral": "0-0"},
       "away": {"overall": "5-7", "home": "3-3", "away": "2-4", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "rushYards": 247,
+        "rushAttempts": 45,
+        "yardsPerRush": 5.5,
+        "passYards": 209,
+        "passCompletions": 17,
+        "passAttempts": 27,
+        "interceptionsThrown": 3,
+        "yardsPerPass": 7.7,
+        "totalYards": 456,
+        "possession": "31:14",
+        "thirdDownConversions": 5,
+        "thirdDownAttempts": 13,
+        "fourthDownConversions": 1,
+        "fourthDownAttempts": 2,
+        "fumbles": 1,
+        "fumblesLost": 1,
+        "penalties": 4,
+        "penaltyYards": 25
+      },
+      "away": {
+        "firstDowns": 14,
+        "rushYards": 62,
+        "rushAttempts": 36,
+        "yardsPerRush": 1.7,
+        "passYards": 199,
+        "passCompletions": 18,
+        "passAttempts": 34,
+        "interceptionsThrown": 2,
+        "yardsPerPass": 5.9,
+        "totalYards": 261,
+        "possession": "28:46",
+        "thirdDownConversions": 4,
+        "thirdDownAttempts": 16,
+        "fourthDownConversions": 0,
+        "fourthDownAttempts": 2,
+        "fumbles": 2,
+        "fumblesLost": 2,
+        "penalties": 2,
+        "penaltyYards": 10
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   }
 ]

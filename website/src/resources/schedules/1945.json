@@ -95,7 +95,40 @@
         "University of Notre Dame Archives, Army–Notre Dame series history, 1945 chapter, opening venue heading",
         "https://www.wikidata.org/wiki/Q675214",
         "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
-      ]
+      ],
+      "stats": {
+        "firstDowns": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1945 game chapter, p. 271, Statistics table"
+        ],
+        "rushYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1945 game chapter, p. 271, Statistics table"
+        ],
+        "passYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1945 game chapter, p. 271, Statistics table"
+        ],
+        "passCompletions": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1945 game chapter, p. 271, Statistics table"
+        ],
+        "passAttempts": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1945 game chapter, p. 271, Statistics table"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "rushYards": 193,
+        "passYards": 51,
+        "passCompletions": 6,
+        "passAttempts": 23
+      },
+      "away": {
+        "firstDowns": 19,
+        "rushYards": 294,
+        "passYards": 147,
+        "passCompletions": 10,
+        "passAttempts": 13
+      }
     }
   },
   {

@@ -35,7 +35,17 @@
     "opponentId": "IOWA",
     "score": {"away": 7, "home": 10},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "stats": {
+      "home": {"firstDowns": 18, "passCompletions": 1},
+      "away": {"firstDowns": 21, "passCompletions": 15}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1921.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1921.pdf#page=11"]
+      }
+    }
   },
   {
     "result": "W",

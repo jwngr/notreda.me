@@ -24,6 +24,81 @@
           "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=2",
           "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
         ]
+      },
+      "stats": {
+        "firstDowns": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "rushAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "rushYards": ["https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"],
+        "passYards": ["https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"],
+        "passAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "passCompletions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "totalYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"],
+        "fumblesLost": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "interceptionsThrown": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "possession": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "fourthDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=16"
+        ],
+        "fourthDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=16"
+        ],
+        "penalties": ["https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"],
+        "penaltyYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "rushAttempts": 43,
+        "rushYards": 226,
+        "passYards": 40,
+        "passAttempts": 12,
+        "passCompletions": 3,
+        "totalYards": 266,
+        "fumbles": 2,
+        "fumblesLost": 1,
+        "interceptionsThrown": 1,
+        "possession": "24:11",
+        "fourthDownConversions": 0,
+        "fourthDownAttempts": 0,
+        "penalties": 3,
+        "penaltyYards": 24
+      },
+      "away": {
+        "firstDowns": 13,
+        "rushAttempts": 52,
+        "rushYards": 139,
+        "passYards": 74,
+        "passAttempts": 11,
+        "passCompletions": 8,
+        "totalYards": 213,
+        "fumbles": 1,
+        "fumblesLost": 1,
+        "interceptionsThrown": 0,
+        "possession": "35:49",
+        "fourthDownConversions": 2,
+        "fourthDownAttempts": 2,
+        "penalties": 3,
+        "penaltyYards": 30
       }
     }
   },

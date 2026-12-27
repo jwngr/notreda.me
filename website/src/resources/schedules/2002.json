@@ -54,6 +54,111 @@
     "records": {
       "home": {"overall": "3-0", "home": "2-0", "away": "1-0", "neutral": "0-0"},
       "away": {"overall": "2-1", "home": "2-0", "away": "0-1", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "rushYards": 157,
+        "rushAttempts": 50,
+        "yardsPerRush": 3.1,
+        "passYards": 154,
+        "passCompletions": 8,
+        "passAttempts": 17,
+        "interceptionsThrown": 1,
+        "yardsPerPass": 9.1,
+        "totalYards": 311,
+        "possession": "34:01",
+        "thirdDownConversions": 3,
+        "thirdDownAttempts": 13,
+        "fourthDownConversions": 0,
+        "fourthDownAttempts": 0,
+        "fumbles": 4,
+        "fumblesLost": 3,
+        "penalties": 8,
+        "penaltyYards": 57
+      },
+      "away": {
+        "firstDowns": 15,
+        "rushYards": 91,
+        "rushAttempts": 26,
+        "yardsPerRush": 3.5,
+        "passYards": 230,
+        "passCompletions": 19,
+        "passAttempts": 42,
+        "interceptionsThrown": 1,
+        "yardsPerPass": 5.5,
+        "totalYards": 321,
+        "possession": "25:59",
+        "thirdDownConversions": 5,
+        "thirdDownAttempts": 14,
+        "fourthDownConversions": 0,
+        "fourthDownAttempts": 0,
+        "fumbles": 3,
+        "fumblesLost": 3,
+        "penalties": 10,
+        "penaltyYards": 88
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {

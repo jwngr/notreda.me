@@ -43,6 +43,7 @@ export const CompletedGameSummary: React.FC<{
       {/* <MatchupHistory game={game} season={season} /> */}
 
       <CompletedGameStats
+        season={season}
         stats={game.stats ?? null}
         awayTeamId={awayTeamId}
         homeTeamId={homeTeamId}

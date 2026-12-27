@@ -76,7 +76,13 @@
     "date": "11/28/1912",
     "opponentId": "MARQ",
     "score": {"away": 0, "home": 69},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "John L. Marks"
+    "linescore": {"away": [0, 0, 0, 0], "home": [21, 27, 12, 9]},
+    "headCoach": "John L. Marks",
+    "sources": {
+      "linescore": [
+        "Walter H. Eckersall, ‘Speed and Smash Give Notre Dame Easy Victory, 69–0,’ Chicago Daily Tribune, November 29, 1912, p. 16, quarter scores calculated from the game account. The body gives 48–0 at halftime and the headline gives 49–0.",
+        "https://www.newspapers.com/article/chicago-tribune-victory-long-deferred/200739295/"
+      ]
+    }
   }
 ]

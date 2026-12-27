@@ -100,7 +100,45 @@
         "University of Notre Dame Archives, Army–Notre Dame series history, 1943 chapter, opening venue heading",
         "https://www.wikidata.org/wiki/Q675214",
         "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
-      ]
+      ],
+      "stats": {
+        "firstDowns": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "rushYards": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "passYards": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "passAttempts": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "passCompletions": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "rushYards": 237,
+        "passYards": 176,
+        "passAttempts": 16,
+        "passCompletions": 8
+      },
+      "away": {
+        "firstDowns": 9,
+        "rushYards": 114,
+        "passYards": 36,
+        "passAttempts": 10,
+        "passCompletions": 4
+      }
     }
   },
   {

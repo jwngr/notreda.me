@@ -5,7 +5,7 @@ import styled from 'styled-components';
 import {DEFAULT_TEAM_COLOR} from '../../lib/constants';
 import {Teams} from '../../lib/teams';
 import {GameStats} from '../../models/games.models';
-import {TeamId} from '../../models/teams.models';
+import {TeamId, TeamStats} from '../../models/teams.models';
 import {FlexRow} from '../common/Flex';
 import {GameStatsRow} from './GameStatsRow';
 import {
@@ -84,42 +84,96 @@ const GameStatsHeaderSpacer = styled.div`
   }
 `;
 
+type TeamStatValues = Partial<TeamStats>;
+type StatValue = number | string | undefined;
+
+interface StatRow {
+  readonly label: string;
+  readonly value: (stats: TeamStatValues) => StatValue;
+  readonly group?: boolean;
+  readonly reverse?: boolean;
+}
+
+const sumIfKnown = (first: number | undefined, second: number | undefined) =>
+  first === undefined || second === undefined ? undefined : first + second;
+
+const statPair = (first: number | undefined, second: number | undefined, separator: string) =>
+  first === undefined && second === undefined
+    ? undefined
+    : `${first ?? '—'}${separator}${second ?? '—'}`;
+
+const baseRows = (needsPrintedYardage: boolean): readonly StatRow[] => [
+  {label: '1st Downs', value: (s) => s.firstDowns, group: true},
+  {
+    label: '3rd Down Efficiency',
+    value: (s) => statPair(s.thirdDownConversions, s.thirdDownAttempts, ' / '),
+  },
+  {
+    label: '4th Down Efficiency',
+    value: (s) => statPair(s.fourthDownConversions, s.fourthDownAttempts, ' / '),
+  },
+  {
+    label: 'Total Yards',
+    value: (s) =>
+      needsPrintedYardage ? s.totalYards : (sumIfKnown(s.passYards, s.rushYards) ?? s.totalYards),
+    group: true,
+  },
+  {label: 'Pass Yards', value: (s) => s.passYards, group: true},
+  {
+    label: 'Completions / Attempts',
+    value: (s) => statPair(s.passCompletions, s.passAttempts, ' / '),
+  },
+  {label: 'Yards Per Pass', value: (s) => s.yardsPerPass?.toFixed(1)},
+  {label: 'Rush Yards', value: (s) => s.rushYards, group: true},
+  {label: 'Rush Attempts', value: (s) => s.rushAttempts},
+  {label: 'Yards Per Rush', value: (s) => s.yardsPerRush?.toFixed(1)},
+  {
+    label: 'Turnovers',
+    value: (s) => sumIfKnown(s.interceptionsThrown, s.fumblesLost),
+    group: true,
+    reverse: true,
+  },
+];
+
 export const CompletedGameStats: React.FC<{
   readonly stats: GameStats | null;
+  readonly season: number;
   readonly homeTeamId: TeamId;
   readonly awayTeamId: TeamId;
-}> = ({stats, homeTeamId, awayTeamId}) => {
+}> = ({stats, season, homeTeamId, awayTeamId}) => {
   const homeTeam = Teams.getTeam(homeTeamId);
   const awayTeam = Teams.getTeam(awayTeamId);
 
-  // Return early for games which do not have any stats (such as older or future games).
-  // TODO: Make this not required.
   if (!stats) return null;
+  const {away, home} = stats;
 
   const homeTeamColorStyles = {backgroundColor: homeTeam.color || DEFAULT_TEAM_COLOR};
 
   const awayTeamColorStyles = {backgroundColor: awayTeam.color || DEFAULT_TEAM_COLOR};
 
-  const fumblesRow =
-    'fumbles' in stats.away && 'fumbles' in stats.home ? (
-      <GameStatsRow
-        statName="Fumbles - Lost"
-        reverseComparison={true}
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={`${stats.away.fumbles} - ${stats.away.fumblesLost}`}
-        homeValue={`${stats.home.fumbles} - ${stats.home.fumblesLost}`}
-      />
-    ) : (
-      <GameStatsRow
-        statName="Fumbles Lost"
-        reverseComparison={true}
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={`${stats.away.fumblesLost}`}
-        homeValue={`${stats.home.fumblesLost}`}
-      />
-    );
+  const fumblesRow: StatRow =
+    away.fumblesLost === undefined && home.fumblesLost === undefined
+      ? {label: 'Fumbles', value: (s) => s.fumbles, reverse: true}
+      : away.fumbles === undefined && home.fumbles === undefined
+        ? {label: 'Fumbles Lost', value: (s) => s.fumblesLost, reverse: true}
+        : {
+            label: 'Fumbles - Lost',
+            value: (s) => statPair(s.fumbles, s.fumblesLost, ' - '),
+            reverse: true,
+          };
+
+  const rows: readonly StatRow[] = [
+    ...baseRows(season < 2004),
+    fumblesRow,
+    {label: 'Interceptions Thrown', value: (s) => s.interceptionsThrown, reverse: true},
+    {
+      label: 'Penalties',
+      value: (s) => statPair(s.penalties, s.penaltyYards, ' - '),
+      reverse: true,
+      group: true,
+    },
+    {label: 'Possession', value: (s) => s.possession, group: true},
+  ];
 
   // Some historical teams do not have a nickname, so display their short name or full name instead.
   const awayTeamHeaderText = awayTeam.nickname || awayTeam.shortName || awayTeam.name;
@@ -139,129 +193,18 @@ export const CompletedGameStats: React.FC<{
         </GameStatsHeader>
       </GameStatsHeaderRow>
 
-      <GameStatsRow
-        isStatsGroupRow={true}
-        statName="1st Downs"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['firstDowns']}
-        homeValue={stats.home['firstDowns']}
-      />
-
-      <GameStatsRow
-        statName="3rd Down Efficiency"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={`${stats.away['thirdDownConversions']} / ${stats.away['thirdDownAttempts']}`}
-        homeValue={`${stats.home['thirdDownConversions']} / ${stats.home['thirdDownAttempts']}`}
-      />
-
-      <GameStatsRow
-        statName="4th Down Efficiency"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={`${stats.away['fourthDownConversions']} / ${stats.away['fourthDownAttempts']}`}
-        homeValue={`${stats.home['fourthDownConversions']} / ${stats.home['fourthDownAttempts']}`}
-      />
-
-      <GameStatsRow
-        isStatsGroupRow={true}
-        statName="Total Yards"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['passYards'] + stats.away['rushYards']}
-        homeValue={stats.home['passYards'] + stats.home['rushYards']}
-      />
-
-      <GameStatsRow
-        isStatsGroupRow={true}
-        statName="Pass Yards"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['passYards']}
-        homeValue={stats.home['passYards']}
-      />
-
-      <GameStatsRow
-        statName="Completions / Attempts"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={`${stats.away['passCompletions']} / ${stats.away['passAttempts']}`}
-        homeValue={`${stats.home['passCompletions']} / ${stats.home['passAttempts']}`}
-      />
-
-      <GameStatsRow
-        statName="Yards Per Pass"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={Number(stats.away['yardsPerPass']).toFixed(1)}
-        homeValue={Number(stats.home['yardsPerPass']).toFixed(1)}
-      />
-
-      <GameStatsRow
-        isStatsGroupRow={true}
-        statName="Rush Yards"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['rushYards']}
-        homeValue={stats.home['rushYards']}
-      />
-
-      <GameStatsRow
-        statName="Rush Attempts"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['rushAttempts']}
-        homeValue={stats.home['rushAttempts']}
-      />
-
-      <GameStatsRow
-        statName="Yards Per Rush"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={Number(stats.away['yardsPerRush']).toFixed(1)}
-        homeValue={Number(stats.home['yardsPerRush']).toFixed(1)}
-      />
-
-      <GameStatsRow
-        isStatsGroupRow={true}
-        reverseComparison={true}
-        statName="Turnovers"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['interceptionsThrown'] + stats.away['fumblesLost']}
-        homeValue={stats.home['interceptionsThrown'] + stats.home['fumblesLost']}
-      />
-
-      {fumblesRow}
-
-      <GameStatsRow
-        statName="Interceptions Thrown"
-        reverseComparison={true}
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['interceptionsThrown']}
-        homeValue={stats.home['interceptionsThrown']}
-      />
-
-      <GameStatsRow
-        isStatsGroupRow={true}
-        reverseComparison={true}
-        statName="Penalties"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={`${stats.away['penalties']} - ${stats.away['penaltyYards']}`}
-        homeValue={`${stats.home['penalties']} - ${stats.home['penaltyYards']}`}
-      />
-
-      <GameStatsRow
-        isStatsGroupRow={true}
-        statName="Possession"
-        awayTeam={awayTeam}
-        homeTeam={homeTeam}
-        awayValue={stats.away['possession']}
-        homeValue={stats.home['possession']}
-      />
+      {rows.map(({label, value, group, reverse}) => (
+        <GameStatsRow
+          key={label}
+          statName={label}
+          isStatsGroupRow={group}
+          reverseComparison={reverse}
+          awayTeam={awayTeam}
+          homeTeam={homeTeam}
+          awayValue={value(away)}
+          homeValue={value(home)}
+        />
+      ))}
     </GameStatsWrapper>
   );
 };

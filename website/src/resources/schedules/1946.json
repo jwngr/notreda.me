@@ -85,7 +85,60 @@
         "University of Notre Dame Archives, Army–Notre Dame series history, 1946 chapter, opening venue heading",
         "https://www.wikidata.org/wiki/Q675214",
         "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
-      ]
+      ],
+      "stats": {
+        "firstDowns": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1946 game chapter, p. 283, Statistics table"
+        ],
+        "rushYards": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1946 game chapter, p. 283, Statistics table"
+        ],
+        "passYards": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1946 game chapter, p. 283, Statistics table"
+        ],
+        "passAttempts": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1946 game chapter, p. 283, Statistics table"
+        ],
+        "passCompletions": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1946 game chapter, p. 283, Statistics table"
+        ],
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials"
+        ],
+        "fumblesLost": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 10,
+        "rushYards": 173,
+        "passYards": 52,
+        "passAttempts": 17,
+        "passCompletions": 5,
+        "interceptionsThrown": 4,
+        "fumbles": 5,
+        "fumblesLost": 3
+      },
+      "away": {
+        "firstDowns": 9,
+        "rushYards": 138,
+        "passYards": 52,
+        "passAttempts": 16,
+        "passCompletions": 4,
+        "interceptionsThrown": 2,
+        "fumbles": 3,
+        "fumblesLost": 2
+      }
     }
   },
   {
