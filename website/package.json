@@ -52,7 +52,7 @@
     "clean": "rm -rf dist/",
     "build": "npm run clean && tsc && vite build",
     "preview": "vite preview",
-    "update-deps": "npx npm-check-updates -u --reject 'react-router-dom' && npm install"
+    "update-deps": "npx npm-check-updates -u && npm install"
   },
   "browserslist": [
     ">0.2%",
