@@ -36,7 +36,6 @@ server for Six Degrees of Wikipedia.
 
     ```bash
     $ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.36.0/install.sh | bash
-    $ nvm install node
     ```
 
 1.  Clone this directory via HTTPS as `jwngr-ops` and navigate into the repo:
@@ -65,22 +64,32 @@ server for Six Degrees of Wikipedia.
     # Make sure to enable Sentry!
     ```
 
-1.  Install the required npm dependencies:
+1.  Install the pinned Node version and scripts dependencies from the repository root.
+    Repeat this step after changes to `.node-version` or the scripts lockfile. Keep dev
+    dependencies installed because the jobs run the TypeScript sources with `tsx`.
 
     ```bash
-    $ cd scripts/
-    $ npm install
+    $ nvm install "$(cat .node-version)"
+    $ nvm use "$(cat .node-version)"
+    $ (cd scripts && PUPPETEER_SKIP_DOWNLOAD=true npm ci --include=dev)
+    $ (cd scripts && npm run validate:schedules)
+    $ dirname "$(command -v node)"
     ```
 
-1.  Run `crontab -e` and add the following cron jobs to that file:
+1.  Run `crontab -e`. Replace `NODE_BIN` below with the absolute directory printed above.
+    Cron does not load nvm from the interactive shell. The update job requires Linux
+    `flock`, a dedicated checkout on `main`, and permission to push to `origin/main`.
 
     ```
-    # Run the ND schedule update script every 15 minutes.
-    */15 * * * * cd /home/jwngr/notreda.me/scripts/ndSchedules && ./update.sh
+    PATH=NODE_BIN:/usr/local/bin:/usr/bin:/bin
 
-    # Run the future ND schedules audit script every day at 6 AM.
-    0 6 * * * cd /home/jwngr/notreda.me/scripts/ndSchedules && node auditFutureSchedules.js
+    */15 * * * * /home/jwngr/notreda.me/scripts/ndSchedules/update.sh
+    0 6 * * * cd /home/jwngr/notreda.me/scripts && ./node_modules/.bin/tsx ndSchedules/auditFutureSchedules.ts
     ```
+
+    Each run fast-forwards the checkout and works in a temporary Git worktree. The wrapper
+    validates the schedule before pushing poll and schedule JSON changes. If the push races another
+    commit, the next run regenerates the changes from the latest main.
 
 1.  Install a mail service in order to read logs from cron jobs:
 
