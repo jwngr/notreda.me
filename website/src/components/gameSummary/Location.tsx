@@ -6,6 +6,7 @@ import {GameInfo} from '../../models/games.models';
 import {CollegeGameDayBadge} from '../CollegeGameDayBadge';
 import {FlexColumn, FlexRow} from '../common/Flex';
 import {StatsSection} from '../common/StatsSection';
+import {WeatherIcon} from '../common/WeatherIcon';
 import {ShamrockSeriesBadge} from '../ShamrockSeriesBadge';
 
 const DetailShamrockSeriesBadge = styled.span`
@@ -37,16 +38,7 @@ const WeatherWrapper = styled(FlexColumn).attrs({align: 'center'})`
   margin-right: 16px;
 `;
 
-const WeatherIcon = styled.i`
-  font-size: 24px;
-`;
-
-interface TemperatureProps {
-  readonly $isWeatherIconPresent: boolean;
-}
-
-const Temperature = styled.p<TemperatureProps>`
-  /* margin-left: ${({$isWeatherIconPresent}) => ($isWeatherIconPresent ? '8px' : 0)}; */
+const Temperature = styled.p`
   margin-top: 4px;
   font-size: 18px !important;
   font-family: 'Inter', serif;
@@ -63,53 +55,6 @@ const StadiumLocationWrapper = styled(FlexColumn).attrs({
   text-align: center;
 `;
 
-const _getWeatherInfo = (
-  weatherIcon: string
-): {readonly icon: string; readonly text: string} | null => {
-  let icon;
-  let text;
-  // TODO: Introduce a proper `WeatherType` enum.
-  switch (weatherIcon) {
-    case 'clear-day':
-      icon = 'wi-day-sunny';
-      text = 'Clear, day';
-      break;
-    case 'clear-night':
-      icon = 'wi-night-clear';
-      text = 'Clear, night';
-      break;
-    case 'partly-cloudy-day':
-      icon = 'wi-day-cloudy';
-      text = 'Clear, night';
-      break;
-    case 'partly-cloudy-night':
-      icon = 'wi-night-cloudy';
-      text = 'Partly cloudy';
-      break;
-    case 'cloudy':
-      icon = 'wi-cloudy';
-      text = 'Cloudy';
-      break;
-    case 'fog':
-      icon = 'wi-fog';
-      text = 'Fog';
-      break;
-    case 'rain':
-      icon = 'wi-rain';
-      text = 'Rain';
-      break;
-    case 'snow':
-      icon = 'wi-snow';
-      text = 'Snow';
-      break;
-    case 'unknown':
-    default:
-      return null;
-  }
-
-  return {icon, text};
-};
-
 export const Location: React.FC<{readonly game: GameInfo; readonly season: number}> = (props) => {
   const {game, season} = props;
 
@@ -123,18 +68,10 @@ export const Location: React.FC<{readonly game: GameInfo; readonly season: numbe
 
   let weatherContent: React.ReactNode | null = null;
   if (game.weather) {
-    const weatherInfo = _getWeatherInfo(game.weather.icon);
     weatherContent = (
       <WeatherWrapper>
-        {weatherInfo && (
-          <WeatherIcon
-            className={`wi ${weatherInfo.icon}`}
-            title={`Weather forecast at kickoff: ${weatherInfo.text}`}
-          />
-        )}
-        <Temperature $isWeatherIconPresent={!!weatherInfo}>
-          {game.weather.temperature}&deg;F
-        </Temperature>
+        <WeatherIcon condition={game.weather.icon} />
+        <Temperature>{game.weather.temperature}&deg;F</Temperature>
       </WeatherWrapper>
     );
   }
