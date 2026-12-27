@@ -11,6 +11,7 @@ const EXPECTED_TV_CHANNELS: TVNetwork[] = [
   TVNetwork.ESPN,
   TVNetwork.ESPN2,
   TVNetwork.FOX,
+  TVNetwork.HBOMax,
   TVNetwork.KATZ,
   TVNetwork.NBC,
   TVNetwork.NBCSN,
@@ -19,6 +20,8 @@ const EXPECTED_TV_CHANNELS: TVNetwork[] = [
   TVNetwork.RAYCOM,
   TVNetwork.SportsChannel,
   TVNetwork.TBS,
+  TVNetwork.TNT,
+  TVNetwork.TruTV,
   TVNetwork.USA,
   TVNetwork.WGN_TV,
 ];

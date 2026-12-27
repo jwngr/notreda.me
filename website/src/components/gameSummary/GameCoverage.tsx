@@ -13,7 +13,8 @@ import {Location} from './Location';
 const CoverageInnerWrapper = styled(FlexRow).attrs({justify: 'center'})`
   width: 100%;
   height: 100%;
-  gap: 16px;
+  flex-wrap: wrap;
+  gap: 12px 16px;
 
   p {
     font-size: 16px;
@@ -53,6 +54,7 @@ const ChannelLogo = styled.div<ChannelLogoProps>`
       switch ($network) {
         case TVNetwork.ABC:
         case TVNetwork.CBS:
+        case TVNetwork.TNT:
         case TVNetwork.NBC:
           return '32px';
         case TVNetwork.CBSSN:
@@ -65,6 +67,8 @@ const ChannelLogo = styled.div<ChannelLogoProps>`
         case TVNetwork.ESPN:
         case TVNetwork.Pac12Network:
           return '60px';
+        case TVNetwork.HBOMax:
+        case TVNetwork.TruTV:
         case TVNetwork.NBCSN:
         case TVNetwork.USA:
           return '44px';

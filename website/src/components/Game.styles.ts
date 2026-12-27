@@ -244,6 +244,25 @@ export const ScoreTotals = styled.div<ScoreTotalsProps>`
 export const TelevisionCoverage = styled(FlexRow).attrs({justify: 'center'})`
   min-width: 120px;
 
+  /* Keep larger simulcasts within the schedule column. */
+  &:has(> span:nth-of-type(3)) {
+    flex-wrap: wrap;
+    gap: 2px 6px;
+
+    p {
+      width: 100%;
+      text-align: center;
+    }
+
+    span {
+      margin-left: 0;
+    }
+
+    img {
+      max-height: 20px;
+    }
+  }
+
   p {
     width: auto;
     font-size: 16px;
@@ -277,12 +296,15 @@ export const TelevisionNetworkLogo = styled.span<TelevisionNetworkLogoProps>`
           return '11px';
         case TVNetwork.ACCN:
         case TVNetwork.ESPN:
+        case TVNetwork.TruTV:
         case TVNetwork.CBSSN:
           return '14px';
         case TVNetwork.FOX:
         case TVNetwork.CSTV:
         case TVNetwork.USA:
           return '20px';
+        case TVNetwork.HBOMax:
+        case TVNetwork.TNT:
         case TVNetwork.TBS:
           return '26px';
         case TVNetwork.Pac12Network:
@@ -312,6 +334,7 @@ export const TelevisionNetworkLogo = styled.span<TelevisionNetworkLogoProps>`
           case TVNetwork.ESPN:
           case TVNetwork.ESPN2:
             return '8px';
+          case TVNetwork.TruTV:
           case TVNetwork.Peacock:
             return '10px';
           case TVNetwork.FOX:
@@ -319,6 +342,8 @@ export const TelevisionNetworkLogo = styled.span<TelevisionNetworkLogoProps>`
           case TVNetwork.CSTV:
           case TVNetwork.CBSSN:
             return '14px';
+          case TVNetwork.HBOMax:
+          case TVNetwork.TNT:
           case TVNetwork.USA:
           case TVNetwork.TBS:
             return '18px';

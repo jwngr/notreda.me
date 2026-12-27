@@ -75,6 +75,10 @@ export const getTvChannelUrl = (network: TVNetwork): string | null => {
       return 'https://www.peacocktv.com/';
     case TVNetwork.TBS:
       return 'https://www.tbs.com/watchtbs/';
+    case TVNetwork.TNT:
+    case TVNetwork.TruTV:
+    case TVNetwork.HBOMax:
+      return 'https://www.hbomax.com/';
     case TVNetwork.USA:
       return 'https://www.usanetwork.com/live/';
     case TVNetwork.Pac12Network:

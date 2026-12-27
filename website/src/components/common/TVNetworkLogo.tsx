@@ -9,11 +9,14 @@ import cstvLogo from '../../images/tvLogos/cstv.png';
 import espnLogo from '../../images/tvLogos/espn.png';
 import espn2Logo from '../../images/tvLogos/espn2.png';
 import foxLogo from '../../images/tvLogos/fox.png';
+import hboMaxLogo from '../../images/tvLogos/hboMax.png';
 import nbcLogo from '../../images/tvLogos/nbc.png';
 import nbcsnLogo from '../../images/tvLogos/nbcsn.png';
 import pac12NetworkLogo from '../../images/tvLogos/pacn.png';
 import peacockLogo from '../../images/tvLogos/peacock.png';
 import tbsLogo from '../../images/tvLogos/tbs.png';
+import tntLogo from '../../images/tvLogos/tnt.png';
+import truTVLogo from '../../images/tvLogos/trutv.png';
 import unknownNetworkLogo from '../../images/tvLogos/unknown.png';
 import usaLogo from '../../images/tvLogos/usa.png';
 import {assertNever} from '../../lib/utils';
@@ -43,6 +46,8 @@ function getTvNetworkLogo(network: TVNetwork): string | null {
       return espn2Logo;
     case TVNetwork.FOX:
       return foxLogo;
+    case TVNetwork.HBOMax:
+      return hboMaxLogo;
     case TVNetwork.NBC:
       return nbcLogo;
     case TVNetwork.NBCSN:
@@ -53,6 +58,10 @@ function getTvNetworkLogo(network: TVNetwork): string | null {
       return peacockLogo;
     case TVNetwork.TBS:
       return tbsLogo;
+    case TVNetwork.TNT:
+      return tntLogo;
+    case TVNetwork.TruTV:
+      return truTVLogo;
     case TVNetwork.USA:
       return usaLogo;
     case TVNetwork.Unknown:

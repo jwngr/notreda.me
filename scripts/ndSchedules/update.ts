@@ -25,10 +25,8 @@ const updateNdSchedule = async () => {
   logger.info(`Updating data for ${SEASON} season...`);
 
   logger.info(`Updating game stats...`);
-  const espnGameIds = await fetchGameIdsForSeason(SEASON);
-  espnGameIds.forEach((espnGameId, i) => {
-    (currentSeasonSchedule[i] as Writable<GameInfo>).espnGameId = Number(espnGameId);
-  });
+  const includePostseason = currentSeasonSchedule.some((game) => game.isBowlGame);
+  const espnGameIds = await fetchGameIdsForSeason(SEASON, includePostseason);
 
   // Check for new games, such as bowl games, being added to the schedule. If there are new games
   // added, exit early since future updates will not work properly.
@@ -37,6 +35,13 @@ const updateNdSchedule = async () => {
     logger.warning(errorMessage);
     throw new Error(errorMessage);
   }
+  if (currentSeasonSchedule.length > espnGameIds.length) {
+    throw new Error(`ESPN is missing games from the ${SEASON} schedule.`);
+  }
+
+  espnGameIds.forEach((espnGameId, i) => {
+    (currentSeasonSchedule[i] as Writable<GameInfo>).espnGameId = espnGameId;
+  });
 
   const espnGameStats = await Promise.all(
     _.map(currentSeasonSchedule, (gameData) => {
@@ -129,10 +134,15 @@ const updateNdSchedule = async () => {
 
   logger.info(`Updating team records...`);
   const [notreDameWeeklyRecords, opponentRecords] = await Promise.all([
-    fetchNotreDameWeeklyRecordsForSeason(SEASON),
+    fetchNotreDameWeeklyRecordsForSeason(SEASON, includePostseason),
     Promise.all(
-      _.map(currentSeasonSchedule, ({opponentId}) =>
-        fetchTeamRecordUpThroughNotreDameGameForSeason(SEASON, opponentId)
+      _.map(currentSeasonSchedule, ({opponentId, isBowlGame}, i) =>
+        fetchTeamRecordUpThroughNotreDameGameForSeason(
+          SEASON,
+          opponentId,
+          espnGameIds[i],
+          isBowlGame
+        )
       )
     ),
   ]);
