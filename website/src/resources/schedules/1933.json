@@ -93,9 +93,25 @@
     "result": "W",
     "isHomeGame": true,
     "date": "12/02/1933",
+    "location": {
+      "city": "New York",
+      "state": "NY",
+      "stadium": "Yankee Stadium",
+      "coordinates": [40.82694, -73.92806]
+    },
     "opponentId": "ARMY",
     "score": {"away": 12, "home": 13},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 12, 0, 0], "home": [0, 0, 0, 13]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1933 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1933 chapter, opening venue heading",
+        "https://www.wikidata.org/wiki/Q675214",
+        "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
+      ]
+    }
   }
 ]

@@ -3,10 +3,21 @@
     "result": "W",
     "isHomeGame": true,
     "date": "10/01/1927",
+    "location": {
+      "city": "Notre Dame",
+      "state": "IN",
+      "stadium": "Cartier Field",
+      "coordinates": [41.701239, -86.234417]
+    },
     "opponentId": "COE",
     "score": {"away": 7, "home": 28},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "location": [
+        "University of Notre Dame Archives, 1927 Coe game, October 1 newspaper dispatch, Cartier Field dateline"
+      ]
+    }
   },
   {
     "result": "W",
@@ -20,8 +31,13 @@
     },
     "opponentId": "DET",
     "score": {"away": 20, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 7, 6, 7], "home": [0, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, 1927 Detroit game, Notre Dame and U. of D. newspaper lineup and period scores, 20–0"
+      ]
+    }
   },
   {
     "result": "W",
@@ -44,8 +60,13 @@
     },
     "opponentId": "IND",
     "score": {"away": 19, "home": 6},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 7, 6, 6], "home": [6, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, 1927 Indiana game, play-by-play, cumulative period scores of 0–6, 7–6, 13–6 and 19–6"
+      ]
+    }
   },
   {
     "result": "W",
@@ -69,10 +90,26 @@
     "result": "L",
     "isHomeGame": true,
     "date": "11/12/1927",
+    "location": {
+      "city": "New York",
+      "state": "NY",
+      "stadium": "Yankee Stadium",
+      "coordinates": [40.82694, -73.92806]
+    },
     "opponentId": "ARMY",
     "score": {"away": 18, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [6, 0, 6, 6], "home": [0, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1927 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1927 chapter, opening venue heading",
+        "https://www.wikidata.org/wiki/Q675214",
+        "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
+      ]
+    }
   },
   {
     "result": "W",

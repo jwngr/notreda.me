@@ -46,12 +46,28 @@
     "result": "W",
     "isHomeGame": true,
     "date": "10/29/1938",
+    "location": {
+      "city": "New York",
+      "state": "NY",
+      "stadium": "Yankee Stadium",
+      "coordinates": [40.82694, -73.92806]
+    },
     "opponentId": "ARMY",
     "score": {"away": 7, "home": 19},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 0, 6, 13]},
     "headCoach": "Elmer Layden",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"temperature": 56, "icon": "unknown"}
+    "weather": {"temperature": 56, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1938 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1938 chapter, opening venue heading",
+        "https://www.wikidata.org/wiki/Q675214",
+        "https://fightingirish.com/news/2018/11/15/football-new-york-not-lost-on-rockne"
+      ]
+    }
   },
   {
     "result": "W",

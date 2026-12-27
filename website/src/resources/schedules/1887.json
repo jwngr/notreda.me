@@ -12,10 +12,21 @@
     "result": "L",
     "isHomeGame": true,
     "date": "04/20/1888",
+    "location": {
+      "city": "South Bend",
+      "state": "IN",
+      "stadium": "Green Stocking Ball Park",
+      "coordinates": [41.673784, -86.265854]
+    },
     "opponentId": "MICH",
     "score": {"away": 26, "home": 6},
     "linescore": {"away": [], "home": []},
-    "headCoach": "No coach"
+    "headCoach": "No coach",
+    "sources": {
+      "location": [
+        "University of Notre Dame Archives, Notre Dame Scholastic, Michigan series report, Friday game on April 20, 1888"
+      ]
+    }
   },
   {
     "result": "L",

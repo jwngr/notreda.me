@@ -63,11 +63,22 @@
     "result": "W",
     "isHomeGame": false,
     "date": "11/20/1911",
-    "location": {"city": "Crawfordsville", "state": "IN", "coordinates": [40.04286, -86.90334]},
+    "location": {
+      "city": "Crawfordsville",
+      "state": "IN",
+      "stadium": "Ingalls Field",
+      "coordinates": [40.04286, -86.90334]
+    },
     "opponentId": "WAB",
     "score": {"away": 6, "home": 3},
     "linescore": {"away": [], "home": []},
-    "headCoach": "John L. Marks"
+    "headCoach": "John L. Marks",
+    "sources": {
+      "location": [
+        "University of Notre Dame Archives, Indianapolis Star, November 21, 1911, p. 8, Wabash game report",
+        "https://sports.wabash.edu/sports/football/schedule/1911"
+      ]
+    }
   },
   {
     "result": "T",

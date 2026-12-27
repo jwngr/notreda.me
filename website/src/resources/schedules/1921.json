@@ -58,17 +58,34 @@
     "date": "10/22/1921",
     "opponentId": "NEB",
     "score": {"away": 0, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Football Review of 1921, “Homecoming,” only touchdown in the second quarter of the 7–0 Nebraska game"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
     "date": "10/29/1921",
+    "location": {
+      "city": "Indianapolis",
+      "state": "IN",
+      "stadium": "Washington Park",
+      "coordinates": [39.76694, -86.18167]
+    },
     "opponentId": "IND",
     "score": {"away": 7, "home": 28},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "location": [
+        "University of Notre Dame Archives, Football Review of 1921, Indiana game report, opening paragraph",
+        "https://en.wikipedia.org/wiki/Washington_Park_(Indianapolis)"
+      ]
+    }
   },
   {
     "result": "W",
@@ -82,8 +99,13 @@
     },
     "opponentId": "ARMY",
     "score": {"away": 28, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 14, 7, 7], "home": [0, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1921 chapter, box score by quarter"
+      ]
+    }
   },
   {
     "result": "W",

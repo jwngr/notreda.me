@@ -124,20 +124,19 @@ export const Location: React.FC<{readonly game: GameInfo; readonly season: numbe
   let weatherContent: React.ReactNode | null = null;
   if (game.weather) {
     const weatherInfo = _getWeatherInfo(game.weather.icon);
-    if (weatherInfo) {
-      const {icon, text} = weatherInfo;
-      weatherContent = (
-        <WeatherWrapper>
-          {icon ? (
-            <WeatherIcon
-              className={`wi ${icon}`}
-              title={`Weather forecast at kickoff: ${text}`}
-            ></WeatherIcon>
-          ) : null}
-          <Temperature $isWeatherIconPresent={!!icon}>{game.weather.temperature}&deg;F</Temperature>
-        </WeatherWrapper>
-      );
-    }
+    weatherContent = (
+      <WeatherWrapper>
+        {weatherInfo && (
+          <WeatherIcon
+            className={`wi ${weatherInfo.icon}`}
+            title={`Weather forecast at kickoff: ${weatherInfo.text}`}
+          />
+        )}
+        <Temperature $isWeatherIconPresent={!!weatherInfo}>
+          {game.weather.temperature}&deg;F
+        </Temperature>
+      </WeatherWrapper>
+    );
   }
 
   return (

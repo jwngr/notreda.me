@@ -65,11 +65,25 @@
     "result": "W",
     "isHomeGame": true,
     "date": "11/08/1947",
+    "location": {
+      "city": "South Bend",
+      "state": "IN",
+      "stadium": "Notre Dame Stadium",
+      "coordinates": [41.698399, -86.233917]
+    },
     "opponentId": "ARMY",
     "score": {"away": 7, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [13, 0, 7, 7]},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 1}, "away": {"ap": 9}}
+    "rankings": {"home": {"ap": 1}, "away": {"ap": 9}},
+    "sources": {
+      "linescore": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1947 chapter, box score by quarter"
+      ],
+      "location": [
+        "University of Notre Dame Archives, Army–Notre Dame series history, 1947 chapter, opening venue heading"
+      ]
+    }
   },
   {
     "result": "W",
