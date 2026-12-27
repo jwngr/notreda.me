@@ -1,11 +1,11 @@
 import React from 'react';
 import styled from 'styled-components';
 
-import abcLogo from '../../images/tvLogos/abc.png';
+import abcLogo from '../../images/tvLogos/abc.png?no-inline';
 import accnLogo from '../../images/tvLogos/accn.png';
 import cbsLogo from '../../images/tvLogos/cbs.png';
-import cbssnLogo from '../../images/tvLogos/cbssn.png';
-import cstvLogo from '../../images/tvLogos/cstv.png';
+import cbssnLogo from '../../images/tvLogos/cbssn.png?no-inline';
+import cstvLogo from '../../images/tvLogos/cstv.png?no-inline';
 import espnLogo from '../../images/tvLogos/espn.png';
 import espn2Logo from '../../images/tvLogos/espn2.png';
 import foxLogo from '../../images/tvLogos/fox.png';
@@ -13,7 +13,7 @@ import hboMaxLogo from '../../images/tvLogos/hboMax.png';
 import nbcLogo from '../../images/tvLogos/nbc.png';
 import nbcsnLogo from '../../images/tvLogos/nbcsn.png';
 import pac12NetworkLogo from '../../images/tvLogos/pacn.png';
-import peacockLogo from '../../images/tvLogos/peacock.png';
+import peacockLogo from '../../images/tvLogos/peacock.png?no-inline';
 import tbsLogo from '../../images/tvLogos/tbs.png';
 import tntLogo from '../../images/tvLogos/tnt.png';
 import truTVLogo from '../../images/tvLogos/trutv.png';
