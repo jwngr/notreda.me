@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 06, 1997 17:30:00 GMT-0400",
+    "date": "Sat Sep 06, 1997 13:45:00 GMT-0500",
     "opponentId": "GT",
     "score": {"away": 13, "home": 17},
     "linescore": {"away": [0, 10, 0, 3], "home": [7, 3, 0, 7]},
@@ -72,7 +72,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -122,7 +125,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 13, 1997 18:30:00 GMT-0400",
+    "date": "Sat Sep 13, 1997 14:40:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -198,7 +201,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -248,7 +254,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 20, 1997 17:30:00 GMT-0400",
+    "date": "Sat Sep 20, 1997 13:41:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 23, "home": 7},
     "linescore": {"away": [14, 3, 3, 3], "home": [0, 7, 0, 0]},
@@ -318,7 +324,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -368,7 +377,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 27, 1997 18:30:00 GMT-0400",
+    "date": "Sat Sep 27, 1997 15:38:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -428,7 +437,8 @@
           "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
         ],
         "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"]
-      }
+      },
+      "date": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"]
     },
     "stats": {
       "home": {
@@ -478,7 +488,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 04, 1997 18:30:00 GMT-0400",
+    "date": "Sat Oct 04, 1997 12:40:00 GMT-0700",
     "location": {
       "city": "Stanford",
       "state": "CA",
@@ -554,7 +564,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -604,7 +617,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 11, 1997 18:30:00 GMT-0400",
+    "date": "Sat Oct 11, 1997 15:30:00 GMT-0400",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -679,7 +692,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -729,7 +745,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 18, 1997 17:30:00 GMT-0400",
+    "date": "Sat Oct 18, 1997 14:42:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 20, "home": 17},
     "linescore": {"away": [7, 7, 3, 3], "home": [14, 3, 0, 0]},
@@ -798,7 +814,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=2",
+        "https://archives.nd.edu/observer/1997-10-17_v31_040.pdf#page=32"
+      ]
     },
     "stats": {
       "home": {
@@ -848,7 +868,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 25, 1997 17:30:00 GMT-0400",
+    "date": "Sat Oct 25, 1997 13:42:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 20, "home": 52},
     "linescore": {"away": [0, 7, 10, 3], "home": [14, 14, 3, 21]},
@@ -917,7 +937,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -967,7 +990,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 01, 1997 16:30:00 GMT-0500",
+    "date": "Sat Nov 01, 1997 13:40:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 17, "home": 21},
     "linescore": {"away": [7, 3, 7, 0], "home": [7, 0, 7, 7]},
@@ -1036,7 +1059,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -1086,7 +1112,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 15, 1997 18:30:00 GMT-0500",
+    "date": "Sat Nov 15, 1997 14:40:00 GMT-0600",
     "location": {
       "city": "Baton Rouge",
       "state": "LA",
@@ -1162,7 +1188,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -1212,7 +1241,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 22, 1997 16:30:00 GMT-0500",
+    "date": "Sat Nov 22, 1997 13:40:00 GMT-0500",
     "opponentId": "WVU",
     "score": {"away": 14, "home": 21},
     "linescore": {"away": [7, 7, 0, 0], "home": [0, 14, 0, 7]},
@@ -1282,7 +1311,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -1332,7 +1364,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 29, 1997 22:30:00 GMT-0500",
+    "date": "Sat Nov 29, 1997 15:37:00 GMT-1000",
     "location": {
       "city": "Honolulu",
       "state": "HI",
@@ -1407,7 +1439,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=1",
+        "https://en.wikipedia.org/wiki/1997_Hawaii_Rainbow_Warriors_football_team"
+      ]
     },
     "stats": {
       "home": {

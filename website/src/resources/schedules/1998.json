@@ -3,7 +3,7 @@
     "result": "W",
     "isHomeGame": true,
     "isCollegeGameDay": true,
-    "date": "Sat Sep 05, 1998 17:30:00 GMT-0400",
+    "date": "Sat Sep 05, 1998 14:41:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 20, "home": 36},
     "linescore": {"away": [3, 10, 0, 7], "home": [3, 3, 17, 13]},
@@ -73,7 +73,12 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=1",
+        "https://mgoblue.com/sports/football/stats/1998/notre-dame/boxscore/2666",
+        "https://mgoblue.com/news/1998/9/5/football-michigan-suffers-season-opening-defeat-at-notre-dame"
+      ]
     },
     "stats": {
       "home": {
@@ -123,7 +128,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 12, 1998 23:00:00 GMT-0400",
+    "date": "Sat Sep 12, 1998 20:00:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -199,7 +204,8 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": ["https://msuspartans.com/sports/football/schedule/1998"]
     },
     "stats": {
       "home": {
@@ -249,7 +255,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 26, 1998 17:30:00 GMT-0400",
+    "date": "Sat Sep 26, 1998 13:38:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 30, "home": 31},
     "linescore": {"away": [14, 10, 3, 3], "home": [0, 14, 7, 10]},
@@ -319,7 +325,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -369,7 +378,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 03, 1998 17:30:00 GMT-0400",
+    "date": "Sat Oct 03, 1998 13:36:00 GMT-0500",
     "opponentId": "STAN",
     "score": {"away": 17, "home": 35},
     "linescore": {"away": [3, 0, 0, 14], "home": [21, 7, 7, 0]},
@@ -439,7 +448,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Stanford-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -489,7 +501,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 10, 1998 18:30:00 GMT-0400",
+    "date": "Sat Oct 10, 1998 12:36:00 GMT-0700",
     "location": {
       "city": "Tempe",
       "state": "AZ",
@@ -562,7 +574,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Arizona-State-Full-Book.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -610,7 +625,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 24, 1998 17:30:00 GMT-0400",
+    "date": "Sat Oct 24, 1998 13:37:00 GMT-0500",
     "opponentId": "ARMY",
     "score": {"away": 17, "home": 20},
     "linescore": {"away": [3, 7, 0, 7], "home": [3, 7, 7, 3]},
@@ -680,7 +695,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Army-Full-Book.pdf#page=11"
+      ]
     },
     "stats": {
       "home": {
@@ -730,7 +748,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 31, 1998 17:30:00 GMT-0500",
+    "date": "Sat Oct 31, 1998 14:38:00 GMT-0500",
     "opponentId": "BAY",
     "score": {"away": 3, "home": 27},
     "linescore": {"away": [0, 3, 0, 0], "home": [3, 14, 7, 3]},
@@ -800,7 +818,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -850,7 +871,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 07, 1998 15:00:00 GMT-0500",
+    "date": "Sat Nov 07, 1998 12:00:00 GMT-0500",
     "location": {
       "city": "Chestnut Hill",
       "state": "MA",
@@ -926,7 +947,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -976,7 +1000,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 14, 1998 18:30:00 GMT-0500",
+    "date": "Sat Nov 14, 1998 15:35:00 GMT-0500",
     "location": {
       "city": "Landover",
       "state": "MD",
@@ -1052,7 +1076,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -1102,7 +1129,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 21, 1998 16:30:00 GMT-0500",
+    "date": "Sat Nov 21, 1998 13:42:00 GMT-0500",
     "opponentId": "LSU",
     "score": {"away": 36, "home": 39},
     "linescore": {"away": [7, 14, 13, 2], "home": [7, 7, 13, 12]},
@@ -1172,7 +1199,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -1222,7 +1252,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 28, 1998 23:00:00 GMT-0500",
+    "date": "Sat Nov 28, 1998 17:09:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -1298,7 +1328,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -1350,7 +1383,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Fri Jan 01, 1999 15:00:00 GMT-0500",
+    "date": "Fri Jan 01, 1999 12:30:00 GMT-0500",
     "location": {
       "city": "Jacksonville",
       "state": "FL",
@@ -1468,7 +1501,8 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
         ]
-      }
+      },
+      "date": ["https://fightingirish.com/news/1999/06/20/toyota-gator-bowl-game-notes"]
     }
   }
 ]

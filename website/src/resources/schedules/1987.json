@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 12, 1987 18:30:00 GMT-0400",
+    "date": "Sat Sep 12, 1987 15:30:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -62,7 +62,8 @@
           "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
         ],
         "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1987-09-11_v21_014.pdf#page=9"]
     },
     "stats": {
       "home": {
@@ -108,7 +109,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 19, 1987 22:45:00 GMT-0400",
+    "date": "Sat Sep 19, 1987 18:45:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 8, "home": 31},
     "linescore": {"away": [0, 0, 0, 8], "home": [19, 5, 7, 0]},
@@ -133,7 +134,11 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
         "fumbles": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162",
+        "https://archives.nd.edu/observer/1987-09-18_v21_019.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -173,7 +178,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 26, 1987 15:00:00 GMT-0400",
+    "date": "Sat Sep 26, 1987 11:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -206,7 +211,12 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
         "fumbles": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v21/1987-09-25_v21_024.pdf#page=3",
+        "https://crkennedyfootball.com/PDF/1987-09-25-CRWash.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -246,7 +256,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 10, 1987 22:00:00 GMT-0400",
+    "date": "Sat Oct 10, 1987 19:00:00 GMT-0400",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -277,7 +287,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
         "fumbles": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -317,7 +330,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 17, 1987 18:30:00 GMT-0400",
+    "date": "Sat Oct 17, 1987 13:30:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -339,7 +352,10 @@
           "https://archives.nd.edu/Football/Football-1987s.pdf#page=23",
           "https://www.latimes.com/archives/la-xpm-1987-10-18-sp-15075-story.html"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {"rushYards": 269},
@@ -349,7 +365,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 24, 1987 17:30:00 GMT-0400",
+    "date": "Sat Oct 24, 1987 12:45:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 15, "home": 26},
     "linescore": {"away": [7, 0, 0, 8], "home": [3, 17, 6, 0]},
@@ -374,7 +390,12 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
         "fumbles": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/1987-10-15_v21_038.pdf#page=14",
+        "https://crkennedyfootball.com/PDF/1987-10-23-CRJeff.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -414,7 +435,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 31, 1987 15:00:00 GMT-0500",
+    "date": "Sat Oct 31, 1987 12:00:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 13, "home": 56},
     "linescore": {"away": [0, 6, 0, 7], "home": [14, 21, 14, 7]},
@@ -437,7 +458,8 @@
         "penalties": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
         "penaltyYards": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v21/1987-10-30_v21_042.pdf#page=9"]
     },
     "stats": {
       "home": {
@@ -475,7 +497,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 07, 1987 15:00:00 GMT-0500",
+    "date": "Sat Nov 07, 1987 12:00:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 25, "home": 32},
     "linescore": {"away": [7, 10, 8, 0], "home": [6, 0, 12, 14]},
@@ -499,7 +521,8 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
         "fumbles": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1987-11-06_v21_047.pdf#page=1"]
     },
     "stats": {
       "home": {
@@ -539,7 +562,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 14, 1987 17:30:00 GMT-0500",
+    "date": "Sat Nov 14, 1987 14:45:00 GMT-0500",
     "opponentId": "BAMA",
     "score": {"away": 6, "home": 37},
     "linescore": {"away": [3, 3, 0, 0], "home": [3, 17, 3, 14]},
@@ -564,7 +587,11 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
         "fumbles": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/1987-11-13_v21_052.pdf#page=13",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -604,7 +631,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 21, 1987 15:00:00 GMT-0500",
+    "date": "Sat Nov 21, 1987 12:00:00 GMT-0500",
     "location": {
       "city": "University Park",
       "state": "PA",
@@ -620,14 +647,17 @@
     "weather": {"temperature": 21, "icon": "unknown"},
     "sources": {
       "linescore": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=43"],
-      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=41"]}
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=41"]},
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {"home": {"totalYards": 312}, "away": {}}
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 28, 1987 18:30:00 GMT-0500",
+    "date": "Sat Nov 28, 1987 15:30:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -658,7 +688,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
         "fumbles": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -700,7 +733,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Fri Jan 01, 1988 16:30:00 GMT-0500",
+    "date": "Fri Jan 01, 1988 12:30:00 GMT-0600",
     "location": {
       "city": "Dallas",
       "state": "TX",
@@ -793,7 +826,10 @@
         "fumbles": [
           "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
         ]
-      }
+      },
+      "date": [
+        "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/30964fe3-4641-41d2-93f9-ac1bd221ac89/content#page=14"
+      ]
     }
   }
 ]

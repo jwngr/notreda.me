@@ -3,7 +3,7 @@
     "result": "L",
     "isHomeGame": false,
     "isCollegeGameDay": true,
-    "date": "Sat Sep 08, 2001 23:00:00 GMT-0400",
+    "date": "Sat Sep 08, 2001 19:08:00 GMT-0500",
     "location": {
       "city": "Lincoln",
       "state": "NE",
@@ -55,7 +55,8 @@
         "possession": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
         "fumblesLost": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
         "fumbles": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"]
-      }
+      },
+      "date": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"]
     },
     "stats": {
       "home": {
@@ -105,7 +106,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 22, 2001 17:30:00 GMT-0400",
+    "date": "Sat Sep 22, 2001 13:46:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 17, "home": 10},
     "linescore": {"away": [3, 7, 0, 7], "home": [0, 10, 0, 0]},
@@ -175,7 +176,8 @@
           "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
         ],
         "fumbles": ["https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"]
-      }
+      },
+      "date": ["https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"]
     },
     "stats": {
       "home": {
@@ -225,7 +227,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 29, 2001 18:30:00 GMT-0400",
+    "date": "Sat Sep 29, 2001 14:37:00 GMT-0500",
     "location": {
       "city": "College Station",
       "state": "TX",
@@ -294,7 +296,8 @@
           "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
         ],
         "fumbles": ["https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"]
-      }
+      },
+      "date": ["https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"]
     },
     "stats": {
       "home": {
@@ -344,7 +347,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 06, 2001 17:30:00 GMT-0400",
+    "date": "Sat Oct 06, 2001 13:40:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 7, "home": 24},
     "linescore": {"away": [0, 7, 0, 0], "home": [7, 0, 10, 7]},
@@ -377,7 +380,8 @@
         "possession": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
         "fumblesLost": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
         "fumbles": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"]
-      }
+      },
+      "date": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"]
     },
     "stats": {
       "home": {
@@ -427,7 +431,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 13, 2001 17:30:00 GMT-0400",
+    "date": "Sat Oct 13, 2001 13:40:00 GMT-0500",
     "opponentId": "WVU",
     "score": {"away": 24, "home": 34},
     "linescore": {"away": [10, 0, 14, 0], "home": [10, 7, 7, 10]},
@@ -490,7 +494,8 @@
           "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
         ],
         "fumbles": ["https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"]
-      }
+      },
+      "date": ["https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"]
     },
     "stats": {
       "home": {
@@ -540,7 +545,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 20, 2001 17:30:00 GMT-0400",
+    "date": "Sat Oct 20, 2001 13:40:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 16, "home": 27},
     "linescore": {"away": [7, 6, 3, 0], "home": [3, 7, 7, 10]},
@@ -573,7 +578,8 @@
         "possession": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
         "fumblesLost": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
         "fumbles": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"]
-      }
+      },
+      "date": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"]
     },
     "stats": {
       "home": {
@@ -623,7 +629,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 27, 2001 22:30:00 GMT-0400",
+    "date": "Sat Oct 27, 2001 19:45:00 GMT-0400",
     "location": {
       "city": "Chestnut Hill",
       "state": "MA",
@@ -686,7 +692,8 @@
           "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
         ],
         "fumbles": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"]
-      }
+      },
+      "date": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"]
     },
     "stats": {
       "home": {
@@ -736,7 +743,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 03, 2001 17:30:00 GMT-0500",
+    "date": "Sat Nov 03, 2001 14:36:00 GMT-0500",
     "opponentId": "TENN",
     "score": {"away": 28, "home": 18},
     "linescore": {"away": [0, 7, 14, 7], "home": [0, 3, 7, 8]},
@@ -782,7 +789,8 @@
         "possession": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
         "fumblesLost": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
         "fumbles": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"]
-      }
+      },
+      "date": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"]
     },
     "stats": {
       "home": {
@@ -832,7 +840,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 17, 2001 16:00:00 GMT-0500",
+    "date": "Sat Nov 17, 2001 14:39:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 16, "home": 34},
     "linescore": {"away": [10, 3, 0, 3], "home": [10, 7, 7, 10]},
@@ -905,7 +913,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=1",
+        "https://fightingirish.com/news/2001/11/11/irish-prepare-to-host-navy"
+      ]
     },
     "stats": {
       "home": {
@@ -955,7 +967,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 24, 2001 23:00:00 GMT-0500",
+    "date": "Sat Nov 24, 2001 17:00:00 GMT-0800",
     "location": {
       "city": "Stanford",
       "state": "CA",
@@ -1035,7 +1047,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -1085,7 +1100,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Dec 01, 2001 18:30:00 GMT-0500",
+    "date": "Sat Dec 01, 2001 16:37:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -1164,7 +1179,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=1",
+        "https://purduesports.com/purdue-notre-dame-football-game-to-kick-off-at-430-pm-on-dec-1"
+      ]
     },
     "stats": {
       "home": {

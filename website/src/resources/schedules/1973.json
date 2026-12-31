@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 22, 1973 17:30:00 GMT-0400",
+    "date": "Sat Sep 22, 1973 13:30:00 GMT-0500",
     "opponentId": "NW",
     "score": {"away": 0, "home": 44},
     "linescore": {"away": [0, 0, 0, 0], "home": [16, 21, 0, 7]},
@@ -11,14 +11,17 @@
     "weather": {"icon": "partly-cloudy-day", "temperature": 76},
     "sources": {
       "linescore": ["https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"],
-      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"]}
+      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"]},
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {"home": {"totalYards": 473}, "away": {"totalYards": 146}}
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 29, 1973 16:50:00 GMT-0400",
+    "date": "Sat Sep 29, 1973 12:50:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -41,14 +44,17 @@
         "passYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"],
         "rushYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"],
         "totalYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {"home": {"passYards": 153, "rushYards": 33, "totalYards": 186}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 06, 1973 17:30:00 GMT-0400",
+    "date": "Sat Oct 06, 1973 13:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 10, "home": 14},
     "linescore": {"away": [0, 0, 3, 7], "home": [0, 14, 0, 0]},
@@ -62,7 +68,10 @@
         "totalYards": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
         "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {"firstDowns": 17, "totalYards": 299, "interceptionsThrown": 2, "fumblesLost": 3},
@@ -72,7 +81,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 13, 1973 23:05:00 GMT-0400",
+    "date": "Sat Oct 13, 1973 19:30:00 GMT-0500",
     "location": {
       "city": "Houston",
       "state": "TX",
@@ -92,7 +101,11 @@
         "rushYards": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
         "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1973-10-12_v08_028.pdf#page=12",
+        "https://archives.nd.edu/dir/DIR_1973_1974.pdf#page=8"
+      ]
     },
     "stats": {
       "home": {"totalYards": 142, "interceptionsThrown": 2, "fumblesLost": 2},
@@ -102,7 +115,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 20, 1973 17:00:00 GMT-0400",
+    "date": "Sat Oct 20, 1973 14:00:00 GMT-0400",
     "location": {
       "city": "West Point",
       "state": "NY",
@@ -137,13 +150,16 @@
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
         "https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 27, 1973 16:50:00 GMT-0400",
+    "date": "Sat Oct 27, 1973 12:50:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 14, "home": 23},
     "linescore": {"away": [7, 0, 7, 0], "home": [3, 10, 10, 0]},
@@ -161,14 +177,17 @@
         "rushYards": [
           "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {"home": {"rushYards": 318}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 03, 1973 16:30:00 GMT-0500",
+    "date": "Sat Nov 03, 1973 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 44},
     "linescore": {"away": [0, 0, 0, 7], "home": [7, 7, 14, 16]},
@@ -179,13 +198,16 @@
       "linescore": [
         "https://archives.nd.edu/observer/1973-11-05_v08_040.pdf#page=8",
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 10, 1973 16:30:00 GMT-0500",
+    "date": "Sat Nov 10, 1973 13:30:00 GMT-0500",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -202,13 +224,17 @@
       "linescore": [
         "https://archives.nd.edu/observer/1973-11-12_v08_045.pdf#page=8",
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ],
+      "date": [
+        "https://archives.nd.edu/observer/1973-11-09_v08_044.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Thu Nov 22, 1973 16:20:00 GMT-0500",
+    "date": "Thu Nov 22, 1973 13:20:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 15, "home": 48},
     "linescore": {"away": [0, 6, 3, 6], "home": [28, 6, 0, 14]},
@@ -223,13 +249,16 @@
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
         "https://archives.nd.edu/observer/1973-11-27_v08_050.pdf#page=12"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Dec 01, 1973 23:15:00 GMT-0500",
+    "date": "Sat Dec 01, 1973 19:30:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -256,6 +285,10 @@
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
         "https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"
+      ],
+      "date": [
+        "https://archives.nd.edu/observer/1973-11-30_v08_053.pdf#page=12",
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
       ]
     }
   },
@@ -264,7 +297,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Dec 31, 1973 23:00:00 GMT-0500",
+    "date": "Mon Dec 31, 1973 19:15:00 GMT-0600",
     "location": {
       "city": "New Orleans",
       "state": "LA",
@@ -357,7 +390,11 @@
         "fumbles": [
           "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
         ]
-      }
+      },
+      "date": [
+        "https://allstatesugarbowl.org/sports/2022/4/8/past-sugar-bowl-game-information",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     }
   }
 ]

@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Thu Aug 31, 1989 23:00:00 GMT-0400",
+    "date": "Thu Aug 31, 1989 19:30:00 GMT-0400",
     "opponentId": "UVA",
     "score": {"away": 13, "home": 36},
     "linescore": {"away": [0, 0, 0, 13], "home": [19, 14, 0, 3]},
@@ -29,7 +29,12 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=13"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=13"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=13"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v23/1989-08-31_v23_004.pdf#page=9",
+        "https://richesmi.cah.ucf.edu/sanford_herald/files/original/97801b822c544e500a42b243cff1139f.pdf#page=10",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=163"
+      ]
     },
     "stats": {
       "home": {
@@ -73,7 +78,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 16, 1989 18:30:00 GMT-0400",
+    "date": "Sat Sep 16, 1989 15:30:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -125,7 +130,8 @@
           "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
         ],
         "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v23/1989-09-15_v23_015.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -171,7 +177,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 23, 1989 17:30:00 GMT-0400",
+    "date": "Sat Sep 23, 1989 13:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 13, "home": 21},
     "linescore": {"away": [0, 6, 7, 0], "home": [7, 7, 0, 7]},
@@ -197,7 +203,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=21"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=21"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=21"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/1989-09-22_v23_020.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -239,7 +246,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 30, 1989 15:00:00 GMT-0400",
+    "date": "Sat Sep 30, 1989 11:10:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -270,7 +277,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=25"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=25"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=25"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1989-09-29_v23_025.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -312,7 +320,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 07, 1989 19:00:00 GMT-0400",
+    "date": "Sat Oct 07, 1989 13:00:00 GMT-0700",
     "location": {
       "city": "Stanford",
       "state": "CA",
@@ -343,7 +351,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=29"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=29"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=29"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=163"
+      ]
     },
     "stats": {
       "home": {
@@ -385,7 +396,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 14, 1989 22:00:00 GMT-0400",
+    "date": "Sat Oct 14, 1989 17:00:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -417,7 +428,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=33"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=33"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=33"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1989-10-13_v23_035.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -459,7 +471,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 21, 1989 18:30:00 GMT-0400",
+    "date": "Sat Oct 21, 1989 14:30:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 24, "home": 28},
     "linescore": {"away": [14, 3, 0, 7], "home": [7, 0, 7, 14]},
@@ -485,7 +497,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=37"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=37"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=37"]
-      }
+      },
+      "date": ["https://www.crkennedyfootball.com/PDF/1989-10-20-DubSenior.pdf#page=1"]
     },
     "stats": {
       "home": {
@@ -527,7 +540,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 28, 1989 20:00:00 GMT-0400",
+    "date": "Sat Oct 28, 1989 16:00:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 7, "home": 45},
     "linescore": {"away": [7, 0, 0, 0], "home": [2, 15, 21, 7]},
@@ -554,7 +567,10 @@
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=41"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=41"],
         "interceptionsThrown": ["https://archives.nd.edu/observer/1989-10-31_v23_041.pdf#page=22"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=163"
+      ]
     },
     "stats": {
       "home": {
@@ -597,7 +613,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 04, 1989 15:00:00 GMT-0500",
+    "date": "Sat Nov 04, 1989 12:10:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 41},
     "linescore": {"away": [0, 0, 0, 0], "home": [14, 10, 3, 14]},
@@ -621,7 +637,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=45"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=45"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=45"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1989-11-03_v23_044.pdf#page=13"]
     },
     "stats": {
       "home": {
@@ -659,7 +676,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 11, 1989 15:00:00 GMT-0500",
+    "date": "Sat Nov 11, 1989 12:10:00 GMT-0500",
     "opponentId": "SMU",
     "score": {"away": 6, "home": 59},
     "linescore": {"away": [0, 6, 0, 0], "home": [7, 35, 10, 7]},
@@ -685,7 +702,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=48"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=48"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=48"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v23/1989-11-10_v23_049.pdf#page=13"]
     },
     "stats": {
       "home": {
@@ -727,7 +745,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 18, 1989 17:30:00 GMT-0500",
+    "date": "Sat Nov 18, 1989 14:30:00 GMT-0500",
     "location": {
       "city": "University Park",
       "state": "PA",
@@ -758,7 +776,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=52"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=52"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=52"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1989-11-17_v23_054.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -800,7 +819,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 25, 1989 21:30:00 GMT-0500",
+    "date": "Sat Nov 25, 1989 18:30:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -833,7 +852,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=56"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=56"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1989s.pdf#page=56"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=163"
+      ]
     },
     "stats": {
       "home": {
@@ -879,7 +901,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 01, 1990 23:00:00 GMT-0500",
+    "date": "Mon Jan 01, 1990 20:00:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -997,7 +1019,10 @@
         "fumbles": [
           "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=163"
+      ]
     }
   }
 ]

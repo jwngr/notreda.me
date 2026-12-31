@@ -2,7 +2,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 13, 1986 18:30:00 GMT-0400",
+    "date": "Sat Sep 13, 1986 14:35:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 24, "home": 23},
     "linescore": {"away": [7, 3, 14, 0], "home": [7, 7, 6, 3]},
@@ -30,7 +30,8 @@
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=13"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=13"],
         "possession": ["https://bentley.umich.edu/athdept/football/fbstats/1986/1986nd.pdf#page=15"]
-      }
+      },
+      "date": ["https://bentley.umich.edu/athdept/football/fbstats/1986/1986nd.pdf#page=2"]
     },
     "stats": {
       "home": {
@@ -76,7 +77,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 20, 1986 17:30:00 GMT-0400",
+    "date": "Sat Sep 20, 1986 14:30:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -109,7 +110,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=17"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=17"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=17"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=161"
+      ]
     },
     "stats": {
       "home": {
@@ -153,7 +157,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 27, 1986 18:30:00 GMT-0400",
+    "date": "Sat Sep 27, 1986 14:30:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 9, "home": 41},
     "linescore": {"away": [0, 0, 6, 3], "home": [10, 14, 3, 14]},
@@ -179,7 +183,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=21"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=21"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=21"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v21/1986-09-26_v21_023.pdf#page=17"]
     },
     "stats": {
       "home": {
@@ -223,7 +228,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 04, 1986 18:30:00 GMT-0400",
+    "date": "Sat Oct 04, 1986 14:30:00 GMT-0500",
     "location": {
       "city": "Birmingham",
       "state": "AL",
@@ -259,7 +264,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=25"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=25"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=25"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1986-10-03_v21_028.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -303,7 +309,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 11, 1986 15:30:00 GMT-0400",
+    "date": "Sat Oct 11, 1986 11:30:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 10, "home": 9},
     "linescore": {"away": [0, 0, 7, 3], "home": [0, 6, 0, 3]},
@@ -329,7 +335,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=29"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=29"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=29"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v21/1986-10-10_v21_033.pdf#page=1"]
     },
     "stats": {
       "home": {
@@ -373,7 +380,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 18, 1986 15:30:00 GMT-0400",
+    "date": "Sat Oct 18, 1986 11:38:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 3, "home": 31},
     "linescore": {"away": [3, 0, 0, 0], "home": [7, 10, 14, 0]},
@@ -399,7 +406,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=33"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=33"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=33"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1986-10-17_v21_038.pdf#page=9"]
     },
     "stats": {
       "home": {
@@ -443,7 +451,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 01, 1986 22:00:00 GMT-0500",
+    "date": "Sat Nov 01, 1986 19:05:00 GMT-0500",
     "location": {
       "city": "Baltimore",
       "state": "MD",
@@ -475,7 +483,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=37"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=37"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=37"]
-      }
+      },
+      "date": [
+        "https://navysports.com/news/2014/10/27/mids_and_irish_battle_in_prime_time_showdown_at_fedexfield.aspx"
+      ]
     },
     "stats": {
       "home": {
@@ -519,7 +530,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 08, 1986 16:00:00 GMT-0500",
+    "date": "Sat Nov 08, 1986 13:00:00 GMT-0500",
     "opponentId": "SMU",
     "score": {"away": 29, "home": 61},
     "linescore": {"away": [7, 7, 8, 7], "home": [10, 20, 14, 17]},
@@ -544,7 +555,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=41"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=41"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=41"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v21/1986-11-07_v21_047.pdf#page=1"]
     },
     "stats": {
       "home": {
@@ -588,7 +600,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 15, 1986 18:30:00 GMT-0500",
+    "date": "Sat Nov 15, 1986 15:30:00 GMT-0500",
     "opponentId": "PSU",
     "score": {"away": 24, "home": 19},
     "linescore": {"away": [7, 3, 7, 7], "home": [0, 6, 7, 6]},
@@ -615,7 +627,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=45"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=45"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=45"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v21/1986-11-15_v21_053.pdf#page=7"]
     },
     "stats": {
       "home": {
@@ -659,7 +672,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 22, 1986 22:30:00 GMT-0500",
+    "date": "Sat Nov 22, 1986 18:45:00 GMT-0600",
     "location": {
       "city": "Baton Rouge",
       "state": "LA",
@@ -692,7 +705,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=49"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=49"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=49"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v21/1986-11-20_v21_056.pdf#page=5"]
     },
     "stats": {
       "home": {
@@ -736,7 +750,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 29, 1986 18:30:00 GMT-0500",
+    "date": "Sat Nov 29, 1986 12:30:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -769,7 +783,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=55"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=55"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=55"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=161"
+      ]
     },
     "stats": {
       "home": {

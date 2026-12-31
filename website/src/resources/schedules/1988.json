@@ -119,7 +119,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 17, 1988 15:00:00 GMT-0400",
+    "date": "Sat Sep 17, 1988 12:00:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -152,7 +152,12 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"]
-      }
+      },
+      "date": [
+        "https://www.crkennedyfootball.com/PDF/1988-09-16-CRJeff.pdf#page=3",
+        "https://en.wikipedia.org/wiki/1988_Michigan_State_Spartans_football_team",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -196,7 +201,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 24, 1988 15:00:00 GMT-0400",
+    "date": "Sat Sep 24, 1988 12:10:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 7, "home": 52},
     "linescore": {"away": [0, 0, 0, 7], "home": [14, 28, 3, 7]},
@@ -222,7 +227,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/v22/1988-09-23_v22_024.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -266,7 +275,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 01, 1988 22:00:00 GMT-0400",
+    "date": "Sat Oct 01, 1988 18:07:00 GMT-0500",
     "opponentId": "STAN",
     "score": {"away": 14, "home": 42},
     "linescore": {"away": [0, 7, 7, 0], "home": [6, 22, 7, 7]},
@@ -293,7 +302,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/v22/1988-09-30_v22_029.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -337,7 +347,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 08, 1988 19:00:00 GMT-0400",
+    "date": "Sat Oct 08, 1988 16:00:00 GMT-0400",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -370,7 +380,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1988-10-07_v22_034.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -414,7 +425,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 15, 1988 17:30:00 GMT-0400",
+    "date": "Sat Oct 15, 1988 13:30:00 GMT-0500",
     "opponentId": "MIAMI",
     "score": {"away": 30, "home": 31},
     "linescore": {"away": [0, 21, 0, 9], "home": [7, 14, 10, 0]},
@@ -441,7 +452,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1988-10-13_v22_038.pdf#page=16",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -485,7 +500,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 22, 1988 15:00:00 GMT-0400",
+    "date": "Sat Oct 22, 1988 11:00:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 13, "home": 41},
     "linescore": {"away": [3, 10, 0, 0], "home": [7, 13, 14, 7]},
@@ -511,7 +526,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {
@@ -555,7 +573,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 29, 1988 15:00:00 GMT-0400",
+    "date": "Sat Oct 29, 1988 12:10:00 GMT-0400",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 22},
     "linescore": {"away": [0, 0, 7, 0], "home": [7, 9, 6, 0]},
@@ -581,7 +599,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/v22/1988-10-28_v22_042.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -625,7 +644,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 05, 1988 15:00:00 GMT-0500",
+    "date": "Sat Nov 05, 1988 12:10:00 GMT-0500",
     "opponentId": "RICE",
     "score": {"away": 11, "home": 54},
     "linescore": {"away": [3, 3, 0, 5], "home": [14, 17, 7, 16]},
@@ -652,7 +671,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1988-11-04_v22_047.pdf#page=14"]
     },
     "stats": {
       "home": {
@@ -696,7 +716,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 19, 1988 15:00:00 GMT-0500",
+    "date": "Sat Nov 19, 1988 12:18:00 GMT-0500",
     "opponentId": "PSU",
     "score": {"away": 3, "home": 21},
     "linescore": {"away": [0, 3, 0, 0], "home": [7, 7, 7, 0]},
@@ -727,7 +747,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v22/1988-11-18_v22_057.pdf#page=11"]
     },
     "stats": {
       "home": {
@@ -771,7 +792,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 26, 1988 18:30:00 GMT-0500",
+    "date": "Sat Nov 26, 1988 12:30:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -804,7 +825,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1988-11-21_v22_058.pdf#page=14"]
     },
     "stats": {
       "home": {
@@ -850,7 +872,7 @@
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 02, 1989 19:30:00 GMT-0500",
+    "date": "Mon Jan 02, 1989 14:30:00 GMT-0700",
     "location": {
       "city": "Tempe",
       "state": "AZ",
@@ -884,7 +906,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
     },
     "stats": {
       "home": {

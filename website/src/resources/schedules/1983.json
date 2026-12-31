@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 10, 1983 17:30:00 GMT-0400",
+    "date": "Sat Sep 10, 1983 13:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -32,7 +32,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1983.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=11"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=11"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/v18/1983-09-09_v18_010.pdf#page=10"]
     },
     "stats": {
       "home": {
@@ -72,7 +73,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 17, 1983 17:30:00 GMT-0400",
+    "date": "Sat Sep 17, 1983 13:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 28, "home": 23},
     "linescore": {"away": [7, 14, 0, 7], "home": [14, 7, 0, 2]},
@@ -98,7 +99,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1983.pdf#page=15"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=15"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=15"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1983-09-16_v18_015.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -226,7 +228,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 01, 1983 18:30:00 GMT-0400",
+    "date": "Sat Oct 01, 1983 13:30:00 GMT-0600",
     "location": {
       "city": "Boulder",
       "state": "CO",
@@ -258,7 +260,8 @@
         "possession": ["https://archives.nd.edu/Football/Football-1983.pdf#page=23"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=23"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=23"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/v18/1983-09-30_v18_026.pdf#page=10"]
     },
     "stats": {
       "home": {
@@ -304,7 +307,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 08, 1983 22:00:00 GMT-0400",
+    "date": "Sat Oct 08, 1983 19:00:00 GMT-0400",
     "location": {
       "city": "Columbia",
       "state": "SC",
@@ -336,7 +339,8 @@
         "possession": ["https://archives.nd.edu/Football/Football-1983.pdf#page=27"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=27"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=27"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/1983-10-07_v18_031.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -382,7 +386,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 15, 1983 16:00:00 GMT-0400",
+    "date": "Sat Oct 15, 1983 14:00:00 GMT-0400",
     "opponentId": "ARMY",
     "score": {"away": 0, "home": 42},
     "linescore": {"away": [0, 0, 0, 0], "home": [21, 0, 14, 7]},
@@ -408,7 +412,11 @@
         "possession": ["https://archives.nd.edu/Football/Football-1983.pdf#page=31"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=31"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=31"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/1983-10-14_v18_036.pdf#page=12",
+        "https://archive.newportbeachlibrary.org/NBPL/0/edoc/1326956/1983-10-15%20-%20Orange%20Coast%20Pilot.pdf#page=14"
+      ]
     },
     "stats": {
       "home": {
@@ -454,7 +462,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 22, 1983 17:30:00 GMT-0400",
+    "date": "Sat Oct 22, 1983 13:30:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 6, "home": 27},
     "linescore": {"away": [0, 0, 6, 0], "home": [7, 10, 10, 0]},
@@ -479,7 +487,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1983.pdf#page=35"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=35"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=35"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/v18/1983-10-21_v18_041.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -523,7 +532,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 29, 1983 15:00:00 GMT-0400",
+    "date": "Sat Oct 29, 1983 11:00:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 12, "home": 28},
     "linescore": {"away": [0, 3, 9, 0], "home": [14, 0, 7, 7]},
@@ -549,7 +558,10 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1983.pdf#page=39"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=39"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=39"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=160"
+      ]
     },
     "stats": {
       "home": {
@@ -593,7 +605,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 05, 1983 18:45:00 GMT-0500",
+    "date": "Sat Nov 05, 1983 15:45:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 21, "home": 16},
     "linescore": {"away": [14, 0, 0, 7], "home": [0, 0, 6, 10]},
@@ -620,7 +632,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1983.pdf#page=43"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=43"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=43"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1983-11-02_v18_043.pdf#page=8"]
     },
     "stats": {
       "home": {
@@ -664,7 +677,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 12, 1983 16:00:00 GMT-0500",
+    "date": "Sat Nov 12, 1983 13:00:00 GMT-0500",
     "location": {
       "city": "University Park",
       "state": "PA",
@@ -695,7 +708,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1983.pdf#page=47"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=47"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=47"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v18/1983-11-09_v18_049.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -738,7 +752,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 19, 1983 15:35:00 GMT-0500",
+    "date": "Sat Nov 19, 1983 12:35:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 23, "home": 22},
     "linescore": {"away": [0, 10, 0, 13], "home": [0, 7, 9, 6]},
@@ -764,7 +778,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1983.pdf#page=51"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=51"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=51"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=160",
+        "https://archives.nd.edu/Observer/1983-11-18_v18_056.pdf#page=12"
+      ]
     },
     "stats": {
       "home": {
@@ -810,7 +828,7 @@
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Thu Dec 29, 1983 23:00:00 GMT-0500",
+    "date": "Thu Dec 29, 1983 19:00:00 GMT-0600",
     "location": {
       "city": "Memphis",
       "state": "TN",
@@ -884,7 +902,10 @@
         "possession": ["https://archives.nd.edu/Football/Football-1983.pdf#page=55"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=55"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=55"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=160"
+      ]
     }
   }
 ]

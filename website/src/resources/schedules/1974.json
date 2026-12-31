@@ -65,7 +65,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 21, 1974 17:00:00 GMT-0400",
+    "date": "Sat Sep 21, 1974 13:00:00 GMT-0500",
     "location": {
       "city": "Evanston",
       "state": "IL",
@@ -90,7 +90,10 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -120,7 +123,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 28, 1974 17:30:00 GMT-0400",
+    "date": "Sat Sep 28, 1974 13:30:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 31, "home": 20},
     "linescore": {"away": [24, 0, 0, 7], "home": [0, 7, 7, 6]},
@@ -149,7 +152,10 @@
           "https://archives.nd.edu/Football/Football-1974s.pdf#page=34",
           "https://archives.nd.edu/Football/Football-1974s.pdf#page=11"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -180,7 +186,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 05, 1974 16:30:00 GMT-0400",
+    "date": "Sat Oct 05, 1974 13:30:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -208,7 +214,10 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -238,7 +247,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 12, 1974 17:30:00 GMT-0400",
+    "date": "Sat Oct 12, 1974 13:30:00 GMT-0500",
     "opponentId": "RICE",
     "score": {"away": 3, "home": 10},
     "linescore": {"away": [3, 0, 0, 0], "home": [0, 3, 0, 7]},
@@ -257,7 +266,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1974-10-11_v09_032.pdf#page=16",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -287,7 +300,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 19, 1974 17:30:00 GMT-0400",
+    "date": "Sat Oct 19, 1974 13:30:00 GMT-0500",
     "opponentId": "ARMY",
     "score": {"away": 0, "home": 48},
     "linescore": {"away": [0, 0, 0, 0], "home": [7, 13, 21, 7]},
@@ -317,7 +330,10 @@
           "https://archives.nd.edu/Football/Football-1974s.pdf#page=33",
           "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1974_Final_Stats.pdf#page=1"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -347,7 +363,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 26, 1974 16:50:00 GMT-0400",
+    "date": "Sat Oct 26, 1974 12:50:00 GMT-0500",
     "opponentId": "MIAMI",
     "score": {"away": 7, "home": 38},
     "linescore": {"away": [0, 0, 7, 0], "home": [17, 21, 0, 0]},
@@ -367,7 +383,10 @@
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "totalYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -397,7 +416,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 02, 1974 16:30:00 GMT-0500",
+    "date": "Sat Nov 02, 1974 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 6, "home": 14},
     "linescore": {"away": [3, 0, 3, 0], "home": [0, 0, 0, 14]},
@@ -417,7 +436,10 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -449,7 +471,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 16, 1974 16:30:00 GMT-0500",
+    "date": "Sat Nov 16, 1974 13:30:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 10, "home": 14},
     "linescore": {"away": [0, 7, 3, 0], "home": [7, 0, 0, 7]},
@@ -473,7 +495,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1974-11-15_v09_049.pdf#page=15",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -503,7 +529,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 23, 1974 16:30:00 GMT-0500",
+    "date": "Sat Nov 23, 1974 13:30:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 0, "home": 38},
     "linescore": {"away": [0, 0, 0, 0], "home": [7, 21, 10, 0]},
@@ -527,7 +553,10 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -557,7 +586,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 30, 1974 20:00:00 GMT-0500",
+    "date": "Sat Nov 30, 1974 14:00:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -583,7 +612,10 @@
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "totalYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {
@@ -615,7 +647,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Wed Jan 01, 1975 23:00:00 GMT-0500",
+    "date": "Wed Jan 01, 1975 20:00:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -708,7 +740,10 @@
         "fumbles": [
           "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     }
   }
 ]

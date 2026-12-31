@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 05, 1992 18:30:00 GMT-0400",
+    "date": "Sat Sep 05, 1992 14:38:00 GMT-0500",
     "location": {
       "city": "Chicago",
       "state": "IL",
@@ -78,7 +78,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -128,7 +131,7 @@
   {
     "result": "T",
     "isHomeGame": true,
-    "date": "Sat Sep 12, 1992 16:30:00 GMT-0400",
+    "date": "Sat Sep 12, 1992 12:37:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 17, "home": 17},
     "linescore": {"away": [0, 7, 3, 7], "home": [7, 0, 0, 10]},
@@ -188,7 +191,10 @@
           "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
         ],
         "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Michigan-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -238,7 +244,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 19, 1992 18:30:00 GMT-0400",
+    "date": "Sat Sep 19, 1992 15:30:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -271,7 +277,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1992-09-18_v25_020.pdf#page=13",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=165"
+      ]
     },
     "stats": {
       "home": {
@@ -315,7 +325,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 26, 1992 16:30:00 GMT-0400",
+    "date": "Sat Sep 26, 1992 12:39:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 0, "home": 48},
     "linescore": {"away": [0, 0, 0, 0], "home": [7, 6, 22, 13]},
@@ -385,7 +395,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -435,7 +448,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 03, 1992 16:30:00 GMT-0400",
+    "date": "Sat Oct 03, 1992 12:38:00 GMT-0500",
     "opponentId": "STAN",
     "score": {"away": 33, "home": 16},
     "linescore": {"away": [0, 6, 14, 13], "home": [9, 7, 0, 0]},
@@ -505,7 +518,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -555,7 +571,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 10, 1992 22:45:00 GMT-0400",
+    "date": "Sat Oct 10, 1992 19:45:00 GMT-0400",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -631,7 +647,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -681,7 +700,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 24, 1992 16:30:00 GMT-0400",
+    "date": "Sat Oct 24, 1992 12:35:00 GMT-0500",
     "opponentId": "BYU",
     "score": {"away": 16, "home": 42},
     "linescore": {"away": [3, 6, 7, 0], "home": [7, 7, 7, 21]},
@@ -751,7 +770,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -801,7 +823,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 31, 1992 16:00:00 GMT-0500",
+    "date": "Sat Oct 31, 1992 12:10:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 38},
     "linescore": {"away": [0, 0, 0, 7], "home": [7, 24, 0, 7]},
@@ -876,7 +898,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=2",
+        "https://archives.nd.edu/observer/1992-10-30_v25_044.pdf#page=15"
+      ]
     },
     "stats": {
       "home": {
@@ -926,7 +952,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 07, 1992 16:30:00 GMT-0500",
+    "date": "Sat Nov 07, 1992 13:35:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 7, "home": 54},
     "linescore": {"away": [0, 0, 0, 7], "home": [21, 16, 10, 7]},
@@ -996,7 +1022,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -1046,7 +1075,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 14, 1992 16:30:00 GMT-0500",
+    "date": "Sat Nov 14, 1992 13:32:00 GMT-0500",
     "opponentId": "PSU",
     "score": {"away": 16, "home": 17},
     "linescore": {"away": [6, 0, 0, 10], "home": [3, 3, 3, 8]},
@@ -1116,7 +1145,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -1166,7 +1198,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 28, 1992 23:00:00 GMT-0500",
+    "date": "Sat Nov 28, 1992 17:00:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -1199,7 +1231,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/v25/1992-11-24_v25_061.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=165"
+      ]
     },
     "stats": {
       "home": {
@@ -1245,7 +1281,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Fri Jan 01, 1993 16:00:00 GMT-0500",
+    "date": "Fri Jan 01, 1993 12:00:00 GMT-0600",
     "location": {
       "city": "Dallas",
       "state": "TX",
@@ -1316,7 +1352,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"]
-      }
+      },
+      "date": [
+        "https://www.latimes.com/archives/la-xpm-1992-12-31-ca-4261-story.html",
+        "https://archives.nd.edu/observer/1992-12-09_v25_068.pdf#page=23"
+      ]
     }
   }
 ]

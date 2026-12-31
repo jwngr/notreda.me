@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 20, 1969 16:30:00 GMT-0400",
+    "date": "Sat Sep 20, 1969 13:30:00 GMT-0400",
     "opponentId": "NW",
     "score": {"away": 10, "home": 35},
     "linescore": {"away": [10, 0, 0, 0], "home": [14, 0, 0, 21]},
@@ -26,7 +26,11 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1969-09-17_v04_003.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -66,7 +70,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 27, 1969 16:30:00 GMT-0400",
+    "date": "Sat Sep 27, 1969 13:30:00 GMT-0400",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -95,7 +99,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -135,7 +142,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 04, 1969 16:30:00 GMT-0400",
+    "date": "Sat Oct 04, 1969 13:30:00 GMT-0400",
     "opponentId": "MSU",
     "score": {"away": 28, "home": 42},
     "linescore": {"away": [0, 14, 7, 7], "home": [7, 14, 14, 7]},
@@ -159,7 +166,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -199,7 +209,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 11, 1969 17:00:00 GMT-0400",
+    "date": "Sat Oct 11, 1969 14:00:00 GMT-0400",
     "opponentId": "ARMY",
     "score": {"away": 0, "home": 45},
     "linescore": {"away": [0, 0, 0, 0], "home": [10, 14, 14, 7]},
@@ -223,7 +233,12 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
         "fumbles": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1969-10-10_v04_019.pdf#page=8",
+        "https://en.wikipedia.org/wiki/1969_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -263,7 +278,7 @@
   {
     "result": "T",
     "isHomeGame": true,
-    "date": "Sat Oct 18, 1969 16:30:00 GMT-0400",
+    "date": "Sat Oct 18, 1969 13:30:00 GMT-0400",
     "opponentId": "USC",
     "score": {"away": 14, "home": 14},
     "linescore": {"away": [0, 0, 7, 7], "home": [0, 0, 7, 7]},
@@ -287,7 +302,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -327,7 +345,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 25, 1969 23:30:00 GMT-0400",
+    "date": "Sat Oct 25, 1969 19:30:00 GMT-0500",
     "location": {
       "city": "New Orleans",
       "state": "LA",
@@ -353,7 +371,12 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
         "totalYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1969-10-24_v04_029.pdf#page=8",
+        "https://en.wikipedia.org/wiki/1969_Notre_Dame_Fighting_Irish_football_team#Tulane",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -385,7 +408,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 01, 1969 16:30:00 GMT-0500",
+    "date": "Sat Nov 01, 1969 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 47},
     "linescore": {"away": [0, 0, 0, 0], "home": [7, 26, 14, 0]},
@@ -409,7 +432,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -449,7 +475,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 08, 1969 16:30:00 GMT-0500",
+    "date": "Sat Nov 08, 1969 13:30:00 GMT-0500",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -479,7 +505,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
         "fumbles": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -580,7 +609,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 22, 1969 16:30:00 GMT-0500",
+    "date": "Sat Nov 22, 1969 13:30:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 6, "home": 13},
     "linescore": {"away": [0, 3, 0, 3], "home": [7, 6, 0, 0]},
@@ -604,7 +633,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
         "fumblesLost": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
         "fumbles": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     },
     "stats": {
       "home": {
@@ -646,7 +678,7 @@
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Thu Jan 01, 1970 17:00:00 GMT-0500",
+    "date": "Thu Jan 01, 1970 13:00:00 GMT-0600",
     "location": {
       "city": "Dallas",
       "state": "TX",
@@ -739,7 +771,10 @@
         "fumbles": [
           "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/69/ut-nd.htm"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
     }
   }
 ]

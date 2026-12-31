@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 18, 1971 16:30:00 GMT-0400",
+    "date": "Sat Sep 18, 1971 13:30:00 GMT-0500",
     "opponentId": "NW",
     "score": {"away": 7, "home": 50},
     "linescore": {"away": [7, 0, 0, 0], "home": [7, 23, 6, 14]},
@@ -22,7 +22,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=7"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=7"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=7"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154",
+        "https://en.wikipedia.org/wiki/1971_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ]
     },
     "stats": {
       "home": {
@@ -54,7 +58,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 25, 1971 16:30:00 GMT-0400",
+    "date": "Sat Sep 25, 1971 13:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -79,7 +83,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=9"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=9"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=9"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154",
+        "https://en.wikipedia.org/wiki/1971_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ]
     },
     "stats": {
       "home": {
@@ -111,7 +119,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 02, 1971 15:50:00 GMT-0400",
+    "date": "Sat Oct 02, 1971 12:50:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 2, "home": 14},
     "linescore": {"away": [2, 0, 0, 0], "home": [14, 0, 0, 0]},
@@ -131,7 +139,12 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=11"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=11"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1971-09-30_v06_015.pdf#page=8",
+        "https://archives.nd.edu/observer/1971-10-01_v06_016.pdf#page=5",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -163,7 +176,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 09, 1971 23:15:00 GMT-0400",
+    "date": "Sat Oct 09, 1971 20:15:00 GMT-0400",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -194,7 +207,10 @@
         ],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=13"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=13"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -228,7 +244,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 16, 1971 16:30:00 GMT-0400",
+    "date": "Sat Oct 16, 1971 13:30:00 GMT-0500",
     "opponentId": "UNC",
     "score": {"away": 0, "home": 16},
     "linescore": {"away": [0, 0, 0, 0], "home": [3, 6, 0, 7]},
@@ -248,7 +264,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=15"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=15"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=15"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1971-10-15_v06_026.pdf#page=8",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -280,7 +300,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 23, 1971 16:30:00 GMT-0400",
+    "date": "Sat Oct 23, 1971 13:30:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 28, "home": 14},
     "linescore": {"away": [14, 14, 0, 0], "home": [7, 0, 7, 0]},
@@ -301,7 +321,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=17"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=17"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=17"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1971-10-22_v06_031.pdf#page=7",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -333,7 +357,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 30, 1971 16:30:00 GMT-0400",
+    "date": "Sat Oct 30, 1971 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 21},
     "linescore": {"away": [0, 0, 0, 0], "home": [7, 14, 0, 0]},
@@ -353,7 +377,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=19"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=19"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=19"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154",
+        "https://en.wikipedia.org/wiki/1971_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ]
     },
     "stats": {
       "home": {
@@ -385,7 +413,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 06, 1971 16:00:00 GMT-0500",
+    "date": "Sat Nov 06, 1971 13:00:00 GMT-0500",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -415,7 +443,10 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -502,7 +533,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 20, 1971 23:05:00 GMT-0500",
+    "date": "Sat Nov 20, 1971 19:05:00 GMT-0600",
     "location": {
       "city": "Baton Rouge",
       "state": "LA",
@@ -528,7 +559,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=25"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=25"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=25"]
-      }
+      },
+      "date": [
+        "https://en.wikipedia.org/wiki/1971_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {

@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Thu Sep 05, 1996 23:00:00 GMT-0400",
+    "date": "Thu Sep 05, 1996 19:01:00 GMT-0500",
     "location": {
       "city": "Nashville",
       "state": "TN",
@@ -78,7 +78,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Vanderbilt-Full-Book.pdf#page=12"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Vanderbilt-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -128,7 +131,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 14, 1996 17:30:00 GMT-0400",
+    "date": "Sat Sep 14, 1996 13:42:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 0, "home": 35},
     "linescore": {"away": [0, 0, 0, 0], "home": [14, 14, 7, 0]},
@@ -198,7 +201,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Purdue-Full-Book.pdf#page=12"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Purdue-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -248,7 +254,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 21, 1996 15:00:00 GMT-0400",
+    "date": "Sat Sep 21, 1996 11:11:00 GMT-0500",
     "location": {
       "city": "Austin",
       "state": "TX",
@@ -324,7 +330,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Texas-Full-Book.pdf#page=11"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Texas-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -375,7 +384,7 @@
     "result": "L",
     "isHomeGame": true,
     "isCollegeGameDay": true,
-    "date": "Sat Sep 28, 1996 17:30:00 GMT-0400",
+    "date": "Sat Sep 28, 1996 13:42:00 GMT-0500",
     "opponentId": "OSU",
     "score": {"away": 29, "home": 16},
     "linescore": {"away": [12, 10, 7, 0], "home": [7, 0, 3, 6]},
@@ -445,7 +454,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Ohio-State-Full-Book.pdf#page=12"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Ohio-State-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -495,7 +507,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 12, 1996 17:30:00 GMT-0400",
+    "date": "Sat Oct 12, 1996 13:40:00 GMT-0500",
     "opponentId": "WASH",
     "score": {"away": 20, "home": 54},
     "linescore": {"away": [0, 14, 0, 6], "home": [14, 12, 21, 7]},
@@ -565,7 +577,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Washington-Full-Book.pdf#page=13"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Washington-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -615,7 +630,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 19, 1996 17:30:00 GMT-0400",
+    "date": "Sat Oct 19, 1996 13:39:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 20, "home": 17},
     "linescore": {"away": [3, 7, 0, 7, 3], "home": [7, 3, 0, 7, 0]},
@@ -686,7 +701,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Air-Force-Full-Book.pdf#page=13"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Air-Force-Full-Book.pdf#page=12"
+      ]
     },
     "stats": {
       "home": {
@@ -736,7 +754,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 02, 1996 11:00:00 GMT-0500",
+    "date": "Sat Nov 02, 1996 13:00:00 GMT+0000",
     "location": {
       "city": "Dublin",
       "country": "Ireland",
@@ -801,7 +819,10 @@
         "fumbles": [
           "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-96season-nd-game07-nd-m-footbl-events-game07-html"
         ]
-      }
+      },
+      "date": [
+        "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-96season-nd-game07-nd-m-fb-ev-gm07-prev-html"
+      ]
     },
     "stats": {
       "home": {
@@ -851,7 +872,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 09, 1996 18:30:00 GMT-0500",
+    "date": "Sat Nov 09, 1996 15:47:00 GMT-0500",
     "location": {
       "city": "Chestnut Hill",
       "state": "MA",
@@ -927,7 +948,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Boston-College-Full-Book.pdf#page=12"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Boston-College-Full-Book.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -977,7 +1001,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 16, 1996 16:30:00 GMT-0500",
+    "date": "Sat Nov 16, 1996 13:39:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 6, "home": 60},
     "linescore": {"away": [0, 0, 0, 6], "home": [0, 40, 13, 7]},
@@ -1047,7 +1071,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Pittsburgh-Full-Book.pdf#page=12"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+      ]
     },
     "stats": {
       "home": {
@@ -1097,7 +1124,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 23, 1996 16:30:00 GMT-0500",
+    "date": "Sat Nov 23, 1996 12:46:00 GMT-0500",
     "opponentId": "RUTG",
     "score": {"away": 0, "home": 62},
     "linescore": {"away": [0, 0, 0, 0], "home": [21, 14, 13, 14]},
@@ -1167,7 +1194,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Rutgers-Full-Book.pdf#page=12"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1996-NDFB-Rutgers-Full-Book.pdf#page=2",
+        "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-96season-nd-game10-nd-m-fb-ev-gm10-prev-html"
+      ]
     },
     "stats": {
       "home": {
@@ -1217,7 +1248,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 30, 1996 23:00:00 GMT-0500",
+    "date": "Sat Nov 30, 1996 17:00:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -1292,7 +1323,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2022/05/1996-NDFB-at-Southern-Cal-Final-Stats.pdf#page=1"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=167"
+      ]
     },
     "stats": {
       "home": {

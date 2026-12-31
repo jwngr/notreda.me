@@ -21,7 +21,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 20, 1975 17:30:00 GMT-0400",
+    "date": "Sat Sep 20, 1975 13:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -40,14 +40,17 @@
         "rushYards": ["https://archives.nd.edu/observer/1975-09-22_v10_014.pdf#page=8"],
         "rushAttempts": ["https://archives.nd.edu/observer/1975-09-22_v10_014.pdf#page=8"],
         "yardsPerRush": ["https://archives.nd.edu/observer/1975-09-22_v10_014.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     },
     "stats": {"home": {"rushYards": 66, "rushAttempts": 35, "yardsPerRush": 1.9}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 27, 1975 17:30:00 GMT-0400",
+    "date": "Sat Sep 27, 1975 13:30:00 GMT-0500",
     "opponentId": "NW",
     "score": {"away": 7, "home": 31},
     "linescore": {"away": [7, 0, 0, 0], "home": [7, 14, 3, 7]},
@@ -59,14 +62,18 @@
       "stats": {
         "totalYards": ["https://archives.nd.edu/observer/1975-09-29_v10_019.pdf#page=8"],
         "rushYards": ["https://archives.nd.edu/observer/1975-09-29_v10_019.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1975-09-26_v10_018.pdf#page=16",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     },
     "stats": {"home": {"totalYards": 466, "rushYards": 368}, "away": {}}
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 04, 1975 17:30:00 GMT-0400",
+    "date": "Sat Oct 04, 1975 13:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 10, "home": 3},
     "linescore": {"away": [0, 0, 3, 7], "home": [0, 0, 0, 3]},
@@ -82,7 +89,11 @@
         "rushYards": ["https://archives.nd.edu/observer/1975-10-06_v10_024.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1975-10-06_v10_024.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1975-10-06_v10_024.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1975-10-03_v10_023.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     },
     "stats": {
       "home": {
@@ -99,7 +110,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 11, 1975 16:30:00 GMT-0400",
+    "date": "Sat Oct 11, 1975 13:30:00 GMT-0400",
     "location": {
       "city": "Chapel Hill",
       "state": "NC",
@@ -112,12 +123,18 @@
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 15}},
     "weather": {"icon": "clear-day", "temperature": 80},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=15"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=15"],
+      "date": [
+        "https://archives.nd.edu/observer/1975-10-10_v10_028.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 18, 1975 18:05:00 GMT-0400",
+    "date": "Sat Oct 18, 1975 13:05:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -136,7 +153,10 @@
         "totalYards": ["https://archives.nd.edu/observer/1975-10-20_v10_034.pdf#page=8"],
         "passYards": ["https://archives.nd.edu/observer/1975-10-20_v10_034.pdf#page=8"],
         "rushYards": ["https://archives.nd.edu/observer/1975-10-20_v10_034.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     },
     "stats": {
       "home": {"totalYards": 341, "passYards": 251, "rushYards": 90},
@@ -146,7 +166,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 25, 1975 16:50:00 GMT-0400",
+    "date": "Sat Oct 25, 1975 12:50:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 24, "home": 17},
     "linescore": {"away": [0, 7, 7, 10], "home": [6, 8, 0, 3]},
@@ -154,12 +174,17 @@
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 14}, "away": {"ap": 3}},
     "weather": {"icon": "cloudy", "temperature": 51},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=19"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=19"],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 01, 1975 16:30:00 GMT-0500",
+    "date": "Sat Nov 01, 1975 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 10, "home": 31},
     "linescore": {"away": [3, 0, 7, 0], "home": [7, 10, 0, 14]},
@@ -172,14 +197,18 @@
         "totalYards": ["https://archives.nd.edu/observer/1975-11-03_v10_044.pdf#page=8"],
         "passYards": ["https://archives.nd.edu/observer/1975-11-03_v10_044.pdf#page=8"],
         "rushYards": ["https://archives.nd.edu/observer/1975-11-03_v10_044.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1975-10-31_v10_043.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     },
     "stats": {"home": {"totalYards": 200, "passYards": 120, "rushYards": 80}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 08, 1975 16:30:00 GMT-0500",
+    "date": "Sat Nov 08, 1975 13:30:00 GMT-0500",
     "opponentId": "GT",
     "score": {"away": 3, "home": 24},
     "linescore": {"away": [0, 0, 0, 3], "home": [7, 3, 7, 7]},
@@ -206,7 +235,11 @@
           "https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8",
           "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
         ]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1975-11-07_v10_048.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     },
     "stats": {
       "home": {"firstDowns": 21, "totalYards": 385, "rushYards": 311},
@@ -224,7 +257,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 15, 1975 16:30:00 GMT-0500",
+    "date": "Sat Nov 15, 1975 13:30:00 GMT-0500",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -239,14 +272,18 @@
     "weather": {"icon": "clear-day", "temperature": 43},
     "sources": {
       "linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=25"],
-      "stats": {"rushYards": ["https://archives.nd.edu/observer/1975-11-17_v10_054.pdf#page=8"]}
+      "stats": {"rushYards": ["https://archives.nd.edu/observer/1975-11-17_v10_054.pdf#page=8"]},
+      "date": [
+        "https://archives.nd.edu/observer/1975-11-14_v10_053.pdf#page=8",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     },
     "stats": {"home": {"rushYards": 411}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 22, 1975 22:30:00 GMT-0500",
+    "date": "Sat Nov 22, 1975 19:30:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -259,6 +296,12 @@
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 16}},
     "weather": {"icon": "clear-night", "temperature": 68},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=27"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=27"],
+      "date": [
+        "https://archives.nd.edu/observer/1975-11-21_v10_058.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
+    }
   }
 ]

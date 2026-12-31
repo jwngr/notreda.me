@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 06, 2003 17:30:00 GMT-0400",
+    "date": "Sat Sep 06, 2003 13:38:00 GMT-0500",
     "opponentId": "WSU",
     "score": {"away": 26, "home": 29},
     "espnGameId": 232490087,
@@ -119,14 +119,17 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": false,
     "isCollegeGameDay": true,
-    "date": "Sat Sep 13, 2003 18:30:00 GMT-0400",
+    "date": "Sat Sep 13, 2003 15:40:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -248,13 +251,16 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 20, 2003 17:30:00 GMT-0400",
+    "date": "Sat Sep 20, 2003 13:39:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 22, "home": 16},
     "espnGameId": 232630087,
@@ -369,13 +375,16 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 27, 2003 17:30:00 GMT-0400",
+    "date": "Sat Sep 27, 2003 14:39:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -497,13 +506,17 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=1",
+        "https://fightingirish.com/news/2003/09/16/notre-dame-purdue-football-game-to-be-televised"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 11, 2003 21:00:00 GMT-0400",
+    "date": "Sat Oct 11, 2003 18:02:00 GMT-0400",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -625,13 +638,16 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 18, 2003 17:30:00 GMT-0400",
+    "date": "Sat Oct 18, 2003 13:41:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 45, "home": 14},
     "espnGameId": 232910087,
@@ -747,13 +763,16 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 25, 2003 15:00:00 GMT-0400",
+    "date": "Sat Oct 25, 2003 12:08:00 GMT-0400",
     "location": {
       "city": "Chestnut Hill",
       "state": "MA",
@@ -874,7 +893,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
@@ -1002,7 +1024,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 08, 2003 17:30:00 GMT-0500",
+    "date": "Sat Nov 08, 2003 14:35:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 24, "home": 27},
     "espnGameId": 233120087,
@@ -1117,13 +1139,16 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 15, 2003 17:30:00 GMT-0500",
+    "date": "Sat Nov 15, 2003 14:56:00 GMT-0500",
     "opponentId": "BYU",
     "score": {"away": 14, "home": 33},
     "espnGameId": 233190087,
@@ -1238,13 +1263,16 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=1"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 29, 2003 23:00:00 GMT-0500",
+    "date": "Sat Nov 29, 2003 17:07:00 GMT-0800",
     "location": {
       "city": "Stanford",
       "state": "CA",
@@ -1365,13 +1393,16 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Dec 06, 2003 16:00:00 GMT-0500",
+    "date": "Sat Dec 06, 2003 13:05:00 GMT-0500",
     "location": {
       "city": "Syracuse",
       "state": "NY",
@@ -1492,7 +1523,10 @@
         "penaltyYards": [
           "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Syracuse-Final-Stats.pdf#page=1"
+      ]
     }
   }
 ]

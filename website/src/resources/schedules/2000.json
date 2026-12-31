@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 02, 2000 16:00:00 GMT-0400",
+    "date": "Sat Sep 02, 2000 12:06:00 GMT-0500",
     "opponentId": "TA&M",
     "score": {"away": 10, "home": 24},
     "linescore": {"away": [0, 7, 3, 0], "home": [0, 7, 7, 10]},
@@ -76,7 +76,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -127,7 +130,7 @@
     "result": "L",
     "isHomeGame": true,
     "isCollegeGameDay": true,
-    "date": "Sat Sep 09, 2000 17:30:00 GMT-0400",
+    "date": "Sat Sep 09, 2000 13:38:00 GMT-0500",
     "opponentId": "NEB",
     "highlightsYouTubeVideoId": "qfvFIXsuSUk",
     "score": {"away": 27, "home": 24},
@@ -203,7 +206,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -253,7 +259,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 16, 2000 16:00:00 GMT-0400",
+    "date": "Sat Sep 16, 2000 12:06:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 21, "home": 23},
     "linescore": {"away": [0, 14, 0, 7], "home": [14, 3, 3, 3]},
@@ -327,7 +333,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -377,7 +386,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 23, 2000 18:30:00 GMT-0400",
+    "date": "Sat Sep 23, 2000 15:30:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -457,7 +466,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -507,7 +519,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 07, 2000 17:30:00 GMT-0400",
+    "date": "Sat Oct 07, 2000 13:39:00 GMT-0500",
     "opponentId": "STAN",
     "score": {"away": 14, "home": 20},
     "linescore": {"away": [0, 0, 7, 7], "home": [7, 6, 7, 0]},
@@ -581,7 +593,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -631,7 +646,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 14, 2000 15:00:00 GMT-0400",
+    "date": "Sat Oct 14, 2000 12:10:00 GMT-0400",
     "opponentId": "NAVY",
     "score": {"away": 14, "home": 45},
     "linescore": {"away": [0, 0, 0, 14], "home": [21, 3, 7, 14]},
@@ -705,7 +720,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -755,7 +773,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 21, 2000 15:00:00 GMT-0400",
+    "date": "Sat Oct 21, 2000 12:06:00 GMT-0400",
     "location": {
       "city": "Morgantown",
       "state": "WV",
@@ -835,7 +853,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -885,7 +906,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 28, 2000 17:30:00 GMT-0400",
+    "date": "Sat Oct 28, 2000 13:39:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 31, "home": 34},
     "linescore": {"away": [0, 10, 0, 18, 3], "home": [0, 7, 21, 0, 6]},
@@ -960,7 +981,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -1010,7 +1034,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 11, 2000 17:30:00 GMT-0500",
+    "date": "Sat Nov 11, 2000 15:46:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 16, "home": 28},
     "linescore": {"away": [3, 0, 7, 6], "home": [7, 7, 14, 0]},
@@ -1084,7 +1108,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=1",
+        "https://bceagles.com/news/2000/11/6/Football_Returns_To_The_Road_To_Play_No_11_Notre_Dame"
+      ]
     },
     "stats": {
       "home": {
@@ -1134,7 +1162,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 18, 2000 18:30:00 GMT-0500",
+    "date": "Sat Nov 18, 2000 15:37:00 GMT-0500",
     "location": {
       "city": "Piscataway",
       "state": "NJ",
@@ -1214,7 +1242,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -1264,7 +1295,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 25, 2000 18:30:00 GMT-0500",
+    "date": "Sat Nov 25, 2000 12:37:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -1344,7 +1375,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
@@ -1396,7 +1430,7 @@
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 01, 2001 23:00:00 GMT-0500",
+    "date": "Mon Jan 01, 2001 18:00:00 GMT-0700",
     "location": {
       "city": "Tempe",
       "state": "AZ",
@@ -1518,7 +1552,10 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=169"
+      ]
     }
   }
 ]

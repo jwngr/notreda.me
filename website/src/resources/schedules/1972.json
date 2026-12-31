@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 23, 1972 17:30:00 GMT-0400",
+    "date": "Sat Sep 23, 1972 13:30:00 GMT-0500",
     "location": {
       "city": "Evanston",
       "state": "IL",
@@ -32,7 +32,10 @@
         "fumblesLost": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
         "totalYards": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -71,7 +74,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 30, 1972 17:30:00 GMT-0400",
+    "date": "Sat Sep 30, 1972 13:30:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 14, "home": 35},
     "linescore": {"away": [0, 0, 0, 14], "home": [14, 7, 14, 0]},
@@ -95,7 +98,11 @@
         "fumblesLost": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
         "totalYards": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-09-29_v07_016.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -135,7 +142,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 07, 1972 16:50:00 GMT-0400",
+    "date": "Sat Oct 07, 1972 12:50:00 GMT-0500",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -166,7 +173,10 @@
         "fumblesLost": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
         "totalYards": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -206,7 +216,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 14, 1972 17:30:00 GMT-0400",
+    "date": "Sat Oct 14, 1972 13:30:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 16, "home": 42},
     "linescore": {"away": [0, 0, 8, 8], "home": [7, 7, 7, 21]},
@@ -230,7 +240,10 @@
         "fumblesLost": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
         "totalYards": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -270,7 +283,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 21, 1972 17:30:00 GMT-0400",
+    "date": "Sat Oct 21, 1972 13:30:00 GMT-0500",
     "opponentId": "MIZ",
     "score": {"away": 30, "home": 26},
     "linescore": {"away": [7, 14, 6, 3], "home": [7, 7, 0, 12]},
@@ -294,7 +307,11 @@
         "fumblesLost": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
         "fumbles": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
         "totalYards": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-10-20_v07_031.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -334,7 +351,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 28, 1972 17:30:00 GMT-0400",
+    "date": "Sat Oct 28, 1972 13:30:00 GMT-0500",
     "opponentId": "TCU",
     "score": {"away": 0, "home": 21},
     "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 7, 7]},
@@ -348,7 +365,10 @@
         "passYards": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"],
         "rushYards": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"],
         "firstDowns": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {"totalYards": 520, "passYards": 88, "rushYards": 432},
@@ -358,7 +378,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 04, 1972 16:30:00 GMT-0500",
+    "date": "Sat Nov 04, 1972 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 23, "home": 42},
     "linescore": {"away": [0, 0, 7, 16], "home": [14, 21, 0, 7]},
@@ -385,7 +405,10 @@
           "https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12",
           "https://archives.nd.edu/Football/Football-1972s.pdf#page=21"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -425,7 +448,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 11, 1972 18:05:00 GMT-0500",
+    "date": "Sat Nov 11, 1972 13:00:00 GMT-0700",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -453,7 +476,11 @@
         "penalties": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
         "penaltyYards": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-11-10_v07_046.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -491,7 +518,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 18, 1972 16:30:00 GMT-0500",
+    "date": "Sat Nov 18, 1972 13:30:00 GMT-0500",
     "opponentId": "MIAMI",
     "score": {"away": 17, "home": 20},
     "linescore": {"away": [3, 0, 0, 14], "home": [13, 0, 7, 0]},
@@ -508,7 +535,10 @@
         "totalYards": ["https://archives.nd.edu/observer/1972-11-28_v07_052.pdf#page=8"],
         "interceptionsThrown": ["https://archives.nd.edu/observer/1972-11-28_v07_052.pdf#page=8"],
         "fumblesLost": ["https://archives.nd.edu/observer/1972-11-28_v07_052.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {"totalYards": 240, "interceptionsThrown": 1, "fumblesLost": 3},
@@ -518,7 +548,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Dec 02, 1972 19:00:00 GMT-0500",
+    "date": "Sat Dec 02, 1972 13:00:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -554,7 +584,10 @@
         "fumblesLost": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
         "fumbles": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
         "totalYards": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
@@ -596,7 +629,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 01, 1973 23:00:00 GMT-0500",
+    "date": "Mon Jan 01, 1973 20:00:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -689,7 +722,10 @@
         "fumbles": [
           "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     }
   }
 ]

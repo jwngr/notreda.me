@@ -2,7 +2,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 14, 1985 17:30:00 GMT-0400",
+    "date": "Sat Sep 14, 1985 13:40:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -36,7 +36,11 @@
         "possession": ["https://archives.nd.edu/Football/Football-1985.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=11"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=11"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1985-08-28_v20_003.pdf#page=10",
+        "https://en.wikipedia.org/wiki/1985_Michigan_Wolverines_football_team#Schedule"
+      ]
     },
     "stats": {
       "home": {
@@ -82,7 +86,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 21, 1985 22:30:00 GMT-0400",
+    "date": "Sat Sep 21, 1985 18:45:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 10, "home": 27},
     "linescore": {"away": [7, 0, 3, 0], "home": [7, 0, 7, 13]},
@@ -111,7 +115,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v20/1985-09-27_v20_025.pdf#page=12",
+        "https://archives.nd.edu/Observer/v20/1985-09-20_v20_020.pdf#page=11"
+      ]
     },
     "stats": {
       "home": {
@@ -155,7 +163,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 28, 1985 15:00:00 GMT-0400",
+    "date": "Sat Sep 28, 1985 11:40:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -188,7 +196,8 @@
         "possession": ["https://archives.nd.edu/Football/Football-1985.pdf#page=19"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=19"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=19"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1985-09-27_v20_025.pdf#page=17"]
     },
     "stats": {
       "home": {
@@ -234,7 +243,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 05, 1985 18:30:00 GMT-0400",
+    "date": "Sat Oct 05, 1985 13:30:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -267,7 +276,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=23"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=23"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=23"]
-      }
+      },
+      "date": ["https://archives.nd.edu/Observer/1985-10-04_v20_030.pdf#page=7"]
     },
     "stats": {
       "home": {
@@ -311,7 +321,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 19, 1985 15:00:00 GMT-0400",
+    "date": "Sat Oct 19, 1985 11:38:00 GMT-0500",
     "opponentId": "ARMY",
     "score": {"away": 10, "home": 24},
     "linescore": {"away": [0, 7, 3, 0], "home": [14, 0, 7, 3]},
@@ -338,7 +348,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=27"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=27"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=27"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v20/1985-10-18_v20_040.pdf#page=15"]
     },
     "stats": {
       "home": {
@@ -382,7 +393,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 26, 1985 17:00:00 GMT-0400",
+    "date": "Sat Oct 26, 1985 13:00:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 3, "home": 37},
     "linescore": {"away": [0, 0, 3, 0], "home": [14, 13, 3, 7]},
@@ -407,7 +418,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=31"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=31"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=31"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1985-08-28_v20_003.pdf#page=10"]
     },
     "stats": {
       "home": {
@@ -451,7 +463,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 02, 1985 18:30:00 GMT-0500",
+    "date": "Sat Nov 02, 1985 15:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 17, "home": 41},
     "linescore": {"away": [7, 3, 0, 7], "home": [0, 20, 7, 14]},
@@ -477,7 +489,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=35"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=35"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=35"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1985-11-01_v20_044.pdf#page=29"]
     },
     "stats": {
       "home": {
@@ -521,7 +534,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 09, 1985 15:00:00 GMT-0500",
+    "date": "Sat Nov 09, 1985 12:20:00 GMT-0500",
     "opponentId": "MISS",
     "score": {"away": 14, "home": 37},
     "linescore": {"away": [0, 0, 0, 14], "home": [3, 14, 14, 6]},
@@ -547,7 +560,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=39"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=39"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=39"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1985-11-08_v20_049.pdf#page=13"]
     },
     "stats": {
       "home": {
@@ -591,7 +605,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 16, 1985 18:30:00 GMT-0500",
+    "date": "Sat Nov 16, 1985 15:30:00 GMT-0500",
     "location": {
       "city": "University Park",
       "state": "PA",
@@ -625,7 +639,8 @@
         "possession": ["https://archives.nd.edu/Football/Football-1985.pdf#page=43"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=43"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=43"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1985-11-15_v20_053.pdf#page=21"]
     },
     "stats": {
       "home": {
@@ -671,7 +686,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 23, 1985 15:00:00 GMT-0500",
+    "date": "Sat Nov 23, 1985 12:20:00 GMT-0500",
     "opponentId": "LSU",
     "score": {"away": 10, "home": 7},
     "linescore": {"away": [0, 3, 0, 7], "home": [7, 0, 0, 0]},
@@ -698,7 +713,8 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=47"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=47"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=47"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/v20/1985-11-22_v20_057.pdf#page=13"]
     },
     "stats": {
       "home": {
@@ -742,7 +758,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 30, 1985 18:30:00 GMT-0500",
+    "date": "Sat Nov 30, 1985 15:30:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -776,7 +792,8 @@
         "possession": ["https://archives.nd.edu/Football/Football-1985.pdf#page=51"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=51"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=51"]
-      }
+      },
+      "date": ["https://archives.nd.edu/observer/1985-08-28_v20_003.pdf#page=10"]
     },
     "stats": {
       "home": {

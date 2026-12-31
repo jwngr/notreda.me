@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 15, 1979 18:20:00 GMT-0400",
+    "date": "Sat Sep 15, 1979 15:20:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -49,7 +49,11 @@
           "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
         ],
         "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-09-14_v14_014.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {
       "home": {
@@ -89,7 +93,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 22, 1979 17:30:00 GMT-0400",
+    "date": "Sat Sep 22, 1979 13:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -104,14 +108,18 @@
     "weather": {"temperature": 67, "icon": "unknown"},
     "sources": {
       "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=9"],
-      "stats": {"rushYards": ["https://archives.nd.edu/observer/1979-09-24_v14_020.pdf#page=12"]}
+      "stats": {"rushYards": ["https://archives.nd.edu/observer/1979-09-24_v14_020.pdf#page=12"]},
+      "date": [
+        "https://archives.nd.edu/observer/v14/1979-09-21_v14_019.pdf#page=11",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {"home": {"rushYards": 169}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 29, 1979 17:30:00 GMT-0400",
+    "date": "Sat Sep 29, 1979 13:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 3, "home": 27},
     "linescore": {"away": [0, 3, 0, 0], "home": [7, 6, 14, 0]},
@@ -135,7 +143,11 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
         "fumblesLost": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
         "fumbles": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-09-28_v14_024.pdf#page=24",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {
       "home": {
@@ -175,19 +187,24 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 06, 1979 17:30:00 GMT-0400",
+    "date": "Sat Oct 06, 1979 13:30:00 GMT-0500",
     "opponentId": "GT",
     "score": {"away": 13, "home": 21},
     "linescore": {"away": [7, 3, 3, 0], "home": [14, 0, 0, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 10}},
     "weather": {"icon": "cloudy", "temperature": 52},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=19"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=19"],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 13, 1979 18:30:00 GMT-0400",
+    "date": "Sat Oct 13, 1979 13:30:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -217,7 +234,10 @@
         "fumblesLost": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
         "fumbles": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
         "totalYards": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {
       "home": {
@@ -256,7 +276,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 20, 1979 15:50:00 GMT-0400",
+    "date": "Sat Oct 20, 1979 11:50:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 42, "home": 23},
     "linescore": {"away": [0, 7, 14, 21], "home": [0, 7, 7, 9]},
@@ -264,12 +284,17 @@
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 9}, "away": {"ap": 4}},
     "weather": {"icon": "cloudy", "temperature": 76},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=24"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=24"],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 27, 1979 17:30:00 GMT-0400",
+    "date": "Sat Oct 27, 1979 13:30:00 GMT-0500",
     "opponentId": "SCAR",
     "score": {"away": 17, "home": 18},
     "linescore": {"away": [0, 0, 17, 0], "home": [3, 0, 7, 8]},
@@ -291,7 +316,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
         "fumbles": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {
       "home": {
@@ -327,19 +355,24 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 03, 1979 16:30:00 GMT-0500",
+    "date": "Sat Nov 03, 1979 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 14},
     "linescore": {"away": [0, 0, 0, 0], "home": [7, 0, 0, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 13}},
     "weather": {"temperature": 44, "icon": "unknown"},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=31"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=31"],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 10, 1979 16:30:00 GMT-0500",
+    "date": "Sat Nov 10, 1979 13:30:00 GMT-0500",
     "location": {
       "city": "Knoxville",
       "state": "TN",
@@ -400,7 +433,10 @@
         "fumbles": [
           "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {
       "home": {
@@ -442,7 +478,7 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 17, 1979 16:30:00 GMT-0500",
+    "date": "Sat Nov 17, 1979 13:30:00 GMT-0500",
     "opponentId": "CLEM",
     "score": {"away": 16, "home": 10},
     "linescore": {"away": [0, 0, 13, 3], "home": [3, 7, 0, 0]},
@@ -503,7 +539,10 @@
         "fumbles": [
           "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {
       "home": {

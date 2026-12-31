@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 23, 1967 17:30:00 GMT-0400",
+    "date": "Sat Sep 23, 1967 13:30:00 GMT-0500",
     "opponentId": "CAL",
     "score": {"away": 8, "home": 41},
     "linescore": {"away": [0, 0, 0, 8], "home": [7, 17, 10, 7]},
@@ -14,13 +14,17 @@
       "linescore": [
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=11"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152",
+        "https://www.hoosiersforcentraltime.com/docs_new/TimeZoneAdvisoryCommitteeFinalReport.pdf#page=10"
       ]
     }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 30, 1967 17:30:00 GMT-0400",
+    "date": "Sat Sep 30, 1967 13:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -49,7 +53,10 @@
         "penaltyYards": ["https://archives.nd.edu/observer/1967-10-02_v02_007.pdf#page=7"],
         "fumblesLost": ["https://archives.nd.edu/observer/1967-10-02_v02_007.pdf#page=7"],
         "fumbles": ["https://archives.nd.edu/observer/1967-10-02_v02_007.pdf#page=7"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152"
+      ]
     },
     "stats": {
       "home": {
@@ -89,7 +96,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 07, 1967 17:30:00 GMT-0400",
+    "date": "Sat Oct 07, 1967 13:30:00 GMT-0500",
     "opponentId": "IOWA",
     "score": {"away": 6, "home": 56},
     "linescore": {"away": [0, 0, 6, 0], "home": [14, 21, 7, 14]},
@@ -99,13 +106,17 @@
       "linescore": [
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=14"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152",
+        "https://www.hoosiersforcentraltime.com/docs_new/TimeZoneAdvisoryCommitteeFinalReport.pdf#page=10"
       ]
     }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 14, 1967 17:30:00 GMT-0400",
+    "date": "Sat Oct 14, 1967 13:30:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 24, "home": 7},
     "linescore": {"away": [0, 0, 17, 7], "home": [0, 7, 0, 0]},
@@ -116,13 +127,17 @@
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=16",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=17"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152",
+        "https://www.hoosiersforcentraltime.com/docs_new/TimeZoneAdvisoryCommitteeFinalReport.pdf#page=10"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 21, 1967 17:30:00 GMT-0400",
+    "date": "Sat Oct 21, 1967 13:30:00 GMT-0500",
     "location": {
       "city": "Champaign",
       "state": "IL",
@@ -140,13 +155,17 @@
       "linescore": [
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=18"
+      ],
+      "date": [
+        "https://archives.nd.edu/observer/1967-10-19_v02_014.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 28, 1967 17:30:00 GMT-0400",
+    "date": "Sat Oct 28, 1967 13:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 12, "home": 24},
     "linescore": {"away": [0, 0, 0, 12], "home": [7, 10, 7, 0]},
@@ -159,13 +178,17 @@
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=19",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=20"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152",
+        "https://www.hoosiersforcentraltime.com/docs_new/TimeZoneAdvisoryCommitteeFinalReport.pdf#page=10"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 04, 1967 17:30:00 GMT-0500",
+    "date": "Sat Nov 04, 1967 13:30:00 GMT-0600",
     "opponentId": "NAVY",
     "score": {"away": 14, "home": 43},
     "linescore": {"away": [0, 0, 8, 6], "home": [7, 28, 0, 8]},
@@ -185,13 +208,17 @@
       "linescore": [
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=21"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152",
+        "https://www.hoosiersforcentraltime.com/docs_new/TimeZoneAdvisoryCommitteeFinalReport.pdf#page=10"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 11, 1967 16:30:00 GMT-0500",
+    "date": "Sat Nov 11, 1967 13:30:00 GMT-0500",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -208,13 +235,16 @@
       "linescore": [
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=22"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 18, 1967 17:00:00 GMT-0500",
+    "date": "Sat Nov 18, 1967 14:00:00 GMT-0500",
     "location": {
       "city": "Atlanta",
       "state": "GA",
@@ -231,13 +261,16 @@
       "linescore": [
         "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=23"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152"
       ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Fri Nov 24, 1967 23:15:00 GMT-0500",
+    "date": "Fri Nov 24, 1967 20:15:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -256,6 +289,9 @@
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=24",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=25",
         "https://archives.nd.edu/Football/Football-1967s.pdf#page=26"
+      ],
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=152"
       ]
     }
   }
