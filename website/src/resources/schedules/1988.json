@@ -119,7 +119,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
     "weather": {"icon": "partly-cloudy-day", "temperature": 78},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=32"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 5,
+        "totalYards": 296,
+        "passYards": 207,
+        "passCompletions": 18,
+        "passAttempts": 31,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 2,
+        "rushYards": 89,
+        "rushAttempts": 35,
+        "yardsPerRush": 2.5,
+        "penalties": 10,
+        "penaltyYards": 74,
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "totalYards": 295,
+        "passYards": 50,
+        "passCompletions": 2,
+        "passAttempts": 11,
+        "yardsPerPass": 4.5,
+        "interceptionsThrown": 2,
+        "rushYards": 245,
+        "rushAttempts": 54,
+        "yardsPerRush": 4.5,
+        "penalties": 6,
+        "penaltyYards": 55,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -131,7 +189,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 8}},
     "weather": {"icon": "partly-cloudy-day", "temperature": 69},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=36"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 9,
+        "totalYards": 468,
+        "passYards": 147,
+        "passCompletions": 8,
+        "passAttempts": 14,
+        "yardsPerPass": 10.5,
+        "interceptionsThrown": 1,
+        "rushYards": 321,
+        "rushAttempts": 57,
+        "yardsPerRush": 5.6,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 2,
+        "totalYards": 267,
+        "passYards": 167,
+        "passCompletions": 19,
+        "passAttempts": 42,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 5,
+        "rushYards": 100,
+        "rushAttempts": 29,
+        "yardsPerRush": 3.4,
+        "penalties": 8,
+        "penaltyYards": 49,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -144,7 +260,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 5}},
     "weather": {"icon": "cloudy", "temperature": 65},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=40"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 9,
+        "totalYards": 467,
+        "passYards": 135,
+        "passCompletions": 12,
+        "passAttempts": 15,
+        "yardsPerPass": 9,
+        "interceptionsThrown": 0,
+        "rushYards": 332,
+        "rushAttempts": 61,
+        "yardsPerRush": 5.4,
+        "penalties": 4,
+        "penaltyYards": 45,
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 6,
+        "totalYards": 274,
+        "passYards": 215,
+        "passCompletions": 23,
+        "passAttempts": 41,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 1,
+        "rushYards": 59,
+        "rushAttempts": 23,
+        "yardsPerRush": 2.6,
+        "penalties": 6,
+        "penaltyYards": 80,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -163,7 +337,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 5}},
     "weather": {"icon": "cloudy", "temperature": 45},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=44"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 2,
+        "totalYards": 380,
+        "passYards": 209,
+        "passCompletions": 12,
+        "passAttempts": 25,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 1,
+        "rushYards": 171,
+        "rushAttempts": 34,
+        "yardsPerRush": 5,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "fumblesLost": 2,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 8,
+        "totalYards": 406,
+        "passYards": 96,
+        "passCompletions": 8,
+        "passAttempts": 14,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 2,
+        "rushYards": 310,
+        "rushAttempts": 72,
+        "yardsPerRush": 4.3,
+        "penalties": 8,
+        "penaltyYards": 83,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -176,7 +408,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 4}, "away": {"ap": 1}},
     "weather": {"icon": "clear-day", "temperature": 74},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=48"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 8,
+        "totalYards": 331,
+        "passYards": 218,
+        "passCompletions": 10,
+        "passAttempts": 18,
+        "yardsPerPass": 12.1,
+        "interceptionsThrown": 1,
+        "rushYards": 113,
+        "rushAttempts": 49,
+        "yardsPerRush": 2.3,
+        "penalties": 5,
+        "penaltyYards": 39,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "totalYards": 481,
+        "passYards": 424,
+        "passCompletions": 31,
+        "passAttempts": 50,
+        "yardsPerPass": 8.5,
+        "interceptionsThrown": 3,
+        "rushYards": 57,
+        "rushAttempts": 28,
+        "yardsPerRush": 2,
+        "penalties": 6,
+        "penaltyYards": 34,
+        "fumblesLost": 4,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "W",
@@ -188,7 +478,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 2}},
     "weather": {"icon": "cloudy", "temperature": 47},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=54"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 5,
+        "totalYards": 444,
+        "passYards": 177,
+        "passCompletions": 9,
+        "passAttempts": 15,
+        "yardsPerPass": 11.8,
+        "interceptionsThrown": 0,
+        "rushYards": 267,
+        "rushAttempts": 52,
+        "yardsPerRush": 5.1,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 3,
+        "totalYards": 216,
+        "passYards": 46,
+        "passCompletions": 5,
+        "passAttempts": 11,
+        "yardsPerPass": 4.2,
+        "interceptionsThrown": 0,
+        "rushYards": 170,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.8,
+        "penalties": 7,
+        "penaltyYards": 35,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -200,7 +548,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 2}},
     "weather": {"icon": "partly-cloudy-day", "temperature": 54},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=58"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "totalYards": 396,
+        "passYards": 129,
+        "passCompletions": 13,
+        "passAttempts": 25,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 0,
+        "rushYards": 267,
+        "rushAttempts": 49,
+        "yardsPerRush": 5.4,
+        "penalties": 7,
+        "penaltyYards": 90,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 10,
+        "thirdDownAttempts": 7,
+        "thirdDownConversions": 1,
+        "totalYards": 192,
+        "passYards": 9,
+        "passCompletions": 1,
+        "passAttempts": 5,
+        "yardsPerPass": 1.8,
+        "interceptionsThrown": 0,
+        "rushYards": 183,
+        "rushAttempts": 52,
+        "yardsPerRush": 3.5,
+        "penalties": 4,
+        "penaltyYards": 45,
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -213,7 +619,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}},
     "weather": {"icon": "rain", "temperature": 44},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=62"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 6,
+        "totalYards": 439,
+        "passYards": 145,
+        "passCompletions": 9,
+        "passAttempts": 18,
+        "yardsPerPass": 8.1,
+        "interceptionsThrown": 0,
+        "rushYards": 294,
+        "rushAttempts": 52,
+        "yardsPerRush": 5.7,
+        "penalties": 6,
+        "penaltyYards": 59,
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 6,
+        "totalYards": 229,
+        "passYards": 197,
+        "passCompletions": 21,
+        "passAttempts": 36,
+        "yardsPerPass": 5.5,
+        "interceptionsThrown": 2,
+        "rushYards": 32,
+        "rushAttempts": 34,
+        "yardsPerRush": 0.9,
+        "penalties": 6,
+        "penaltyYards": 58,
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -226,7 +690,62 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}},
     "weather": {"icon": "cloudy", "temperature": 44},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "totalYards": 502,
+        "passYards": 201,
+        "passCompletions": 11,
+        "passAttempts": 19,
+        "yardsPerPass": 10.6,
+        "rushYards": 301,
+        "rushAttempts": 63,
+        "yardsPerRush": 4.8,
+        "penalties": 8,
+        "penaltyYards": 94,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 11,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 3,
+        "totalYards": 179,
+        "passYards": 74,
+        "passCompletions": 5,
+        "passAttempts": 24,
+        "yardsPerPass": 3.1,
+        "rushYards": 105,
+        "rushAttempts": 31,
+        "yardsPerRush": 3.4,
+        "penalties": 5,
+        "penaltyYards": 33,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -245,7 +764,65 @@
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 1}, "home": {"ap": 2}},
     "weather": {"icon": "clear-day", "temperature": 63},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=70"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 8,
+        "totalYards": 356,
+        "passYards": 225,
+        "passCompletions": 23,
+        "passAttempts": 44,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 2,
+        "rushYards": 131,
+        "rushAttempts": 40,
+        "yardsPerRush": 3.3,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "fumblesLost": 2,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 8,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 5,
+        "totalYards": 253,
+        "passYards": 91,
+        "passCompletions": 5,
+        "passAttempts": 9,
+        "yardsPerPass": 10.1,
+        "interceptionsThrown": 0,
+        "rushYards": 162,
+        "rushAttempts": 41,
+        "yardsPerRush": 4,
+        "penalties": 8,
+        "penaltyYards": 52,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -267,6 +844,64 @@
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 3}},
     "weather": {"icon": "partly-cloudy-night", "temperature": 57},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1988.pdf#page=82"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 8,
+        "totalYards": 455,
+        "passYards": 213,
+        "passCompletions": 7,
+        "passAttempts": 11,
+        "yardsPerPass": 19.4,
+        "interceptionsThrown": 1,
+        "rushYards": 242,
+        "rushAttempts": 59,
+        "yardsPerRush": 4.1,
+        "penalties": 11,
+        "penaltyYards": 102,
+        "fumblesLost": 0,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 4,
+        "totalYards": 282,
+        "passYards": 174,
+        "passCompletions": 14,
+        "passAttempts": 30,
+        "yardsPerPass": 5.8,
+        "interceptionsThrown": 1,
+        "rushYards": 108,
+        "rushAttempts": 37,
+        "yardsPerRush": 2.9,
+        "penalties": 3,
+        "penaltyYards": 38,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   }
 ]

@@ -5,11 +5,58 @@
     "date": "Thu Aug 31, 1989 23:00:00 GMT-0400",
     "opponentId": "UVA",
     "score": {"away": 13, "home": 36},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 13], "home": [19, 14, 0, 3]},
     "coverage": ["RAYCOM", "WGN-TV"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 69}
+    "weather": {"icon": "clear-night", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "passYards": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "passCompletions": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "passAttempts": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "rushYards": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "penalties": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"],
+        "fumbles": ["https://archives.nd.edu/observer/1989-09-01_v23_005.pdf#page=14"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "passYards": 177,
+        "passCompletions": 9,
+        "passAttempts": 19,
+        "yardsPerPass": 9.3,
+        "interceptionsThrown": 1,
+        "rushYards": 303,
+        "rushAttempts": 59,
+        "yardsPerRush": 5.1,
+        "penalties": 6,
+        "penaltyYards": 53,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 14,
+        "passAttempts": 24,
+        "interceptionsThrown": 3,
+        "rushYards": 149,
+        "rushAttempts": 38,
+        "yardsPerRush": 3.9,
+        "penalties": 5,
+        "penaltyYards": 32,
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -23,11 +70,91 @@
     },
     "opponentId": "MICH",
     "score": {"away": 24, "home": 19},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 10, 7], "home": [0, 6, 0, 13]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 1}, "home": {"ap": 2}},
-    "weather": {"icon": "cloudy", "temperature": 52}
+    "weather": {"icon": "cloudy", "temperature": 52},
+    "sources": {
+      "linescore": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=2"],
+      "stats": {
+        "firstDowns": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"],
+        "thirdDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=2"
+        ],
+        "totalYards": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"],
+        "passYards": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"],
+        "passCompletions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
+        ],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1989-09-18_v23_016.pdf#page=14"],
+        "rushYards": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"],
+        "rushAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
+        ],
+        "yardsPerRush": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
+        ],
+        "penalties": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"],
+        "penaltyYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
+        ],
+        "possession": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=2"],
+        "fumblesLost": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"
+        ],
+        "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1989/1989nd.pdf#page=1"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 4,
+        "totalYards": 272,
+        "passYards": 178,
+        "passCompletions": 22,
+        "passAttempts": 28,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 0,
+        "rushYards": 94,
+        "rushAttempts": 34,
+        "yardsPerRush": 2.8,
+        "penalties": 8,
+        "penaltyYards": 70,
+        "possession": "29:37",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "totalYards": 219,
+        "passYards": 6,
+        "passCompletions": 1,
+        "passAttempts": 2,
+        "yardsPerPass": 3,
+        "interceptionsThrown": 0,
+        "rushYards": 213,
+        "rushAttempts": 54,
+        "yardsPerRush": 3.9,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "possession": "30:23",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -195,6 +322,111 @@
     "nickname": "Orange Bowl",
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 68}
+    "weather": {"icon": "cloudy", "temperature": 68},
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 282,
+        "passYards": 65,
+        "passCompletions": 4,
+        "passAttempts": 13,
+        "yardsPerPass": 5,
+        "interceptionsThrown": 2,
+        "rushYards": 217,
+        "rushAttempts": 46,
+        "yardsPerRush": 4.7,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "possession": "27:17",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 378,
+        "passYards": 99,
+        "passCompletions": 5,
+        "passAttempts": 9,
+        "yardsPerPass": 11,
+        "interceptionsThrown": 0,
+        "rushYards": 279,
+        "rushAttempts": 52,
+        "yardsPerRush": 5.4,
+        "penalties": 3,
+        "penaltyYards": 35,
+        "possession": "32:43",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "thirdDownAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "thirdDownConversions": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "fourthDownAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "fourthDownConversions": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "totalYards": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "passYards": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "passCompletions": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "passAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "yardsPerPass": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "interceptionsThrown": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "rushYards": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "rushAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "yardsPerRush": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "penalties": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "penaltyYards": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "possession": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "fumblesLost": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ],
+        "fumbles": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=8"
+        ]
+      }
+    }
   }
 ]
