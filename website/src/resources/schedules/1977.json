@@ -141,12 +141,28 @@
       ],
       "stats": {
         "firstDowns": ["https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=7"],
-        "totalYards": ["https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=7"]
+        "totalYards": ["https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=7"],
+        "thirdDownConversions": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+        ],
+        "thirdDownAttempts": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+        ]
       }
     },
     "stats": {
-      "home": {"firstDowns": 14, "totalYards": 386},
-      "away": {"firstDowns": 19, "totalYards": 347}
+      "home": {
+        "firstDowns": 14,
+        "totalYards": 386,
+        "thirdDownConversions": 14,
+        "thirdDownAttempts": 19
+      },
+      "away": {
+        "firstDowns": 19,
+        "totalYards": 347,
+        "thirdDownConversions": 3,
+        "thirdDownAttempts": 14
+      }
     }
   },
   {
@@ -209,12 +225,93 @@
       "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=16"],
       "stats": {
         "firstDowns": ["https://archives.nd.edu/observer/1977-11-14_v12_048.pdf#page=8"],
-        "totalYards": ["https://archives.nd.edu/observer/1977-11-14_v12_048.pdf#page=8"]
+        "totalYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=13",
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1977.11.12-Notre-Dame.pdf#page=14"
+        ]
       }
     },
     "stats": {
-      "home": {"firstDowns": 22, "totalYards": 345},
-      "away": {"firstDowns": 17, "totalYards": 374}
+      "home": {
+        "firstDowns": 22,
+        "totalYards": 345,
+        "rushAttempts": 50,
+        "rushYards": 160,
+        "passYards": 185,
+        "passAttempts": 20,
+        "passCompletions": 13,
+        "interceptionsThrown": 1,
+        "fumbles": 5,
+        "fumblesLost": 4,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "yardsPerRush": 3.2,
+        "yardsPerPass": 9.3
+      },
+      "away": {
+        "firstDowns": 17,
+        "totalYards": 376,
+        "rushAttempts": 54,
+        "rushYards": 180,
+        "passYards": 196,
+        "passAttempts": 23,
+        "passCompletions": 10,
+        "interceptionsThrown": 0,
+        "fumbles": 3,
+        "fumblesLost": 1,
+        "penalties": 7,
+        "penaltyYards": 98,
+        "yardsPerRush": 3.3,
+        "yardsPerPass": 8.5
+      }
     }
   },
   {

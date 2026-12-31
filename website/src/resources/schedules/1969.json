@@ -351,7 +351,8 @@
         "interceptionsThrown": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
         "rushYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
         "penaltyYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
-        "fumblesLost": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"]
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"]
       }
     },
     "stats": {
@@ -364,7 +365,8 @@
         "interceptionsThrown": 3,
         "rushYards": 114,
         "penaltyYards": 22,
-        "fumblesLost": 2
+        "fumblesLost": 2,
+        "totalYards": 195
       },
       "away": {
         "firstDowns": 23,
@@ -375,7 +377,8 @@
         "interceptionsThrown": 2,
         "rushYards": 384,
         "penaltyYards": 85,
-        "fumblesLost": 1
+        "fumblesLost": 1,
+        "totalYards": 492
       }
     }
   },

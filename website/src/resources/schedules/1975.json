@@ -184,14 +184,35 @@
       "linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=23"],
       "stats": {
         "firstDowns": ["https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8"],
-        "totalYards": ["https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8"],
+        "totalYards": [
+          "https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8",
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+        ],
         "rushYards": ["https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8"],
-        "passYards": ["https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8"]
+        "passYards": ["https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8"],
+        "passCompletions": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+        ],
+        "passAttempts": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/observer/1975-11-10_v10_049.pdf#page=8",
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+        ]
       }
     },
     "stats": {
       "home": {"firstDowns": 21, "totalYards": 385, "rushYards": 311},
-      "away": {"firstDowns": 7, "passYards": 0, "rushYards": 143}
+      "away": {
+        "firstDowns": 7,
+        "passYards": 0,
+        "rushYards": 143,
+        "passCompletions": 0,
+        "passAttempts": 4,
+        "totalYards": 143,
+        "yardsPerPass": 0
+      }
     }
   },
   {

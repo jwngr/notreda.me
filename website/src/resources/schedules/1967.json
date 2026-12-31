@@ -5,12 +5,16 @@
     "date": "Sat Sep 23, 1967 17:30:00 GMT-0400",
     "opponentId": "CAL",
     "score": {"away": 8, "home": 41},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 8], "home": [7, 17, 10, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}},
     "stats": {"home": {"totalYards": 423}, "away": {"totalYards": 209}},
     "sources": {
-      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=11"]}
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=11"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=11"
+      ]
     }
   },
   {
@@ -88,9 +92,15 @@
     "date": "Sat Oct 07, 1967 17:30:00 GMT-0400",
     "opponentId": "IOWA",
     "score": {"away": 6, "home": 56},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 6, 0], "home": [14, 21, 7, 14]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 6}}
+    "rankings": {"home": {"ap": 6}},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=14"
+      ]
+    }
   },
   {
     "result": "L",
@@ -98,9 +108,16 @@
     "date": "Sat Oct 14, 1967 17:30:00 GMT-0400",
     "opponentId": "USC",
     "score": {"away": 24, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 17, 7], "home": [0, 7, 0, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 5}, "away": {"ap": 1}}
+    "rankings": {"home": {"ap": 5}, "away": {"ap": 1}},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=16",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=17"
+      ]
+    }
   },
   {
     "result": "W",
@@ -114,12 +131,16 @@
     },
     "opponentId": "ILL",
     "score": {"away": 47, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [13, 20, 7, 7], "home": [0, 0, 7, 0]},
     "headCoach": "Ara Parseghian",
     "weather": {"icon": "clear-day", "temperature": 60},
     "stats": {"home": {"rushYards": -4}, "away": {}},
     "sources": {
-      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=18"]}
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=18"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=18"
+      ]
     }
   },
   {
@@ -128,12 +149,17 @@
     "date": "Sat Oct 28, 1967 17:30:00 GMT-0400",
     "opponentId": "MSU",
     "score": {"away": 12, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 12], "home": [7, 10, 7, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "stats": {"home": {"rushYards": 280}, "away": {"rushYards": 91}},
     "sources": {
-      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=20"]}
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=20"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=19",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=20"
+      ]
     }
   },
   {
@@ -142,7 +168,7 @@
     "date": "Sat Nov 04, 1967 17:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 14, "home": 43},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 8, 6], "home": [7, 28, 0, 8]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 10}},
     "weather": {"icon": "snow", "temperature": 30},
@@ -155,7 +181,11 @@
         "firstDowns": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=21"],
         "totalYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=21"],
         "rushYards": ["https://archives.nd.edu/Football/Football-1967s.pdf#page=21"]
-      }
+      },
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=21"
+      ]
     }
   },
   {
@@ -170,10 +200,16 @@
     },
     "opponentId": "PITT",
     "score": {"away": 38, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 10, 6, 8], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 9}},
-    "weather": {"icon": "cloudy", "temperature": 65}
+    "weather": {"icon": "cloudy", "temperature": 65},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=22"
+      ]
+    }
   },
   {
     "result": "W",
@@ -187,10 +223,16 @@
     },
     "opponentId": "GT",
     "score": {"away": 36, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 21, 6, 9], "home": [3, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 9}},
-    "weather": {"icon": "cloudy", "temperature": 59}
+    "weather": {"icon": "cloudy", "temperature": 59},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=23"
+      ]
+    }
   },
   {
     "result": "W",
@@ -204,9 +246,17 @@
     },
     "opponentId": "MIAMI",
     "score": {"away": 24, "home": 22},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 7, 7], "home": [0, 16, 0, 6]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 6}},
-    "weather": {"temperature": 69, "icon": "unknown"}
+    "weather": {"temperature": 69, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1967_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=24",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=25",
+        "https://archives.nd.edu/Football/Football-1967s.pdf#page=26"
+      ]
+    }
   }
 ]

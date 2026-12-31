@@ -62,6 +62,16 @@
         "penalties": ["https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"],
         "penaltyYards": [
           "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13"
+        ],
+        "thirdDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13",
+          "https://archives.nd.edu/Football/Football-1988.pdf#page=26",
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=5"
+        ],
+        "thirdDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=13",
+          "https://archives.nd.edu/Football/Football-1988.pdf#page=26",
+          "https://bentley.umich.edu/athdept/football/fbstats/1988/1988nd.pdf#page=5"
         ]
       }
     },
@@ -81,7 +91,9 @@
         "fourthDownConversions": 0,
         "fourthDownAttempts": 0,
         "penalties": 3,
-        "penaltyYards": 24
+        "penaltyYards": 24,
+        "thirdDownConversions": 4,
+        "thirdDownAttempts": 11
       },
       "away": {
         "firstDowns": 13,
@@ -98,7 +110,9 @@
         "fourthDownConversions": 2,
         "fourthDownAttempts": 2,
         "penalties": 3,
-        "penaltyYards": 30
+        "penaltyYards": 30,
+        "thirdDownConversions": 6,
+        "thirdDownAttempts": 15
       }
     }
   },

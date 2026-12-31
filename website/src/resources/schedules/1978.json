@@ -14,12 +14,13 @@
       "stats": {
         "firstDowns": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"],
         "passYards": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"],
-        "rushYards": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"]
+        "rushYards": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"],
+        "totalYards": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"]
       }
     },
     "stats": {
-      "home": {"firstDowns": 18, "passYards": 151, "rushYards": 173},
-      "away": {"firstDowns": 12, "passYards": 110, "rushYards": 151}
+      "home": {"firstDowns": 18, "passYards": 151, "rushYards": 173, "totalYards": 324},
+      "away": {"firstDowns": 12, "passYards": 110, "rushYards": 151, "totalYards": 261}
     }
   },
   {
@@ -246,7 +247,116 @@
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 14}},
     "weather": {"icon": "cloudy", "temperature": 56},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=29"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=29"],
+      "stats": {
+        "firstDowns": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=18"
+        ],
+        "thirdDownConversions": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=18"
+        ],
+        "totalYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=18"
+        ],
+        "fumblesLost": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 3,
+        "totalYards": 286,
+        "passYards": 144,
+        "passCompletions": 11,
+        "passAttempts": 26,
+        "yardsPerPass": 5.5,
+        "interceptionsThrown": 0,
+        "rushYards": 142,
+        "rushAttempts": 42,
+        "yardsPerRush": 3.4,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "possession": "27:54",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 9,
+        "totalYards": 299,
+        "passYards": 204,
+        "passCompletions": 17,
+        "passAttempts": 28,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 3,
+        "rushYards": 95,
+        "rushAttempts": 45,
+        "yardsPerRush": 2.1,
+        "penalties": 4,
+        "penaltyYards": 29,
+        "possession": "32:06",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",

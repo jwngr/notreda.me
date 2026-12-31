@@ -293,7 +293,30 @@
         "penalties": ["https://archives.nd.edu/Football/Football-1981.pdf#page=24"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1981.pdf#page=24"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1981.pdf#page=24"],
-        "fumbles": ["https://archives.nd.edu/Football/Football-1981.pdf#page=24"]
+        "fumbles": ["https://archives.nd.edu/Football/Football-1981.pdf#page=24"],
+        "thirdDownAttempts": [
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=27",
+          "https://archives.nd.edu/observer/1981-10-12_v16_038.pdf#page=8"
+        ],
+        "thirdDownConversions": [
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=27",
+          "https://archives.nd.edu/observer/1981-10-12_v16_038.pdf#page=8"
+        ],
+        "possession": ["https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=27"],
+        "fourthDownConversions": [
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=17",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=18",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=19",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=25",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=26"
+        ],
+        "fourthDownAttempts": [
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=17",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=18",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=19",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=25",
+          "https://www.nolefan.org/ref/f1981_10_10_sid.pdf#page=26"
+        ]
       }
     },
     "stats": {
@@ -311,7 +334,12 @@
         "penalties": 8,
         "penaltyYards": 72,
         "fumblesLost": 1,
-        "fumbles": 4
+        "fumbles": 4,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 1,
+        "possession": "32:00",
+        "fourthDownConversions": 2,
+        "fourthDownAttempts": 3
       },
       "away": {
         "firstDowns": 19,
@@ -327,7 +355,12 @@
         "penalties": 5,
         "penaltyYards": 69,
         "fumblesLost": 0,
-        "fumbles": 2
+        "fumbles": 2,
+        "thirdDownConversions": 5,
+        "thirdDownAttempts": 17,
+        "possession": "28:00",
+        "fourthDownConversions": 1,
+        "fourthDownAttempts": 1
       }
     }
   },
@@ -690,8 +723,10 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1981.pdf#page=42"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1981.pdf#page=42"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1981.pdf#page=42"],
-        "penalties": ["https://archives.nd.edu/Football/Football-1981.pdf#page=42"],
-        "fumbles": ["https://archives.nd.edu/Football/Football-1981.pdf#page=42"]
+        "penalties": ["https://archives.nd.edu/observer/1981-12-01_v16_065.pdf#page=13"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1981.pdf#page=42"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1981-12-01_v16_065.pdf#page=13"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1981-12-01_v16_065.pdf#page=13"]
       }
     },
     "stats": {
@@ -706,8 +741,10 @@
         "rushYards": 183,
         "rushAttempts": 52,
         "yardsPerRush": 3.5,
-        "penalties": 1,
-        "fumbles": 3
+        "penalties": 7,
+        "fumbles": 3,
+        "fumblesLost": 1,
+        "penaltyYards": 46
       },
       "away": {
         "firstDowns": 10,
@@ -720,8 +757,10 @@
         "rushYards": 53,
         "rushAttempts": 22,
         "yardsPerRush": 2.4,
-        "penalties": 0,
-        "fumbles": 1
+        "penalties": 5,
+        "fumbles": 1,
+        "fumblesLost": 0,
+        "penaltyYards": 90
       }
     }
   }

@@ -187,11 +187,24 @@
         "totalYards": ["https://archives.nd.edu/observer/1976-11-08_v11_043.pdf#page=8"],
         "passYards": ["https://archives.nd.edu/observer/1976-11-08_v11_043.pdf#page=8"],
         "rushYards": ["https://archives.nd.edu/observer/1976-11-08_v11_043.pdf#page=8"],
-        "passAttempts": ["https://archives.nd.edu/observer/1976-11-08_v11_043.pdf#page=8"]
+        "passAttempts": ["https://archives.nd.edu/observer/1976-11-08_v11_043.pdf#page=8"],
+        "passCompletions": [
+          "https://ramblinwreck.com/news/2006/08/25/beat-notre-dame-without-throwing-a-pass-georgia-tech-did-it-in-1976"
+        ],
+        "interceptionsThrown": [
+          "https://ramblinwreck.com/news/2006/08/25/beat-notre-dame-without-throwing-a-pass-georgia-tech-did-it-in-1976"
+        ]
       }
     },
     "stats": {
-      "home": {"totalYards": 368, "passYards": 0, "passAttempts": 0, "rushYards": 368},
+      "home": {
+        "totalYards": 368,
+        "passYards": 0,
+        "passAttempts": 0,
+        "rushYards": 368,
+        "passCompletions": 0,
+        "interceptionsThrown": 0
+      },
       "away": {"totalYards": 178, "passYards": 71, "rushYards": 107}
     }
   },
@@ -206,7 +219,56 @@
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 18}, "away": {"ap": 10}},
     "weather": {"icon": "clear-day", "temperature": 37},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1976s.pdf#page=21"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1976s.pdf#page=21"],
+      "stats": {
+        "firstDowns": ["https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"],
+        "totalYards": [
+          "https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3",
+          "https://archives.nd.edu/observer/1976-11-15_v11_048.pdf#page=8"
+        ],
+        "passYards": ["https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"],
+        "passAttempts": [
+          "https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"
+        ],
+        "rushYards": ["https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"],
+        "penalties": ["https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"],
+        "penaltyYards": [
+          "https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"
+        ],
+        "fumblesLost": ["https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"],
+        "fumbles": ["https://rolltide.com/documents/download/2016/8/18/1976_season.pdf#page=3"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "totalYards": 484,
+        "passYards": 235,
+        "passAttempts": 25,
+        "yardsPerPass": 9.4,
+        "rushYards": 249,
+        "penalties": 4,
+        "penaltyYards": 20,
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 20,
+        "totalYards": 401,
+        "passYards": 231,
+        "passAttempts": 25,
+        "yardsPerPass": 9.2,
+        "rushYards": 170,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",

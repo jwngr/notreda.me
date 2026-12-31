@@ -39,10 +39,11 @@
       ],
       "stats": {
         "passYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"],
-        "rushYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"]
+        "rushYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"]
       }
     },
-    "stats": {"home": {"passYards": 153, "rushYards": 33}, "away": {}}
+    "stats": {"home": {"passYards": 153, "rushYards": 33, "totalYards": 186}, "away": {}}
   },
   {
     "result": "W",
@@ -110,12 +111,18 @@
     },
     "opponentId": "ARMY",
     "score": {"away": 62, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 28, 20, 14], "home": [3, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 8}},
     "weather": {"temperature": 62, "icon": "unknown"},
     "stats": {
-      "home": {"firstDowns": 8, "passYards": 72, "interceptionsThrown": 3, "rushYards": 10},
+      "home": {
+        "firstDowns": 8,
+        "passYards": 72,
+        "interceptionsThrown": 3,
+        "rushYards": 10,
+        "totalYards": 82
+      },
       "away": {"firstDowns": 29, "totalYards": 593}
     },
     "sources": {
@@ -125,7 +132,12 @@
         "passYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
         "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
         "rushYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"]
-      }
+      },
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
+        "https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"
+      ]
     }
   },
   {
@@ -134,11 +146,24 @@
     "date": "Sat Oct 27, 1973 16:50:00 GMT-0400",
     "opponentId": "USC",
     "score": {"away": 14, "home": 23},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 7, 0], "home": [3, 10, 10, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 8}, "away": {"ap": 6}},
-    "weather": {"icon": "rain", "temperature": 56}
+    "weather": {"icon": "rain", "temperature": 56},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
+        "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+      ],
+      "stats": {
+        "rushYards": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history"
+        ]
+      }
+    },
+    "stats": {"home": {"rushYards": 318}, "away": {}}
   },
   {
     "result": "W",
@@ -186,14 +211,19 @@
     "date": "Thu Nov 22, 1973 16:20:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 15, "home": 48},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 3, 6], "home": [28, 6, 0, 14]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 5}},
     "weather": {"icon": "clear-day", "temperature": 62},
     "stats": {"home": {"totalYards": 527}, "away": {}},
     "sources": {
-      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-11-27_v08_050.pdf#page=12"]}
+      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-11-27_v08_050.pdf#page=12"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
+        "https://archives.nd.edu/observer/1973-11-27_v08_050.pdf#page=12"
+      ]
     }
   },
   {
@@ -208,7 +238,7 @@
     },
     "opponentId": "MIAMI",
     "score": {"away": 44, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 17, 14, 6], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 15}},
     "weather": {"icon": "partly-cloudy-night", "temperature": 72},
@@ -221,7 +251,12 @@
         "firstDowns": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"],
         "totalYards": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"],
         "rushYards": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"]
-      }
+      },
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
+        "https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"
+      ]
     }
   },
   {

@@ -402,7 +402,11 @@
       "linescore": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
       "stats": {
         "firstDowns": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
-        "totalYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
+        "totalYards": [
+          "https://archives.nd.edu/Football/Football-1971s.pdf#page=21",
+          "https://archives.nd.edu/Football/Football-1971s.pdf#page=20",
+          "https://archives.nd.edu/observer/1971-11-08_v06_041.pdf#page=11"
+        ],
         "passYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
         "passCompletions": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
         "passAttempts": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=21"],
@@ -421,9 +425,9 @@
         "passAttempts": 14,
         "yardsPerPass": 5.1,
         "interceptionsThrown": 1,
-        "rushYards": 85,
         "penaltyYards": 52,
-        "fumblesLost": 4
+        "fumblesLost": 4,
+        "totalYards": 113
       },
       "away": {
         "firstDowns": 28,

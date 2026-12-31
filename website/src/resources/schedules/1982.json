@@ -26,7 +26,28 @@
         "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
-        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"]
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "possession": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=13"
+        ],
+        "thirdDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=13"
+        ],
+        "fourthDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=4",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=5",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=10",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=11"
+        ],
+        "fourthDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=4",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=5",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=10",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=11"
+        ],
+        "thirdDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=13"
+        ]
       }
     },
     "stats": {
@@ -44,7 +65,11 @@
         "penalties": 7,
         "penaltyYards": 66,
         "fumblesLost": 1,
-        "fumbles": 2
+        "fumbles": 2,
+        "possession": "36:18",
+        "thirdDownConversions": 5,
+        "fourthDownConversions": 1,
+        "fourthDownAttempts": 2
       },
       "away": {
         "firstDowns": 14,
@@ -60,7 +85,12 @@
         "penalties": 3,
         "penaltyYards": 15,
         "fumblesLost": 2,
-        "fumbles": 2
+        "fumbles": 2,
+        "possession": "23:42",
+        "thirdDownConversions": 0,
+        "thirdDownAttempts": 11,
+        "fourthDownConversions": 1,
+        "fourthDownAttempts": 1
       }
     }
   },
@@ -491,7 +521,10 @@
         "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
-        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"]
+        "fumblesLost": [
+          "https://archives.nd.edu/Football/Football-1982.pdf#page=35",
+          "https://archives.nd.edu/observer/1982-11-08_v17_049.pdf#page=18"
+        ]
       }
     },
     "stats": {
@@ -524,7 +557,8 @@
         "yardsPerRush": 6,
         "penalties": 5,
         "penaltyYards": 36,
-        "fumbles": 0
+        "fumbles": 0,
+        "fumblesLost": 0
       }
     }
   },
@@ -624,7 +658,11 @@
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
         "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
-        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"]
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "fumblesLost": [
+          "https://archives.nd.edu/Football/Football-1982.pdf#page=43",
+          "https://archives.nd.edu/observer/1982-11-22_v17_060.pdf#page=16"
+        ]
       }
     },
     "stats": {
@@ -641,7 +679,8 @@
         "yardsPerRush": 4.3,
         "penalties": 3,
         "penaltyYards": 15,
-        "fumbles": 0
+        "fumbles": 0,
+        "fumblesLost": 0
       },
       "away": {
         "firstDowns": 16,
@@ -656,7 +695,8 @@
         "yardsPerRush": 4.1,
         "penalties": 7,
         "penaltyYards": 59,
-        "fumbles": 1
+        "fumbles": 1,
+        "fumblesLost": 1
       }
     }
   },

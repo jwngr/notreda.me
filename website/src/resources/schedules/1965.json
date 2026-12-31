@@ -11,7 +11,7 @@
     },
     "opponentId": "CAL",
     "score": {"away": 48, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [9, 19, 13, 7], "home": [0, 6, 0, 0]},
     "coverage": ["NBC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 3}},
@@ -22,7 +22,11 @@
         "totalYards": ["https://archives.nd.edu/Football/Football-1965s.pdf#page=16"],
         "passYards": ["https://archives.nd.edu/Football/Football-1965s.pdf#page=16"],
         "rushYards": ["https://archives.nd.edu/Football/Football-1965s.pdf#page=16"]
-      }
+      },
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=16"
+      ]
     }
   },
   {
@@ -37,9 +41,16 @@
     },
     "opponentId": "PUR",
     "score": {"away": 21, "home": 25},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 8, 3], "home": [0, 12, 6, 7]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"away": {"ap": 1}, "home": {"ap": 6}}
+    "rankings": {"away": {"ap": 1}, "home": {"ap": 6}},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://gateway.okhistory.org/ark:/67531/metadc2559620/m1/28/",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=17"
+      ]
+    }
   },
   {
     "result": "W",
@@ -47,9 +58,15 @@
     "date": "Sat Oct 02, 1965 17:30:00 GMT-0500",
     "opponentId": "NW",
     "score": {"away": 7, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 6, 8, 24]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 8}}
+    "rankings": {"home": {"ap": 8}},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=18"
+      ]
+    }
   },
   {
     "result": "W",
@@ -57,10 +74,16 @@
     "date": "Sat Oct 09, 1965 23:00:00 GMT-0500",
     "opponentId": "ARMY",
     "score": {"away": 0, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 7, 3]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 58}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 58},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=20"
+      ]
+    }
   },
   {
     "result": "W",
@@ -68,10 +91,35 @@
     "date": "Sat Oct 23, 1965 17:30:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 7, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [14, 7, 7, 0]},
     "coverage": ["NBC"],
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 7}, "away": {"ap": 4}}
+    "rankings": {"home": {"ap": 7}, "away": {"ap": 4}},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=21"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history",
+          "https://archives.nd.edu/Football/Football-1965s.pdf#page=21"
+        ],
+        "passCompletions": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history",
+          "https://archives.nd.edu/Football/Football-1965s.pdf#page=21"
+        ],
+        "rushYards": [
+          "https://fightingirish.com/news/2017/11/03/sunday-brunch-greatest-moments-in-notre-dame-stadium-history",
+          "https://archives.nd.edu/Football/Football-1965s.pdf#page=21"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"passCompletions": 2, "rushYards": 308},
+      "away": {"firstDowns": 10, "rushYards": 74}
+    }
   },
   {
     "result": "W",
@@ -79,9 +127,15 @@
     "date": "Sat Oct 30, 1965 17:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 3, "home": 29},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 0, 0], "home": [0, 7, 22, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 4}}
+    "rankings": {"home": {"ap": 4}},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=22"
+      ]
+    }
   },
   {
     "result": "W",
@@ -95,10 +149,16 @@
     },
     "opponentId": "PITT",
     "score": {"away": 69, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [21, 14, 20, 14], "home": [0, 6, 0, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 64}
+    "weather": {"icon": "cloudy", "temperature": 64},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=23"
+      ]
+    }
   },
   {
     "result": "W",
@@ -106,12 +166,16 @@
     "date": "Sat Nov 13, 1965 16:30:00 GMT-0500",
     "opponentId": "UNC",
     "score": {"away": 0, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 17]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 4}},
     "stats": {"home": {"rushYards": 320}, "away": {}},
     "sources": {
-      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1965s.pdf#page=24"]}
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1965s.pdf#page=24"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=24"
+      ]
     }
   },
   {
@@ -120,9 +184,16 @@
     "date": "Sat Nov 20, 1965 16:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 12, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 6, 6], "home": [3, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 4}, "away": {"ap": 1}}
+    "rankings": {"home": {"ap": 4}, "away": {"ap": 1}},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=26",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=27"
+      ]
+    }
   },
   {
     "result": "T",
@@ -136,9 +207,15 @@
     },
     "opponentId": "MIAMI",
     "score": {"away": 0, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 6}},
-    "weather": {"temperature": 68, "icon": "unknown"}
+    "weather": {"temperature": 68, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1965_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1965s.pdf#page=28"
+      ]
+    }
   }
 ]

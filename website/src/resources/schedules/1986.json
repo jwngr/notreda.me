@@ -28,7 +28,8 @@
         "penalties": ["https://archives.nd.edu/Football/Football-1986.pdf#page=13"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1986.pdf#page=13"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1986.pdf#page=13"],
-        "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=13"]
+        "fumbles": ["https://archives.nd.edu/Football/Football-1986.pdf#page=13"],
+        "possession": ["https://bentley.umich.edu/athdept/football/fbstats/1986/1986nd.pdf#page=15"]
       }
     },
     "stats": {
@@ -48,7 +49,8 @@
         "penalties": 4,
         "penaltyYards": 23,
         "fumblesLost": 2,
-        "fumbles": 3
+        "fumbles": 3,
+        "possession": "24:21"
       },
       "away": {
         "firstDowns": 20,
@@ -66,7 +68,8 @@
         "penalties": 4,
         "penaltyYards": 29,
         "fumblesLost": 1,
-        "fumbles": 1
+        "fumbles": 1,
+        "possession": "35:39"
       }
     }
   },

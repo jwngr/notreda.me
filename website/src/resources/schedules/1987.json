@@ -332,9 +332,19 @@
     "weather": {"icon": "clear-day", "temperature": 69},
     "sources": {
       "linescore": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=23"],
-      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=23"]}
+      "stats": {
+        "rushYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=23"],
+        "rushAttempts": ["https://www.latimes.com/archives/la-xpm-1987-10-18-sp-15075-story.html"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1987s.pdf#page=23",
+          "https://www.latimes.com/archives/la-xpm-1987-10-18-sp-15075-story.html"
+        ]
+      }
     },
-    "stats": {"home": {"rushYards": 269}, "away": {"rushYards": 354}}
+    "stats": {
+      "home": {"rushYards": 269},
+      "away": {"rushYards": 354, "rushAttempts": 69, "yardsPerRush": 5.1}
+    }
   },
   {
     "result": "W",

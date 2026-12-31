@@ -29,7 +29,8 @@
         ],
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
-        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
       }
     },
     "stats": {
@@ -41,7 +42,8 @@
         "interceptionsThrown": 0,
         "rushYards": 143,
         "rushAttempts": 48,
-        "yardsPerRush": 3
+        "yardsPerRush": 3,
+        "totalYards": 174
       },
       "away": {
         "passYards": 170,
@@ -51,7 +53,8 @@
         "interceptionsThrown": 0,
         "rushYards": 271,
         "rushAttempts": 63,
-        "yardsPerRush": 4.3
+        "yardsPerRush": 4.3,
+        "totalYards": 441
       }
     }
   },
@@ -137,7 +140,11 @@
           "https://archives.nd.edu/Football/Football-1974s.pdf#page=34",
           "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
         ],
-        "penalties": ["https://archives.nd.edu/observer/1974-09-30_v09_023.pdf#page=8"]
+        "penalties": ["https://archives.nd.edu/observer/1974-09-30_v09_023.pdf#page=8"],
+        "totalYards": [
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=34",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=11"
+        ]
       }
     },
     "stats": {
@@ -149,7 +156,8 @@
         "interceptionsThrown": 3,
         "rushYards": 143,
         "rushAttempts": 43,
-        "yardsPerRush": 3.3
+        "yardsPerRush": 3.3,
+        "totalYards": 407
       },
       "away": {
         "passYards": 106,
@@ -160,7 +168,8 @@
         "rushYards": 164,
         "rushAttempts": 63,
         "yardsPerRush": 2.6,
-        "penalties": 1
+        "penalties": 1,
+        "totalYards": 270
       }
     }
   },
@@ -183,7 +192,10 @@
     "sources": {
       "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=15"],
       "stats": {
-        "totalYards": ["https://archives.nd.edu/observer/1974-10-07_v09_028.pdf#page=12"],
+        "totalYards": [
+          "https://archives.nd.edu/observer/1974-10-07_v09_028.pdf#page=12",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=34"
+        ],
         "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
@@ -203,7 +215,8 @@
         "interceptionsThrown": 1,
         "rushYards": 163,
         "rushAttempts": 45,
-        "yardsPerRush": 3.6
+        "yardsPerRush": 3.6,
+        "totalYards": 265
       },
       "away": {
         "totalYards": 296,
@@ -294,7 +307,12 @@
           "https://archives.nd.edu/Football/Football-1974s.pdf#page=35",
           "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
         ],
-        "totalYards": ["https://archives.nd.edu/observer/1974-10-21_v09_038.pdf#page=12"]
+        "totalYards": [
+          "https://archives.nd.edu/observer/1974-10-21_v09_038.pdf#page=12",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=35",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=33",
+          "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1974_Final_Stats.pdf#page=1"
+        ]
       }
     },
     "stats": {
@@ -306,7 +324,8 @@
         "interceptionsThrown": 1,
         "rushYards": 545,
         "rushAttempts": 83,
-        "yardsPerRush": 6.6
+        "yardsPerRush": 6.6,
+        "totalYards": 613
       },
       "away": {
         "totalYards": 89,
@@ -342,7 +361,8 @@
         "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
-        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
       }
     },
     "stats": {
@@ -354,7 +374,8 @@
         "interceptionsThrown": 0,
         "rushYards": 237,
         "rushAttempts": 55,
-        "yardsPerRush": 4.3
+        "yardsPerRush": 4.3,
+        "totalYards": 423
       },
       "away": {
         "passYards": 81,
@@ -364,7 +385,8 @@
         "interceptionsThrown": 2,
         "rushYards": 137,
         "rushAttempts": 46,
-        "yardsPerRush": 3
+        "yardsPerRush": 3,
+        "totalYards": 218
       }
     }
   },
@@ -555,7 +577,8 @@
         "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
-        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
       }
     },
     "stats": {
@@ -567,7 +590,8 @@
         "interceptionsThrown": 1,
         "rushYards": 146,
         "rushAttempts": 47,
-        "yardsPerRush": 3.1
+        "yardsPerRush": 3.1,
+        "totalYards": 400
       },
       "away": {
         "passYards": 180,
@@ -577,7 +601,8 @@
         "interceptionsThrown": 3,
         "rushYards": 187,
         "rushAttempts": 59,
-        "yardsPerRush": 3.2
+        "yardsPerRush": 3.2,
+        "totalYards": 367
       }
     }
   },

@@ -30,10 +30,73 @@
     "date": "10/14/1961",
     "opponentId": "USC",
     "score": {"away": 0, "home": 30},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [14, 6, 7, 3]},
     "headCoach": "Joe Kuharich",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "rain", "temperature": 44}
+    "weather": {"icon": "rain", "temperature": 44},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-15/ed-1/seq-13.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 340,
+        "passYards": 18,
+        "passCompletions": 2,
+        "passAttempts": 11,
+        "yardsPerPass": 1.6,
+        "interceptionsThrown": 2,
+        "rushYards": 322,
+        "penaltyYards": 167,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 195,
+        "passYards": 199,
+        "passCompletions": 14,
+        "passAttempts": 28,
+        "yardsPerPass": 7.1,
+        "interceptionsThrown": 2,
+        "rushYards": -4,
+        "penaltyYards": 57,
+        "fumblesLost": 1
+      }
+    }
   },
   {
     "result": "L",
@@ -69,9 +132,72 @@
     "date": "11/04/1961",
     "opponentId": "NAVY",
     "score": {"away": 13, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 0, 3], "home": [3, 0, 7, 0]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "clear-night", "temperature": 27}
+    "weather": {"icon": "clear-night", "temperature": 27},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-05/ed-1/seq-15.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 12,
+        "totalYards": 291,
+        "passYards": 163,
+        "passCompletions": 9,
+        "passAttempts": 21,
+        "yardsPerPass": 7.8,
+        "interceptionsThrown": 2,
+        "rushYards": 128,
+        "penaltyYards": 38,
+        "fumblesLost": 3
+      },
+      "away": {
+        "firstDowns": 16,
+        "totalYards": 289,
+        "passYards": 165,
+        "passCompletions": 9,
+        "passAttempts": 21,
+        "yardsPerPass": 7.9,
+        "interceptionsThrown": 1,
+        "rushYards": 124,
+        "penaltyYards": 5,
+        "fumblesLost": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -85,9 +211,16 @@
     },
     "opponentId": "PITT",
     "score": {"away": 26, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 12, 7], "home": [0, 3, 10, 7]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "clear-night", "temperature": 26}
+    "weather": {"icon": "clear-night", "temperature": 26},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1961_Pittsburgh_Panthers_football_team#Notre_Dame",
+        "https://newspaperarchive.com/la-crosse-sunday-tribune-nov-12-1961-p-13/",
+        "https://archives.nd.edu/Scholastic/VOL_0103/VOL_0103_ISSUE_0008.pdf#page=30"
+      ]
+    }
   },
   {
     "result": "W",
@@ -112,8 +245,71 @@
     },
     "opponentId": "IOWA",
     "score": {"away": 21, "home": 42},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Joe Kuharich"
+    "linescore": {"away": [0, 7, 0, 14], "home": [21, 14, 7, 0]},
+    "headCoach": "Joe Kuharich",
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-11-26/ed-1/seq-11.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "totalYards": 337,
+        "passYards": 234,
+        "passCompletions": 15,
+        "passAttempts": 26,
+        "yardsPerPass": 9,
+        "interceptionsThrown": 4,
+        "rushYards": 103,
+        "penaltyYards": 85,
+        "fumblesLost": 2
+      },
+      "away": {
+        "firstDowns": 19,
+        "totalYards": 365,
+        "passYards": 174,
+        "passCompletions": 12,
+        "passAttempts": 32,
+        "yardsPerPass": 5.4,
+        "interceptionsThrown": 5,
+        "rushYards": 191,
+        "penaltyYards": 56,
+        "fumblesLost": 6
+      }
+    }
   },
   {
     "result": "L",
@@ -127,8 +323,72 @@
     },
     "opponentId": "DUKE",
     "score": {"away": 13, "home": 37},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 6, 0, 0], "home": [7, 13, 3, 14]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "clear-night", "temperature": 41}
+    "weather": {"icon": "clear-night", "temperature": 41},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1",
+          "https://goduke.com/documents/download/2020/9/7/Game_Notes_Notre_Dame.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-03/ed-1/seq-15.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 28,
+        "totalYards": 440,
+        "passYards": 261,
+        "passCompletions": 18,
+        "passAttempts": 28,
+        "yardsPerPass": 9.3,
+        "interceptionsThrown": 0,
+        "rushYards": 179,
+        "penaltyYards": 25,
+        "fumblesLost": 0
+      },
+      "away": {
+        "firstDowns": 15,
+        "totalYards": 306,
+        "passYards": 102,
+        "passCompletions": 7,
+        "passAttempts": 16,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 3,
+        "rushYards": 204,
+        "penaltyYards": 59,
+        "fumblesLost": 0
+      }
+    }
   }
 ]
