@@ -176,10 +176,11 @@
     "date": "10/25/1952",
     "opponentId": "UNC",
     "score": {"away": 14, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 7], "home": [7, 7, 13, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 16}},
-    "weather": {"icon": "clear-night", "temperature": 34}
+    "weather": {"icon": "clear-night", "temperature": 34},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=16"]}
   },
   {
     "result": "W",
@@ -198,10 +199,11 @@
     "date": "11/08/1952",
     "opponentId": "OKLA",
     "score": {"away": 21, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 7, 0], "home": [0, 7, 7, 13]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 10}, "away": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 36}
+    "weather": {"icon": "cloudy", "temperature": 36},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=20"]}
   },
   {
     "result": "L",

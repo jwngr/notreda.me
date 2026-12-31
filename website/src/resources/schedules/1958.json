@@ -27,10 +27,68 @@
     },
     "opponentId": "SMU",
     "score": {"away": 14, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 7], "home": [0, 0, 6, 0]},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 7}, "home": {"ap": 17}},
-    "weather": {"icon": "cloudy", "temperature": 58}
+    "weather": {"icon": "cloudy", "temperature": 58},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-10-05/ed-1/seq-34.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 13,
+        "passYards": 128,
+        "passCompletions": 11,
+        "passAttempts": 20,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 1,
+        "rushYards": 115,
+        "penaltyYards": 10,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 20,
+        "passYards": 77,
+        "passCompletions": 4,
+        "passAttempts": 11,
+        "yardsPerPass": 7,
+        "interceptionsThrown": 2,
+        "rushYards": 258,
+        "penaltyYards": 80,
+        "fumblesLost": 2
+      }
+    }
   },
   {
     "result": "L",
@@ -230,7 +288,7 @@
     "date": "11/01/1958",
     "opponentId": "NAVY",
     "score": {"away": 20, "home": 40},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [6, 0, 8, 6], "home": [7, 20, 13, 0]},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 15}},
     "weather": {"icon": "clear-night", "temperature": 51},
@@ -287,7 +345,10 @@
         "fumblesLost": [
           "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-02/ed-1/seq-37/#page=1"
         ]
-      }
+      },
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-02/ed-1/seq-37.pdf#page=1"
+      ]
     }
   },
   {
@@ -381,9 +442,67 @@
     },
     "opponentId": "IOWA",
     "score": {"away": 21, "home": 31},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 14], "home": [0, 13, 6, 12]},
     "headCoach": "Terry Brennan",
-    "rankings": {"away": {"ap": 15}, "home": {"ap": 6}}
+    "rankings": {"away": {"ap": 15}, "home": {"ap": 6}},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-23/ed-1/seq-31.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "passYards": 260,
+        "passCompletions": 15,
+        "passAttempts": 28,
+        "yardsPerPass": 9.3,
+        "interceptionsThrown": 4,
+        "rushYards": 196,
+        "penaltyYards": 25,
+        "fumblesLost": 2
+      },
+      "away": {
+        "firstDowns": 15,
+        "passYards": 247,
+        "passCompletions": 11,
+        "passAttempts": 31,
+        "yardsPerPass": 8,
+        "interceptionsThrown": 3,
+        "rushYards": 175,
+        "penaltyYards": 35,
+        "fumblesLost": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -397,9 +516,14 @@
     },
     "opponentId": "USC",
     "score": {"away": 20, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [6, 6, 8, 0], "home": [7, 6, 0, 0]},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 18}},
-    "weather": {"icon": "clear-night", "temperature": 54}
+    "weather": {"icon": "clear-night", "temperature": 54},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1958-11-30/ed-1/seq-25.pdf#page=1"
+      ]
+    }
   }
 ]

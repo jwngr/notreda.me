@@ -57,12 +57,14 @@
       "linescore": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"],
       "stats": {
         "firstDowns": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"],
-        "totalYards": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"]
+        "totalYards": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"]
       }
     },
     "stats": {
       "home": {"firstDowns": 17, "totalYards": 367},
-      "away": {"firstDowns": 22, "totalYards": 374}
+      "away": {"firstDowns": 22, "totalYards": 374, "fumbles": 3, "fumblesLost": 3}
     }
   },
   {

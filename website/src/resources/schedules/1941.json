@@ -41,7 +41,15 @@
     "score": {"away": 16, "home": 0},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 8}}
+    "rankings": {"away": {"ap": 8}},
+    "sources": {
+      "stats": {
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1941-10-19/ed-1/seq-7.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {"home": {"rushYards": -19}, "away": {"rushYards": 241}}
   },
   {
     "result": "W",
@@ -141,9 +149,14 @@
     },
     "opponentId": "NW",
     "score": {"away": 7, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 0], "home": [0, 0, 6, 0]},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 5}, "home": {"ap": 8}}
+    "rankings": {"away": {"ap": 5}, "home": {"ap": 8}},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1941-11-16/ed-1/seq-6.pdf#page=1"
+      ]
+    }
   },
   {
     "result": "W",

@@ -32,7 +32,21 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Edward McKeever",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"temperature": 58, "icon": "unknown"}
+    "weather": {"temperature": 58, "icon": "unknown"},
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1944-10-15/ed-1/seq-14.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1944-10-15/ed-1/seq-14.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 19, "rushYards": 438},
+      "away": {"firstDowns": 6, "rushYards": 54}
+    }
   },
   {
     "result": "W",
@@ -176,7 +190,24 @@
     "score": {"away": 21, "home": 0},
     "linescore": {"away": [], "home": []},
     "headCoach": "Edward McKeever",
-    "rankings": {"away": {"ap": 18}, "home": {"ap": 10}}
+    "rankings": {"away": {"ap": 18}, "home": {"ap": 10}},
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1944-11-26/ed-1/seq-16.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1944-11-26/ed-1/seq-16.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1944-11-26/ed-1/seq-16.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 8, "passYards": 73, "rushYards": 47},
+      "away": {"firstDowns": 18, "passYards": 122, "rushYards": 269}
+    }
   },
   {
     "result": "W",
@@ -184,8 +215,9 @@
     "date": "12/02/1944",
     "opponentId": "GRTLK",
     "score": {"away": 7, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 7, 7, 14]},
     "headCoach": "Edward McKeever",
-    "rankings": {"home": {"ap": 9}, "away": {"ap": 12}}
+    "rankings": {"home": {"ap": 9}, "away": {"ap": 12}},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1944s.pdf#page=17"]}
   }
 ]

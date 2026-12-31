@@ -56,10 +56,11 @@
     "date": "10/20/1956",
     "opponentId": "MSU",
     "score": {"away": 47, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 14, 26], "home": [0, 7, 0, 7]},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 2}},
-    "weather": {"icon": "cloudy", "temperature": 55}
+    "weather": {"icon": "cloudy", "temperature": 55},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=14"]}
   },
   {
     "result": "L",
@@ -183,9 +184,10 @@
     "date": "11/17/1956",
     "opponentId": "UNC",
     "score": {"away": 14, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 0], "home": [0, 14, 0, 7]},
     "headCoach": "Terry Brennan",
-    "weather": {"icon": "partly-cloudy-night", "temperature": 21}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 21},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=20"]}
   },
   {
     "result": "L",
@@ -199,9 +201,62 @@
     },
     "opponentId": "IOWA",
     "score": {"away": 8, "home": 48},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 8, 0], "home": [14, 14, 7, 13]},
     "headCoach": "Terry Brennan",
-    "rankings": {"home": {"ap": 3}}
+    "rankings": {"home": {"ap": 3}},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1956-11-25/ed-1/seq-21.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "passYards": 50,
+        "passCompletions": 4,
+        "passAttempts": 12,
+        "yardsPerPass": 4.2,
+        "interceptionsThrown": 0,
+        "penaltyYards": 25,
+        "fumblesLost": 0
+      },
+      "away": {
+        "firstDowns": 15,
+        "passYards": 91,
+        "passCompletions": 7,
+        "passAttempts": 15,
+        "yardsPerPass": 6.1,
+        "interceptionsThrown": 2,
+        "penaltyYards": 70,
+        "fumblesLost": 1
+      }
+    }
   },
   {
     "result": "L",

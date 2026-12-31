@@ -46,9 +46,22 @@
     },
     "opponentId": "IOWA",
     "score": {"away": 41, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 13, 7, 14], "home": [0, 6, 0, 0]},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 2}, "home": {"ap": 17}}
+    "rankings": {"away": {"ap": 2}, "home": {"ap": 17}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=17"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=17"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=17"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=17"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=17"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 12, "totalYards": 170, "passYards": 80},
+      "away": {"firstDowns": 16, "totalYards": 392, "passYards": 136, "rushYards": 256}
+    }
   },
   {
     "result": "W",
@@ -56,10 +69,39 @@
     "date": "11/02/1946",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 14, 0, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"temperature": 58, "icon": "unknown"}
+    "weather": {"temperature": 58, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=18"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=18"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=18"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=18"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=18"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=18"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=18"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 27,
+        "totalYards": 444,
+        "passYards": 115,
+        "passCompletions": 8,
+        "passAttempts": 16,
+        "yardsPerPass": 7.2
+      },
+      "away": {
+        "firstDowns": 8,
+        "totalYards": 139,
+        "passYards": 50,
+        "passCompletions": 5,
+        "passAttempts": 18,
+        "yardsPerPass": 2.8
+      }
+    }
   },
   {
     "result": "T",
@@ -159,9 +201,35 @@
     "date": "11/16/1946",
     "opponentId": "NW",
     "score": {"away": 0, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 0, 0, 20]},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 2}}
+    "rankings": {"home": {"ap": 2}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=20"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 27, "totalYards": 423, "interceptionsThrown": 1},
+      "away": {
+        "firstDowns": 4,
+        "totalYards": 73,
+        "passYards": 21,
+        "passCompletions": 2,
+        "passAttempts": 10,
+        "yardsPerPass": 2.1,
+        "interceptionsThrown": 3,
+        "rushYards": 52
+      }
+    }
   },
   {
     "result": "W",
@@ -175,10 +243,44 @@
     },
     "opponentId": "TULN",
     "score": {"away": 41, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [13, 14, 7, 7], "home": [0, 0, 0, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 2}},
-    "weather": {"temperature": 52, "icon": "unknown"}
+    "weather": {"temperature": 52, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1946s.pdf#page=21"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 6,
+        "passYards": 79,
+        "passCompletions": 11,
+        "passAttempts": 22,
+        "yardsPerPass": 3.6,
+        "rushYards": 22,
+        "penalties": 0,
+        "penaltyYards": 0
+      },
+      "away": {
+        "firstDowns": 25,
+        "passYards": 124,
+        "passCompletions": 9,
+        "passAttempts": 13,
+        "yardsPerPass": 9.5,
+        "rushYards": 428,
+        "penaltyYards": 55
+      }
+    }
   },
   {
     "result": "W",

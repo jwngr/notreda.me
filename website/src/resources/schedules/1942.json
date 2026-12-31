@@ -151,7 +151,15 @@
     "score": {"away": 32, "home": 20},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 4}, "away": {"ap": 6}}
+    "rankings": {"home": {"ap": 4}, "away": {"ap": 6}},
+    "sources": {
+      "stats": {
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-11-15/ed-1/seq-13.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {"home": {}, "away": {"rushYards": 319}}
   },
   {
     "result": "W",

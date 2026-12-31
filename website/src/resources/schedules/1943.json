@@ -21,7 +21,14 @@
     "opponentId": "GT",
     "score": {"away": 13, "home": 55},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Frank Leahy"
+    "headCoach": "Frank Leahy",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1943s.pdf#page=9"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1943s.pdf#page=9"]
+      }
+    },
+    "stats": {"home": {"firstDowns": 24, "rushYards": 450}, "away": {}}
   },
   {
     "result": "W",
@@ -54,7 +61,47 @@
     "score": {"away": 50, "home": 0},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 1}}
+    "rankings": {"away": {"ap": 1}},
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-17/ed-1/seq-12.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-17/ed-1/seq-12.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-17/ed-1/seq-12.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-17/ed-1/seq-12.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-17/ed-1/seq-12.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-17/ed-1/seq-12.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 3,
+        "passYards": 39,
+        "passCompletions": 3,
+        "passAttempts": 21,
+        "yardsPerPass": 1.9,
+        "rushYards": 5
+      },
+      "away": {
+        "firstDowns": 19,
+        "passYards": 104,
+        "passCompletions": 4,
+        "passAttempts": 6,
+        "yardsPerPass": 17.3,
+        "rushYards": 292
+      }
+    }
   },
   {
     "result": "W",
@@ -74,7 +121,40 @@
     "score": {"away": 6, "home": 33},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 1}, "away": {"ap": 3}}
+    "rankings": {"home": {"ap": 1}, "away": {"ap": 3}},
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-31/ed-1/seq-10.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-31/ed-1/seq-10.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-31/ed-1/seq-10.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-31/ed-1/seq-10.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-31/ed-1/seq-10.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-10-31/ed-1/seq-10.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {},
+      "away": {
+        "firstDowns": 8,
+        "passYards": 188,
+        "passCompletions": 8,
+        "passAttempts": 39,
+        "yardsPerPass": 4.8,
+        "rushYards": -7
+      }
+    }
   },
   {
     "result": "W",

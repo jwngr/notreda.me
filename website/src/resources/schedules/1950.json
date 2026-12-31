@@ -101,9 +101,21 @@
     },
     "opponentId": "IOWA",
     "score": {"away": 14, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 0], "home": [14, 0, 0, 0]},
     "headCoach": "Frank Leahy",
-    "weather": {"temperature": 30, "icon": "unknown"}
+    "weather": {"temperature": 30, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1950s.pdf#page=22"],
+      "stats": {
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1950s.pdf#page=22"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1950s.pdf#page=22"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1950s.pdf#page=22"]
+      }
+    },
+    "stats": {
+      "home": {"passCompletions": 4, "passAttempts": 17, "penaltyYards": 25},
+      "away": {"passCompletions": 9, "passAttempts": 20, "penaltyYards": 77}
+    }
   },
   {
     "result": "L",

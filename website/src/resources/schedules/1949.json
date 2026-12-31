@@ -7,7 +7,35 @@
     "score": {"away": 6, "home": 49},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "weather": {"icon": "partly-cloudy-night", "temperature": 44}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 44},
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 12,
+        "passYards": 87,
+        "passCompletions": 6,
+        "passAttempts": 13,
+        "yardsPerPass": 6.7,
+        "rushYards": 231
+      },
+      "away": {
+        "firstDowns": 12,
+        "passYards": 89,
+        "passCompletions": 9,
+        "passAttempts": 17,
+        "yardsPerPass": 5.2,
+        "rushYards": 72
+      }
+    }
   },
   {
     "result": "W",

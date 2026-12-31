@@ -274,14 +274,20 @@
     "rankings": {"away": {"ap": 4}},
     "weather": {"icon": "clear-night", "temperature": 48},
     "stats": {
-      "home": {"firstDowns": 7},
-      "away": {"firstDowns": 23, "totalYards": 477, "penaltyYards": 175}
+      "home": {"firstDowns": 7, "rushYards": 54, "passYards": 49},
+      "away": {"firstDowns": 23, "totalYards": 477, "penaltyYards": 175, "rushYards": 321}
     },
     "sources": {
       "stats": {
         "firstDowns": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=18"],
         "totalYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=18"],
-        "penaltyYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=18"]
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=18"],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn97071090/1954-12-05/ed-1/seq-13.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn97071090/1954-12-05/ed-1/seq-13.pdf#page=1"
+        ]
       }
     }
   }

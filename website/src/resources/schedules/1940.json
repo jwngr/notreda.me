@@ -42,7 +42,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Elmer Layden",
     "rankings": {"away": {"ap": 2}},
-    "weather": {"temperature": 54, "icon": "unknown"}
+    "weather": {"temperature": 54, "icon": "unknown"},
+    "sources": {
+      "stats": {"firstDowns": ["https://archives.nd.edu/Football/Football-1940s.pdf#page=2"]}
+    },
+    "stats": {"home": {}, "away": {"firstDowns": 18}}
   },
   {
     "result": "W",
@@ -135,10 +139,58 @@
     "date": "11/09/1940",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [6, 0, 0, 7]},
     "headCoach": "Elmer Layden",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"temperature": 40, "icon": "unknown"}
+    "weather": {"temperature": 40, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 6,
+        "totalYards": 175,
+        "passYards": 120,
+        "passCompletions": 6,
+        "passAttempts": 8,
+        "yardsPerPass": 15,
+        "rushYards": 55
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 223,
+        "passYards": 60,
+        "passCompletions": 5,
+        "passAttempts": 10,
+        "yardsPerPass": 6,
+        "rushYards": 163
+      }
+    }
   },
   {
     "result": "L",

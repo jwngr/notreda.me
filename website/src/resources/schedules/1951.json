@@ -56,10 +56,11 @@
     "date": "10/13/1951",
     "opponentId": "SMU",
     "score": {"away": 27, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [13, 7, 7, 0], "home": [6, 7, 0, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 43}
+    "weather": {"icon": "clear-night", "temperature": 43},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=12"]}
   },
   {
     "result": "W",
@@ -188,9 +189,10 @@
     },
     "opponentId": "USC",
     "score": {"away": 19, "home": 12},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 6, 7], "home": [0, 6, 6, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 20}},
-    "weather": {"icon": "fog", "temperature": 53}
+    "weather": {"icon": "fog", "temperature": 53},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=19"]}
   }
 ]

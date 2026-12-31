@@ -8,10 +8,15 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "weather": {"icon": "clear-night", "temperature": 46},
-    "stats": {"home": {"firstDowns": 10}, "away": {"firstDowns": 13}},
+    "stats": {
+      "home": {"firstDowns": 10, "rushYards": 123, "passYards": 102},
+      "away": {"firstDowns": 13, "rushYards": 151, "passYards": 143}
+    },
     "sources": {
       "stats": {
-        "firstDowns": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1948-09-26/ed-1/seq-9.pdf"]
+        "firstDowns": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1948-09-26/ed-1/seq-9.pdf"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1948s.pdf#page=27"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1948s.pdf#page=27"]
       }
     }
   },
@@ -37,10 +42,23 @@
     "date": "10/09/1948",
     "opponentId": "MSU",
     "score": {"away": 7, "home": 26},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [6, 6, 7, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "cloudy", "temperature": 46}
+    "weather": {"icon": "cloudy", "temperature": 46},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1948s.pdf#page=29"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1948s.pdf#page=29"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1948s.pdf#page=29"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1948s.pdf#page=29"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1948s.pdf#page=29"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 24, "passCompletions": 9, "passAttempts": 16, "rushYards": 398},
+      "away": {"firstDowns": 10, "passCompletions": 3, "passAttempts": 15, "rushYards": 152}
+    }
   },
   {
     "result": "W",
