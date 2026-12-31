@@ -12,7 +12,7 @@
     },
     "opponentId": "NEB",
     "score": {"away": 10, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 0, 7], "home": [17, 10, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 17}, "home": {"ap": 5}},
@@ -20,6 +20,86 @@
     "records": {
       "home": {"overall": "2-0", "home": "2-0", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "0-1", "home": "0-0", "away": "0-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+      "stats": {
+        "firstDowns": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "thirdDownAttempts": [
+          "https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"
+        ],
+        "thirdDownConversions": [
+          "https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"
+        ],
+        "fourthDownAttempts": [
+          "https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"
+        ],
+        "fourthDownConversions": [
+          "https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"
+        ],
+        "totalYards": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "passYards": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "passCompletions": [
+          "https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"
+        ],
+        "passAttempts": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "yardsPerPass": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "interceptionsThrown": [
+          "https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"
+        ],
+        "rushYards": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "rushAttempts": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "yardsPerRush": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "penalties": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "penaltyYards": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "possession": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "fumblesLost": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"],
+        "fumbles": ["https://fightingirish.com/news/2001/09/08/nebraska-27-notre-dame-10-3"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 270,
+        "passYards": 88,
+        "passCompletions": 6,
+        "passAttempts": 9,
+        "yardsPerPass": 9.8,
+        "interceptionsThrown": 0,
+        "rushYards": 182,
+        "rushAttempts": 52,
+        "yardsPerRush": 3.5,
+        "penalties": 10,
+        "penaltyYards": 69,
+        "possession": "30:50",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 162,
+        "passYards": 119,
+        "passCompletions": 16,
+        "passAttempts": 32,
+        "yardsPerPass": 3.7,
+        "interceptionsThrown": 2,
+        "rushYards": 43,
+        "rushAttempts": 30,
+        "yardsPerRush": 1.4,
+        "penalties": 9,
+        "penaltyYards": 63,
+        "possession": "29:10",
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
     }
   },
   {
@@ -28,7 +108,7 @@
     "date": "Sat Sep 22, 2001 17:30:00 GMT-0400",
     "opponentId": "MSU",
     "score": {"away": 17, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 0, 7], "home": [0, 10, 0, 0]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 23}},
@@ -36,6 +116,110 @@
     "records": {
       "home": {"overall": "0-2", "home": "0-1", "away": "0-1", "neutral": "0-0"},
       "away": {"overall": "2-0", "home": "1-0", "away": "1-0", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"],
+      "stats": {
+        "firstDowns": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "thirdDownAttempts": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "thirdDownConversions": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "fourthDownAttempts": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "fourthDownConversions": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "totalYards": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "passYards": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "passCompletions": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "passAttempts": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "yardsPerPass": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "interceptionsThrown": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "rushYards": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "rushAttempts": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "yardsPerRush": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "penalties": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "penaltyYards": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "possession": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "fumblesLost": [
+          "https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"
+        ],
+        "fumbles": ["https://msuspartans.com/news/2001/9/22/Michigan_State_17_No_23_Notre_Dame_10"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 280,
+        "passYards": 124,
+        "passCompletions": 13,
+        "passAttempts": 24,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 1,
+        "rushYards": 156,
+        "rushAttempts": 43,
+        "yardsPerRush": 3.6,
+        "penalties": 5,
+        "penaltyYards": 61,
+        "possession": "28:53",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 332,
+        "passYards": 208,
+        "passCompletions": 14,
+        "passAttempts": 25,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 0,
+        "rushYards": 124,
+        "rushAttempts": 40,
+        "yardsPerRush": 3.1,
+        "penalties": 14,
+        "penaltyYards": 101,
+        "possession": "31:07",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
     }
   },
   {
@@ -50,13 +234,111 @@
     },
     "opponentId": "TA&M",
     "score": {"away": 3, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 0, 0], "home": [14, 3, 0, 7]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "weather": {"icon": "clear-day", "temperature": 82},
     "records": {
       "home": {"overall": "4-0", "home": "3-0", "away": "1-0", "neutral": "0-0"},
       "away": {"overall": "0-3", "home": "0-1", "away": "0-2", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"],
+      "stats": {
+        "firstDowns": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "thirdDownAttempts": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "thirdDownConversions": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "fourthDownAttempts": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "fourthDownConversions": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "totalYards": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "passYards": ["https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"],
+        "passCompletions": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "passAttempts": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "yardsPerPass": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "interceptionsThrown": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "rushYards": ["https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"],
+        "rushAttempts": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "yardsPerRush": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "penalties": ["https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"],
+        "penaltyYards": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "possession": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "fumblesLost": [
+          "https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"
+        ],
+        "fumbles": ["https://files.12thman.com/history/football/stats/2001-2002/mfb_418_nd.html"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 3,
+        "totalYards": 310,
+        "passYards": 177,
+        "passCompletions": 15,
+        "passAttempts": 27,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 0,
+        "rushYards": 133,
+        "rushAttempts": 40,
+        "yardsPerRush": 3.3,
+        "penalties": 2,
+        "penaltyYards": 25,
+        "possession": "33:00",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 12,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 191,
+        "passYards": 121,
+        "passCompletions": 12,
+        "passAttempts": 27,
+        "yardsPerPass": 4.5,
+        "interceptionsThrown": 3,
+        "rushYards": 70,
+        "rushAttempts": 33,
+        "yardsPerRush": 2.1,
+        "penalties": 4,
+        "penaltyYards": 19,
+        "possession": "27:00",
+        "fumblesLost": 0,
+        "fumbles": 3
+      }
     }
   },
   {
@@ -65,13 +347,81 @@
     "date": "Sat Oct 06, 2001 17:30:00 GMT-0400",
     "opponentId": "PITT",
     "score": {"away": 7, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [7, 0, 10, 7]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "weather": {"icon": "partly-cloudy-day", "temperature": 48},
     "records": {
       "home": {"overall": "1-3", "home": "1-1", "away": "0-2", "neutral": "0-0"},
       "away": {"overall": "1-3", "home": "1-2", "away": "0-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+      "stats": {
+        "firstDowns": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "thirdDownAttempts": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "thirdDownConversions": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "fourthDownAttempts": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "fourthDownConversions": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "totalYards": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "passYards": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "passCompletions": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "passAttempts": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "yardsPerPass": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "interceptionsThrown": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "rushYards": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "rushAttempts": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "yardsPerRush": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "penalties": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "penaltyYards": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "possession": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "fumblesLost": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"],
+        "fumbles": ["https://fightingirish.com/news/2001/10/06/nd-24-pittsburgh-7"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 319,
+        "passYards": 70,
+        "passCompletions": 10,
+        "passAttempts": 13,
+        "yardsPerPass": 5.4,
+        "interceptionsThrown": 0,
+        "rushYards": 249,
+        "rushAttempts": 57,
+        "yardsPerRush": 4.4,
+        "penalties": 6,
+        "penaltyYards": 52,
+        "possession": "37:23",
+        "fumblesLost": 0,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 8,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 232,
+        "passYards": 182,
+        "passCompletions": 11,
+        "passAttempts": 22,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 3,
+        "rushYards": 50,
+        "rushAttempts": 26,
+        "yardsPerRush": 1.9,
+        "penalties": 2,
+        "penaltyYards": 8,
+        "possession": "22:37",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
     }
   },
   {
@@ -80,13 +430,111 @@
     "date": "Sat Oct 13, 2001 17:30:00 GMT-0400",
     "opponentId": "WVU",
     "score": {"away": 24, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 0, 14, 0], "home": [10, 7, 7, 10]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "weather": {"icon": "rain", "temperature": 69},
     "records": {
       "home": {"overall": "2-3", "home": "2-1", "away": "0-2", "neutral": "0-0"},
       "away": {"overall": "2-4", "home": "2-1", "away": "0-3", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"],
+      "stats": {
+        "firstDowns": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "thirdDownAttempts": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "thirdDownConversions": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "fourthDownAttempts": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "fourthDownConversions": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "totalYards": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "passYards": ["https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"],
+        "passCompletions": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "passAttempts": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "yardsPerPass": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "interceptionsThrown": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "rushYards": ["https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"],
+        "rushAttempts": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "yardsPerRush": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "penalties": ["https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"],
+        "penaltyYards": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "possession": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "fumblesLost": [
+          "https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"
+        ],
+        "fumbles": ["https://fightingirish.com/news/2001/10/13/notre-dame-34-west-virginia-24-2"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 4,
+        "totalYards": 415,
+        "passYards": 70,
+        "passCompletions": 7,
+        "passAttempts": 14,
+        "yardsPerPass": 5,
+        "interceptionsThrown": 1,
+        "rushYards": 345,
+        "rushAttempts": 69,
+        "yardsPerRush": 5,
+        "penalties": 10,
+        "penaltyYards": 103,
+        "possession": "37:54",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 270,
+        "passYards": 91,
+        "passCompletions": 9,
+        "passAttempts": 23,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 1,
+        "rushYards": 179,
+        "rushAttempts": 37,
+        "yardsPerRush": 4.8,
+        "penalties": 6,
+        "penaltyYards": 47,
+        "possession": "22:06",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
     }
   },
   {
@@ -95,13 +543,81 @@
     "date": "Sat Oct 20, 2001 17:30:00 GMT-0400",
     "opponentId": "USC",
     "score": {"away": 16, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 6, 3, 0], "home": [3, 7, 7, 10]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "weather": {"icon": "clear-day", "temperature": 67},
     "records": {
       "home": {"overall": "3-3", "home": "3-1", "away": "0-2", "neutral": "0-0"},
       "away": {"overall": "2-5", "home": "2-2", "away": "0-3", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+      "stats": {
+        "firstDowns": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "thirdDownAttempts": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "thirdDownConversions": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "fourthDownAttempts": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "fourthDownConversions": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "totalYards": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "passYards": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "passCompletions": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "passAttempts": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "yardsPerPass": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "interceptionsThrown": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "rushYards": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "rushAttempts": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "yardsPerRush": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "penalties": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "penaltyYards": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "possession": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "fumblesLost": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"],
+        "fumbles": ["https://fightingirish.com/news/2001/10/19/notre-dame-27-usc-16"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 346,
+        "passYards": 138,
+        "passCompletions": 10,
+        "passAttempts": 14,
+        "yardsPerPass": 9.9,
+        "interceptionsThrown": 0,
+        "rushYards": 208,
+        "rushAttempts": 53,
+        "yardsPerRush": 3.9,
+        "penalties": 5,
+        "penaltyYards": 29,
+        "possession": "33:12",
+        "fumblesLost": 3,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 12,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 290,
+        "passYards": 230,
+        "passCompletions": 19,
+        "passAttempts": 30,
+        "yardsPerPass": 7.7,
+        "interceptionsThrown": 2,
+        "rushYards": 60,
+        "rushAttempts": 33,
+        "yardsPerRush": 1.8,
+        "penalties": 8,
+        "penaltyYards": 57,
+        "possession": "26:48",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
     }
   },
   {
@@ -116,13 +632,105 @@
     },
     "opponentId": "BC",
     "score": {"away": 17, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 3, 0], "home": [7, 0, 7, 7]},
     "coverage": ["ESPN"],
     "headCoach": "Bob Davie",
     "weather": {"icon": "cloudy", "temperature": 46},
     "records": {
       "home": {"overall": "6-2", "home": "5-0", "away": "1-2", "neutral": "0-0"},
       "away": {"overall": "3-4", "home": "3-1", "away": "0-3", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"],
+      "stats": {
+        "firstDowns": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"],
+        "thirdDownAttempts": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "thirdDownConversions": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "fourthDownAttempts": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "fourthDownConversions": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "totalYards": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"],
+        "passYards": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"],
+        "passCompletions": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "passAttempts": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "yardsPerPass": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "interceptionsThrown": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "rushYards": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"],
+        "rushAttempts": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "yardsPerRush": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "penalties": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"],
+        "penaltyYards": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "possession": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"],
+        "fumblesLost": [
+          "https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"
+        ],
+        "fumbles": ["https://fightingirish.com/news/2001/10/27/boston-college-21-notre-dame-17"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 354,
+        "passYards": 155,
+        "passCompletions": 7,
+        "passAttempts": 16,
+        "yardsPerPass": 9.7,
+        "interceptionsThrown": 2,
+        "rushYards": 199,
+        "rushAttempts": 31,
+        "yardsPerRush": 6.4,
+        "penalties": 6,
+        "penaltyYards": 51,
+        "possession": "19:45",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 10,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 349,
+        "passYards": 116,
+        "passCompletions": 12,
+        "passAttempts": 23,
+        "yardsPerPass": 5,
+        "interceptionsThrown": 1,
+        "rushYards": 233,
+        "rushAttempts": 59,
+        "yardsPerRush": 3.9,
+        "penalties": 5,
+        "penaltyYards": 38,
+        "possession": "40:15",
+        "fumblesLost": 1,
+        "fumbles": 4
+      }
     }
   },
   {
@@ -131,7 +739,7 @@
     "date": "Sat Nov 03, 2001 17:30:00 GMT-0500",
     "opponentId": "TENN",
     "score": {"away": 28, "home": 18},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 14, 7], "home": [0, 3, 7, 8]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 7, "bcs": 4}},
@@ -139,6 +747,86 @@
     "records": {
       "home": {"overall": "3-5", "home": "3-2", "away": "0-3", "neutral": "0-0"},
       "away": {"overall": "6-1", "home": "3-1", "away": "3-0", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+      "stats": {
+        "firstDowns": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "thirdDownAttempts": [
+          "https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"
+        ],
+        "thirdDownConversions": [
+          "https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"
+        ],
+        "fourthDownAttempts": [
+          "https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"
+        ],
+        "fourthDownConversions": [
+          "https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"
+        ],
+        "totalYards": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "passYards": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "passCompletions": [
+          "https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"
+        ],
+        "passAttempts": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "yardsPerPass": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "interceptionsThrown": [
+          "https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"
+        ],
+        "rushYards": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "rushAttempts": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "yardsPerRush": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "penalties": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "penaltyYards": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "possession": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "fumblesLost": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"],
+        "fumbles": ["https://fightingirish.com/news/2001/11/02/tennessee-28-notre-dame-18-2"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 268,
+        "passYards": 146,
+        "passCompletions": 13,
+        "passAttempts": 24,
+        "yardsPerPass": 6.1,
+        "interceptionsThrown": 1,
+        "rushYards": 122,
+        "rushAttempts": 45,
+        "yardsPerRush": 2.7,
+        "penalties": 7,
+        "penaltyYards": 53,
+        "possession": "33:03",
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 306,
+        "passYards": 228,
+        "passCompletions": 17,
+        "passAttempts": 29,
+        "yardsPerPass": 7.9,
+        "interceptionsThrown": 1,
+        "rushYards": 78,
+        "rushAttempts": 34,
+        "yardsPerRush": 2.3,
+        "penalties": 8,
+        "penaltyYards": 56,
+        "possession": "26:57",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
     }
   },
   {
@@ -147,13 +835,121 @@
     "date": "Sat Nov 17, 2001 16:00:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 16, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 3, 0, 3], "home": [10, 7, 7, 10]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "weather": {"icon": "partly-cloudy-day", "temperature": 51},
     "records": {
       "home": {"overall": "4-5", "home": "4-2", "away": "0-3", "neutral": "0-0"},
       "away": {"overall": "0-9", "home": "0-5", "away": "0-4", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Navy-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 390,
+        "passYards": 118,
+        "passCompletions": 7,
+        "passAttempts": 12,
+        "yardsPerPass": 9.8,
+        "interceptionsThrown": 1,
+        "rushYards": 272,
+        "rushAttempts": 58,
+        "yardsPerRush": 4.7,
+        "penalties": 4,
+        "penaltyYards": 33,
+        "possession": "33:54",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 300,
+        "passYards": 123,
+        "passCompletions": 7,
+        "passAttempts": 18,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 1,
+        "rushYards": 177,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.9,
+        "penalties": 0,
+        "penaltyYards": 0,
+        "possession": "26:06",
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
     }
   },
   {
@@ -168,7 +964,7 @@
     },
     "opponentId": "STAN",
     "score": {"away": 13, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 3, 3, 0], "home": [3, 0, 0, 14]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 13, "bcs": 10}},
@@ -176,6 +972,114 @@
     "records": {
       "home": {"overall": "8-2", "home": "5-1", "away": "3-1", "neutral": "0-0"},
       "away": {"overall": "4-6", "home": "4-2", "away": "0-4", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 358,
+        "passYards": 159,
+        "passCompletions": 8,
+        "passAttempts": 23,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 1,
+        "rushYards": 199,
+        "rushAttempts": 45,
+        "yardsPerRush": 4.4,
+        "penalties": 1,
+        "penaltyYards": 10,
+        "possession": "30:02",
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 305,
+        "passYards": 64,
+        "passCompletions": 2,
+        "passAttempts": 20,
+        "yardsPerPass": 3.2,
+        "interceptionsThrown": 1,
+        "rushYards": 241,
+        "rushAttempts": 43,
+        "yardsPerRush": 5.6,
+        "penalties": 8,
+        "penaltyYards": 81,
+        "possession": "29:58",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
     }
   },
   {
@@ -190,13 +1094,121 @@
     },
     "opponentId": "PUR",
     "score": {"away": 24, "home": 18},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 10, 7], "home": [3, 3, 3, 9]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "weather": {"temperature": 41, "icon": "unknown"},
     "records": {
       "home": {"overall": "6-5", "home": "4-2", "away": "2-3", "neutral": "0-0"},
       "away": {"overall": "5-6", "home": "4-2", "away": "1-4", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2001/09/2001-NDFB-Purdue-FInal-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 22,
+        "thirdDownConversions": 10,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 332,
+        "passYards": 258,
+        "passCompletions": 24,
+        "passAttempts": 52,
+        "yardsPerPass": 5,
+        "interceptionsThrown": 3,
+        "rushYards": 74,
+        "rushAttempts": 33,
+        "yardsPerRush": 2.2,
+        "penalties": 11,
+        "penaltyYards": 74,
+        "possession": "32:34",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 10,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 162,
+        "passYards": 31,
+        "passCompletions": 7,
+        "passAttempts": 15,
+        "yardsPerPass": 2.1,
+        "interceptionsThrown": 0,
+        "rushYards": 131,
+        "rushAttempts": 40,
+        "yardsPerRush": 3.3,
+        "penalties": 11,
+        "penaltyYards": 94,
+        "possession": "27:26",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
     }
   }
 ]

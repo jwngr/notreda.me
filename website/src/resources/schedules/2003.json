@@ -15,6 +15,111 @@
     "records": {
       "home": {"overall": "1-0", "home": "1-0", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "1-1", "home": "0-0", "away": "1-1", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 316,
+        "passYards": 149,
+        "passCompletions": 21,
+        "passAttempts": 34,
+        "yardsPerPass": 4.4,
+        "interceptionsThrown": 1,
+        "rushYards": 167,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.7,
+        "penalties": 10,
+        "penaltyYards": 81,
+        "possession": "29:13",
+        "fumblesLost": 3,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 329,
+        "passYards": 274,
+        "passCompletions": 22,
+        "passAttempts": 39,
+        "yardsPerPass": 7,
+        "interceptionsThrown": 1,
+        "rushYards": 55,
+        "rushAttempts": 31,
+        "yardsPerRush": 1.8,
+        "penalties": 13,
+        "penaltyYards": 118,
+        "possession": "30:47",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Washington-State-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -39,6 +144,111 @@
     "records": {
       "home": {"overall": "3-0", "home": "3-0", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "1-1", "home": "1-0", "away": "0-1", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 12,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 439,
+        "passYards": 251,
+        "passCompletions": 17,
+        "passAttempts": 24,
+        "yardsPerPass": 10.5,
+        "interceptionsThrown": 0,
+        "rushYards": 188,
+        "rushAttempts": 54,
+        "yardsPerRush": 3.5,
+        "penalties": 6,
+        "penaltyYards": 40,
+        "possession": "37:47",
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 7,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 1,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 140,
+        "passYards": 91,
+        "passCompletions": 8,
+        "passAttempts": 24,
+        "yardsPerPass": 3.8,
+        "interceptionsThrown": 2,
+        "rushYards": 49,
+        "rushAttempts": 25,
+        "yardsPerRush": 2,
+        "penalties": 5,
+        "penaltyYards": 31,
+        "possession": "22:13",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Michigan-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -55,6 +265,111 @@
     "records": {
       "home": {"overall": "1-2", "home": "1-1", "away": "0-1", "neutral": "0-0"},
       "away": {"overall": "3-1", "home": "2-1", "away": "1-0", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 302,
+        "passYards": 202,
+        "passCompletions": 17,
+        "passAttempts": 42,
+        "yardsPerPass": 4.8,
+        "interceptionsThrown": 2,
+        "rushYards": 100,
+        "rushAttempts": 37,
+        "yardsPerRush": 2.7,
+        "penalties": 8,
+        "penaltyYards": 55,
+        "possession": "31:52",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 300,
+        "passYards": 119,
+        "passCompletions": 13,
+        "passAttempts": 27,
+        "yardsPerPass": 4.4,
+        "interceptionsThrown": 2,
+        "rushYards": 181,
+        "rushAttempts": 39,
+        "yardsPerRush": 4.6,
+        "penalties": 9,
+        "penaltyYards": 70,
+        "possession": "28:08",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Michigan-State-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -78,6 +393,111 @@
     "records": {
       "home": {"overall": "3-1", "home": "2-1", "away": "1-0", "neutral": "0-0"},
       "away": {"overall": "1-3", "home": "1-1", "away": "0-2", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 223,
+        "passYards": 127,
+        "passCompletions": 12,
+        "passAttempts": 24,
+        "yardsPerPass": 5.3,
+        "interceptionsThrown": 0,
+        "rushYards": 96,
+        "rushAttempts": 41,
+        "yardsPerRush": 2.3,
+        "penalties": 7,
+        "penaltyYards": 48,
+        "possession": "31:38",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 22,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 5,
+        "fourthDownConversions": 3,
+        "totalYards": 346,
+        "passYards": 297,
+        "passCompletions": 29,
+        "passAttempts": 62,
+        "yardsPerPass": 4.8,
+        "interceptionsThrown": 4,
+        "rushYards": 49,
+        "rushAttempts": 25,
+        "yardsPerRush": 2,
+        "penalties": 9,
+        "penaltyYards": 68,
+        "possession": "28:22",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Purdue-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -101,6 +521,111 @@
     "records": {
       "home": {"overall": "3-2", "home": "2-1", "away": "1-1", "neutral": "0-0"},
       "away": {"overall": "2-3", "home": "1-1", "away": "1-2", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 9,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 175,
+        "passYards": 167,
+        "passCompletions": 12,
+        "passAttempts": 30,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 0,
+        "rushYards": 8,
+        "rushAttempts": 27,
+        "yardsPerRush": 0.3,
+        "penalties": 6,
+        "penaltyYards": 40,
+        "possession": "23:14",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 385,
+        "passYards": 33,
+        "passCompletions": 5,
+        "passAttempts": 17,
+        "yardsPerPass": 1.9,
+        "interceptionsThrown": 1,
+        "rushYards": 352,
+        "rushAttempts": 56,
+        "yardsPerRush": 6.3,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "possession": "36:46",
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Pittsburgh-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -118,6 +643,111 @@
     "records": {
       "home": {"overall": "2-4", "home": "1-2", "away": "1-2", "neutral": "0-0"},
       "away": {"overall": "6-1", "home": "3-0", "away": "3-1", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 279,
+        "passYards": 168,
+        "passCompletions": 15,
+        "passAttempts": 34,
+        "yardsPerPass": 4.9,
+        "interceptionsThrown": 0,
+        "rushYards": 111,
+        "rushAttempts": 36,
+        "yardsPerRush": 3.1,
+        "penalties": 9,
+        "penaltyYards": 85,
+        "possession": "26:30",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 29,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 2,
+        "totalYards": 551,
+        "passYards": 356,
+        "passCompletions": 27,
+        "passAttempts": 36,
+        "yardsPerPass": 9.9,
+        "interceptionsThrown": 0,
+        "rushYards": 195,
+        "rushAttempts": 45,
+        "yardsPerRush": 4.3,
+        "penalties": 6,
+        "penaltyYards": 42,
+        "possession": "33:30",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Southern-Cal-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -140,6 +770,111 @@
     "records": {
       "home": {"overall": "5-3", "home": "2-2", "away": "3-1", "neutral": "0-0"},
       "away": {"overall": "2-5", "home": "1-2", "away": "1-3", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 346,
+        "passYards": 199,
+        "passCompletions": 13,
+        "passAttempts": 25,
+        "yardsPerPass": 8,
+        "interceptionsThrown": 0,
+        "rushYards": 147,
+        "rushAttempts": 53,
+        "yardsPerRush": 2.8,
+        "penalties": 6,
+        "penaltyYards": 40,
+        "possession": "31:37",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 3,
+        "totalYards": 397,
+        "passYards": 350,
+        "passCompletions": 23,
+        "passAttempts": 39,
+        "yardsPerPass": 9,
+        "interceptionsThrown": 2,
+        "rushYards": 47,
+        "rushAttempts": 34,
+        "yardsPerRush": 1.4,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "possession": "28:23",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Boston-College-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -157,6 +892,111 @@
     "records": {
       "home": {"overall": "2-6", "home": "1-3", "away": "1-3", "neutral": "0-0"},
       "away": {"overall": "8-1", "home": "4-1", "away": "4-0", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 21,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 5,
+        "fourthDownConversions": 0,
+        "totalYards": 321,
+        "passYards": 175,
+        "passCompletions": 20,
+        "passAttempts": 52,
+        "yardsPerPass": 3.4,
+        "interceptionsThrown": 3,
+        "rushYards": 146,
+        "rushAttempts": 30,
+        "yardsPerRush": 4.9,
+        "penalties": 8,
+        "penaltyYards": 77,
+        "possession": "31:18",
+        "fumblesLost": 0,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 425,
+        "passYards": 327,
+        "passCompletions": 17,
+        "passAttempts": 31,
+        "yardsPerPass": 10.5,
+        "interceptionsThrown": 3,
+        "rushYards": 98,
+        "rushAttempts": 37,
+        "yardsPerRush": 2.6,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "possession": "28:42",
+        "fumblesLost": 0,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Florida-State-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -173,6 +1013,111 @@
     "records": {
       "home": {"overall": "3-6", "home": "2-3", "away": "1-3", "neutral": "0-0"},
       "away": {"overall": "6-4", "home": "4-1", "away": "2-3", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 417,
+        "passYards": 137,
+        "passCompletions": 14,
+        "passAttempts": 27,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 0,
+        "rushYards": 280,
+        "rushAttempts": 48,
+        "yardsPerRush": 5.8,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "possession": "29:09",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 284,
+        "passYards": 46,
+        "passCompletions": 4,
+        "passAttempts": 5,
+        "yardsPerPass": 9.2,
+        "interceptionsThrown": 0,
+        "rushYards": 238,
+        "rushAttempts": 53,
+        "yardsPerRush": 4.5,
+        "penalties": 6,
+        "penaltyYards": 26,
+        "possession": "30:51",
+        "fumblesLost": 1,
+        "fumbles": 4
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-Navy-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -189,6 +1134,111 @@
     "records": {
       "home": {"overall": "4-6", "home": "3-3", "away": "1-3", "neutral": "0-0"},
       "away": {"overall": "4-7", "home": "1-4", "away": "3-3", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 21,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 360,
+        "passYards": 156,
+        "passCompletions": 15,
+        "passAttempts": 30,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 1,
+        "rushYards": 204,
+        "rushAttempts": 50,
+        "yardsPerRush": 4.1,
+        "penalties": 3,
+        "penaltyYards": 30,
+        "possession": "36:56",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 303,
+        "passYards": 250,
+        "passCompletions": 18,
+        "passAttempts": 30,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 3,
+        "rushYards": 53,
+        "rushAttempts": 26,
+        "yardsPerRush": 2,
+        "penalties": 5,
+        "penaltyYards": 40,
+        "possession": "23:04",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/11288__m_footbl__111503-byu.pdf#page=2"
+        ]
+      }
     }
   },
   {
@@ -211,6 +1261,111 @@
     "records": {
       "home": {"overall": "4-7", "home": "3-3", "away": "1-4", "neutral": "0-0"},
       "away": {"overall": "5-6", "home": "3-3", "away": "2-3", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 5,
+        "fourthDownConversions": 2,
+        "totalYards": 251,
+        "passYards": 231,
+        "passCompletions": 22,
+        "passAttempts": 39,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 1,
+        "rushYards": 20,
+        "rushAttempts": 35,
+        "yardsPerRush": 0.6,
+        "penalties": 3,
+        "penaltyYards": 24,
+        "possession": "27:36",
+        "fumblesLost": 2,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 512,
+        "passYards": 192,
+        "passCompletions": 10,
+        "passAttempts": 16,
+        "yardsPerPass": 12,
+        "interceptionsThrown": 1,
+        "rushYards": 320,
+        "rushAttempts": 50,
+        "yardsPerRush": 6.4,
+        "penalties": 7,
+        "penaltyYards": 55,
+        "possession": "32:24",
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2003/09/2003-NDFB-at-Stanford-Final-Stats.pdf#page=2"
+        ]
+      }
     }
   },
   {
