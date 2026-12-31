@@ -100,14 +100,17 @@
         "passCompletions": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "passAttempts": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "yardsPerPass": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
+        "interceptionsThrown": [
+          "https://archives.nd.edu/Football/Football-1985.pdf#page=15",
+          "https://archives.nd.edu/observer/1985-09-23_v20_021.pdf#page=12"
+        ],
         "rushYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "penalties": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
-        "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"],
-        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"]
+        "fumbles": ["https://archives.nd.edu/Football/Football-1985.pdf#page=15"]
       }
     },
     "stats": {
@@ -120,6 +123,7 @@
         "passCompletions": 15,
         "passAttempts": 29,
         "yardsPerPass": 7.5,
+        "interceptionsThrown": 2,
         "rushYards": 182,
         "rushAttempts": 43,
         "yardsPerRush": 4.2,

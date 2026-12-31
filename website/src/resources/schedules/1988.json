@@ -701,6 +701,11 @@
         "passCompletions": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
         "passAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
         "yardsPerPass": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
+        "interceptionsThrown": [
+          "https://archives.nd.edu/Football/Football-1988.pdf#page=66",
+          "https://archives.nd.edu/observer/1988-11-21_v22_058.pdf#page=11",
+          "https://archives.nd.edu/observer/1988-11-21_v22_058.pdf#page=13"
+        ],
         "rushYards": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1988.pdf#page=66"],
@@ -720,6 +725,7 @@
         "passCompletions": 11,
         "passAttempts": 19,
         "yardsPerPass": 10.6,
+        "interceptionsThrown": 2,
         "rushYards": 301,
         "rushAttempts": 63,
         "yardsPerRush": 4.8,
@@ -737,6 +743,7 @@
         "passCompletions": 5,
         "passAttempts": 24,
         "yardsPerPass": 3.1,
+        "interceptionsThrown": 2,
         "rushYards": 105,
         "rushAttempts": 31,
         "yardsPerRush": 3.4,

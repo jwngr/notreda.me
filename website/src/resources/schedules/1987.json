@@ -326,10 +326,15 @@
     },
     "opponentId": "AF",
     "score": {"away": 35, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 0, 14, 7], "home": [0, 7, 0, 7]},
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 11}},
-    "weather": {"icon": "clear-day", "temperature": 69}
+    "weather": {"icon": "clear-day", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=23"],
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=23"]}
+    },
+    "stats": {"home": {"rushYards": 269}, "away": {"rushYards": 354}}
   },
   {
     "result": "W",
@@ -598,11 +603,16 @@
     },
     "opponentId": "PSU",
     "score": {"away": 20, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 7, 6], "home": [7, 7, 0, 7]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 7}},
-    "weather": {"temperature": 21, "icon": "unknown"}
+    "weather": {"temperature": 21, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=43"],
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=41"]}
+    },
+    "stats": {"home": {"totalYards": 312}, "away": {}}
   },
   {
     "result": "L",
