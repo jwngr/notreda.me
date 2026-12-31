@@ -513,6 +513,20 @@
         "firstDowns": ["https://archives.nd.edu/Football/Football-1995s.pdf#page=23"],
         "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1995s.pdf#page=23"],
         "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1995s.pdf#page=23"],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=8",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=13"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=8",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1995-NDFB-Ohio-State-Full-Book.pdf#page=13"
+        ],
         "totalYards": ["https://archives.nd.edu/Football/Football-1995s.pdf#page=23"],
         "passYards": ["https://archives.nd.edu/Football/Football-1995s.pdf#page=23"],
         "passCompletions": [
@@ -548,6 +562,8 @@
         "firstDowns": 24,
         "thirdDownAttempts": 14,
         "thirdDownConversions": 7,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
         "totalYards": 533,
         "passYards": 272,
         "passCompletions": 14,
@@ -567,6 +583,8 @@
         "firstDowns": 21,
         "thirdDownAttempts": 15,
         "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
         "totalYards": 447,
         "passYards": 243,
         "passCompletions": 13,
