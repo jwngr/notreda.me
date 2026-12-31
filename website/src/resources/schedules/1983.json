@@ -142,7 +142,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sun Sep 25, 1983 00:00:00 GMT-0400",
+    "date": "Sat Sep 24, 1983 21:00:00 GMT-0400",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -176,7 +176,11 @@
         "possession": ["https://archives.nd.edu/Football/Football-1983.pdf#page=19"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1983.pdf#page=19"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1983.pdf#page=19"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=160",
+        "https://archives.nd.edu/observer/1983-09-26_v18_022.pdf#page=12"
+      ]
     },
     "stats": {
       "home": {

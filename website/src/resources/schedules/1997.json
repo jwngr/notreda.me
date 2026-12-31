@@ -1459,7 +1459,7 @@
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Sun Dec 28, 1997 23:00:00 GMT-0500",
+    "date": "Sun Dec 28, 1997 19:00:00 GMT-0600",
     "location": {
       "city": "Shreveport",
       "state": "LA",
@@ -1577,7 +1577,12 @@
         "fumbles": [
           "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
         ]
-      }
+      },
+      "date": [
+        "https://lsusports.net/sports/fb/schedule/season/1997",
+        "https://media.bowlseason.com/bowls/independence-bowl/",
+        "https://archives.nd.edu/observer/1997-12-09_v31_067.pdf#page=10"
+      ]
     }
   }
 ]

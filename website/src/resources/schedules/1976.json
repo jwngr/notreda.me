@@ -306,7 +306,7 @@
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Tue Dec 28, 1976 00:00:00 GMT-0500",
+    "date": "Mon Dec 27, 1976 21:00:00 GMT-0500",
     "location": {
       "city": "Jacksonville",
       "state": "FL",
@@ -399,7 +399,12 @@
         "fumbles": [
           "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=78"
         ]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1976-12-02_v11_057.pdf#page=8",
+        "https://www.taxslayergatorbowl.com/game-history/1970s-game-history",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
     }
   }
 ]

@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sun Sep 19, 1982 00:00:00 GMT-0400",
+    "date": "Sat Sep 18, 1982 20:10:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 17, "home": 23},
     "linescore": {"away": [0, 0, 7, 10], "home": [3, 10, 10, 0]},
@@ -48,7 +48,11 @@
         "thirdDownAttempts": [
           "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=13"
         ]
-      }
+      },
+      "date": [
+        "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=2",
+        "https://archives.nd.edu/observer/1982-09-18_v17_016.pdf#page=20"
+      ]
     },
     "stats": {
       "home": {

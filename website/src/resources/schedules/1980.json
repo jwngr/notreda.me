@@ -329,7 +329,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sun Oct 26, 1980 01:35:00 GMT-0400",
+    "date": "Sat Oct 25, 1980 19:35:00 GMT-0700",
     "location": {
       "city": "Tucson",
       "state": "AZ",
@@ -359,7 +359,11 @@
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
         "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158",
+        "https://arizonawildcats.com/sports/football/opponent-history/university-of-notre-dame/156"
+      ]
     },
     "stats": {
       "home": {

@@ -2,11 +2,17 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "10/25/1893",
+    "date": "10/26/1893",
     "opponentId": "KAL",
     "score": {"away": 0, "home": 34},
     "linescore": {"away": [], "home": []},
-    "headCoach": "No coach"
+    "headCoach": "No coach",
+    "sources": {
+      "date": [
+        "https://archives.nd.edu/Scholastic/VOL_0027/VOL_0027_ISSUE_0008.pdf#page=15",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=120"
+      ]
+    }
   },
   {
     "result": "W",

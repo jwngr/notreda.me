@@ -549,7 +549,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sun Nov 25, 1979 02:00:00 GMT-0500",
+    "date": "Sun Nov 25, 1979 13:00:00 GMT+0900",
     "nickname": "Mirage Bowl",
     "opponentId": "MIAMI",
     "score": {"away": 15, "home": 40},
@@ -562,7 +562,11 @@
         "totalYards": ["https://archives.nd.edu/observer/1979-11-27_v14_056.pdf#page=12"],
         "passYards": ["https://archives.nd.edu/observer/1979-11-27_v14_056.pdf#page=12"],
         "rushYards": ["https://archives.nd.edu/observer/1979-11-27_v14_056.pdf#page=12"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-11-20_v14_055.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
     },
     "stats": {"home": {"totalYards": 250, "passYards": 21, "rushYards": 229}, "away": {}}
   }

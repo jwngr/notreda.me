@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Tue Sep 16, 1975 00:00:00 GMT-0400",
+    "date": "Mon Sep 15, 1975 21:05:00 GMT-0400",
     "opponentId": "BC",
     "score": {"away": 3, "home": 17},
     "linescore": {"away": [0, 3, 0, 0], "home": [0, 3, 7, 7]},
@@ -10,7 +10,13 @@
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 9}},
     "weather": {"icon": "clear-night", "temperature": 49},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=7"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1975s.pdf#page=7"],
+      "date": [
+        "https://archives.nd.edu/observer/v10/1975-09-15_v10_009.pdf#page=8",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=156"
+      ]
+    }
   },
   {
     "result": "W",

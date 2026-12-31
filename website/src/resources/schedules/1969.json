@@ -519,7 +519,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sun Nov 16, 1969 00:30:00 GMT-0500",
+    "date": "Sat Nov 15, 1969 21:30:00 GMT-0500",
     "location": {
       "city": "Atlanta",
       "state": "GA",
@@ -545,7 +545,12 @@
         "rushYards": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
         "rushAttempts": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
         "yardsPerRush": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1969-11-14_v04_043.pdf#page=8",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153",
+        "https://repository.gatech.edu/bitstreams/b87e3900-8679-40f1-9074-f41723e285b8/download#page=25"
+      ]
     },
     "stats": {
       "home": {

@@ -506,7 +506,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sun Oct 06, 1991 02:00:00 GMT-0400",
+    "date": "Sat Oct 05, 1991 20:04:00 GMT-0700",
     "location": {
       "city": "Stanford",
       "state": "CA",
@@ -592,7 +592,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=2",
+        "https://archives.nd.edu/Football/Football-1991s.pdf#page=20"
+      ]
     },
     "stats": {
       "home": {
@@ -1380,7 +1384,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sun Dec 01, 1991 02:00:00 GMT-0500",
+    "date": "Sat Nov 30, 1991 18:00:00 GMT-1000",
     "location": {
       "city": "Honolulu",
       "state": "HI",
@@ -1459,7 +1463,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=164",
+        "https://archives.nd.edu/Football/Football-1991s.pdf#page=44"
+      ]
     },
     "stats": {
       "home": {

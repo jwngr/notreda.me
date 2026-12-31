@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Tue Sep 10, 1974 00:00:00 GMT-0400",
+    "date": "Mon Sep 09, 1974 21:05:00 GMT-0400",
     "location": {
       "city": "Atlanta",
       "state": "GA",
@@ -31,7 +31,11 @@
         "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
         "totalYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/Scholastic/VOL_0116/VOL_0116_ISSUE_0001.pdf#page=13",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
+      ]
     },
     "stats": {
       "home": {

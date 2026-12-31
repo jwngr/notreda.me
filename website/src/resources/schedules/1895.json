@@ -20,11 +20,17 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "11/22/1895",
+    "date": "11/21/1895",
     "opponentId": "INDAR",
     "score": {"away": 18, "home": 0},
     "linescore": {"away": [], "home": []},
-    "headCoach": "H.G. Hadden"
+    "headCoach": "H.G. Hadden",
+    "sources": {
+      "date": [
+        "https://archives.nd.edu/Scholastic/VOL_0029/VOL_0029_ISSUE_0012.pdf#page=10",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=121"
+      ]
+    }
   },
   {
     "result": "W",

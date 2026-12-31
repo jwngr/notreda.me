@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sun Sep 16, 1990 00:00:00 GMT-0400",
+    "date": "Sat Sep 15, 1990 20:21:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 24, "home": 28},
     "linescore": {"away": [3, 7, 14, 0], "home": [14, 0, 0, 14]},
@@ -72,7 +72,11 @@
         "fumbles": [
           "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=2",
+        "https://archives.nd.edu/Observer/v23/1990-09-14_v23_015.pdf#page=1"
+      ]
     },
     "stats": {
       "home": {
