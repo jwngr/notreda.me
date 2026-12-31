@@ -36,7 +36,19 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 18}},
-    "weather": {"icon": "clear-night", "temperature": 61}
+    "weather": {"icon": "clear-night", "temperature": 61},
+    "stats": {
+      "home": {"totalYards": 251, "passYards": 122, "rushYards": 129},
+      "away": {"firstDowns": 27, "totalYards": 417, "passYards": 47, "rushYards": 370}
+    },
+    "sources": {
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=13"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=13"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=13"],
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=13"]
+      }
+    }
   },
   {
     "result": "L",
@@ -58,7 +70,59 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 2}},
-    "weather": {"icon": "fog", "temperature": 35}
+    "weather": {"icon": "fog", "temperature": 35},
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 218,
+        "passYards": 99,
+        "passCompletions": 11,
+        "passAttempts": 19,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 4,
+        "rushYards": 119,
+        "rushAttempts": 60,
+        "yardsPerRush": 2,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "fumblesLost": 2,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 235,
+        "passYards": 88,
+        "passCompletions": 4,
+        "passAttempts": 5,
+        "yardsPerPass": 17.6,
+        "interceptionsThrown": 0,
+        "rushYards": 147,
+        "rushAttempts": 40,
+        "yardsPerRush": 3.7,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "totalYards": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "passYards": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "passCompletions": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "passAttempts": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "yardsPerPass": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "interceptionsThrown": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "rushYards": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "rushAttempts": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "yardsPerRush": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "penalties": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "penaltyYards": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "fumblesLost": ["https://soonersports.com/news/2012/10/19/208395876"],
+        "fumbles": ["https://soonersports.com/news/2012/10/19/208395876"]
+      }
+    }
   },
   {
     "result": "L",
@@ -72,9 +136,29 @@
     },
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 33},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 0], "home": [0, 7, 20, 6]},
     "headCoach": "Terry Brennan",
-    "weather": {"icon": "cloudy", "temperature": 56}
+    "weather": {"icon": "cloudy", "temperature": 56},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=18"],
+      "stats": {
+        "rushYards": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=18"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=18"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=18"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=18"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=18"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 122,
+        "passCompletions": 10,
+        "passAttempts": 16,
+        "yardsPerPass": 7.6,
+        "rushYards": 231
+      },
+      "away": {"rushYards": 50}
+    }
   },
   {
     "result": "L",
@@ -134,6 +218,10 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 17}},
-    "weather": {"icon": "clear-night", "temperature": 53}
+    "weather": {"icon": "clear-night", "temperature": 53},
+    "stats": {"home": {"rushYards": 314}, "away": {"rushYards": 112}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1956s.pdf#page=23"]}
+    }
   }
 ]

@@ -28,9 +28,14 @@
     },
     "opponentId": "PUR",
     "score": {"away": 37, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 13, 14, 0], "home": [0, 7, 0, 0]},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 1}}
+    "rankings": {"away": {"ap": 1}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=15"],
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=15"]}
+    },
+    "stats": {"home": {}, "away": {"rushYards": 302}}
   },
   {
     "result": "W",
@@ -60,10 +65,30 @@
     "date": "10/31/1953",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [0, 26, 6, 6]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 20}},
-    "weather": {"icon": "clear-night", "temperature": 44}
+    "weather": {"icon": "clear-night", "temperature": 44},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 81,
+        "passCompletions": 2,
+        "passAttempts": 8,
+        "yardsPerPass": 10.1,
+        "rushYards": 316
+      },
+      "away": {"passYards": 143, "rushYards": 35}
+    }
   },
   {
     "result": "W",
@@ -125,7 +150,19 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 2}, "home": {"ap": 20}},
-    "weather": {"icon": "clear-night", "temperature": 55}
+    "weather": {"icon": "clear-night", "temperature": 55},
+    "stats": {
+      "home": {},
+      "away": {"passYards": 41, "passAttempts": 7, "yardsPerPass": 5.9, "rushYards": 336}
+    },
+    "sources": {
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"]
+      }
+    }
   },
   {
     "result": "W",
@@ -136,6 +173,10 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 31}
+    "weather": {"icon": "clear-night", "temperature": 31},
+    "stats": {"home": {"rushYards": 302}, "away": {}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=25"]}
+    }
   }
 ]

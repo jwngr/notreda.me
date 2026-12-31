@@ -11,8 +11,19 @@
     },
     "opponentId": "PUR",
     "score": {"away": 12, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Terry Brennan"
+    "linescore": {"away": [6, 0, 0, 6], "home": [0, 0, 0, 0]},
+    "headCoach": "Terry Brennan",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=10"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=10"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=10"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 8, "totalYards": 113},
+      "away": {"firstDowns": 14, "totalYards": 323}
+    }
   },
   {
     "result": "W",
@@ -42,10 +53,22 @@
     "date": "10/26/1957",
     "opponentId": "PITT",
     "score": {"away": 7, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [6, 0, 0, 7]},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 33}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 33},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=14"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=14"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=14"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=14"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 14, "passYards": 85, "rushYards": 204},
+      "away": {"firstDowns": 16, "passYards": 47, "rushYards": 209}
+    }
   },
   {
     "result": "L",
@@ -97,10 +120,22 @@
     "date": "11/23/1957",
     "opponentId": "IOWA",
     "score": {"away": 21, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 0, 7], "home": [0, 6, 7, 0]},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 9}, "away": {"ap": 8}},
-    "weather": {"icon": "clear-night", "temperature": 24}
+    "weather": {"icon": "clear-night", "temperature": 24},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=21"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=21"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=21"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1957s.pdf#page=21"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 11, "passYards": 144, "rushYards": 96},
+      "away": {"firstDowns": 22, "passYards": 123, "rushYards": 255}
+    }
   },
   {
     "result": "W",

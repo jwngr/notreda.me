@@ -108,9 +108,24 @@
     },
     "opponentId": "MSU",
     "score": {"away": 10, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 3], "home": [0, 10, 0, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"away": {"ap": 1}, "home": {"ap": 2}}
+    "rankings": {"away": {"ap": 1}, "home": {"ap": 2}},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1988-09-16_v22_019.pdf#page=14",
+        "https://www.latimes.com/archives/la-xpm-1986-09-19-sp-10822-story.html"
+      ],
+      "stats": {
+        "firstDowns": ["https://www.latimes.com/archives/la-xpm-1986-09-19-sp-10822-story.html"],
+        "passYards": ["https://www.latimes.com/archives/la-xpm-1986-09-19-sp-10822-story.html"],
+        "rushYards": ["https://www.latimes.com/archives/la-xpm-1986-09-19-sp-10822-story.html"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 13, "passYards": 142, "rushYards": 142},
+      "away": {"firstDowns": 10, "passYards": 128, "rushYards": 91}
+    }
   },
   {
     "result": "W",

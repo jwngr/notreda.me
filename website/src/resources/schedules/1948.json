@@ -7,7 +7,13 @@
     "score": {"away": 27, "home": 28},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "weather": {"icon": "clear-night", "temperature": 46}
+    "weather": {"icon": "clear-night", "temperature": 46},
+    "stats": {"home": {"firstDowns": 10}, "away": {"firstDowns": 13}},
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1948-09-26/ed-1/seq-9.pdf"]
+      }
+    }
   },
   {
     "result": "W",

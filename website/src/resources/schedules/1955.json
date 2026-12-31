@@ -50,9 +50,20 @@
     },
     "opponentId": "MSU",
     "score": {"away": 7, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 7, 7, 7]},
     "headCoach": "Terry Brennan",
-    "rankings": {"away": {"ap": 4}, "home": {"ap": 13}}
+    "rankings": {"away": {"ap": 4}, "home": {"ap": 13}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=16"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 17, "totalYards": 367},
+      "away": {"firstDowns": 22, "totalYards": 374}
+    }
   },
   {
     "result": "W",
@@ -66,9 +77,29 @@
     },
     "opponentId": "PUR",
     "score": {"away": 22, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 13, 2], "home": [0, 7, 0, 0]},
     "headCoach": "Terry Brennan",
-    "rankings": {"away": {"ap": 11}}
+    "rankings": {"away": {"ap": 11}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=17"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=17"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=17"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=17"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=17"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=17"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 104,
+        "passCompletions": 11,
+        "passAttempts": 22,
+        "yardsPerPass": 4.7,
+        "rushYards": 75
+      },
+      "away": {"passYards": 8, "rushYards": 325}
+    }
   },
   {
     "result": "W",
@@ -79,7 +110,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 9}, "away": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 56}
+    "weather": {"icon": "cloudy", "temperature": 56},
+    "stats": {"home": {"totalYards": 323}, "away": {}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=18"]}
+    }
   },
   {
     "result": "W",
@@ -96,7 +131,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 6}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 40}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 40},
+    "stats": {"home": {}, "away": {"totalYards": 531}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=19"]}
+    }
   },
   {
     "result": "W",

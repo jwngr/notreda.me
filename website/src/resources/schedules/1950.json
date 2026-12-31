@@ -63,7 +63,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 15}},
-    "weather": {"icon": "fog", "temperature": 53}
+    "weather": {"icon": "fog", "temperature": 53},
+    "stats": {"home": {"totalYards": 526}, "away": {"totalYards": 341}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/football/Football-1950s.pdf#page=19"]}
+    }
   },
   {
     "result": "W",

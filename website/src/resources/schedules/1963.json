@@ -60,7 +60,24 @@
     "score": {"away": 14, "home": 24},
     "linescore": {"away": [], "home": []},
     "headCoach": "Hugh Devore",
-    "weather": {"icon": "clear-night", "temperature": 57}
+    "weather": {"icon": "clear-night", "temperature": 57},
+    "stats": {
+      "home": {"firstDowns": 21, "totalYards": 343, "penaltyYards": 81},
+      "away": {"firstDowns": 11, "totalYards": 190, "penaltyYards": 113}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0105/VOL_0105_ISSUE_0006.pdf#page=21"
+        ],
+        "totalYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0105/VOL_0105_ISSUE_0006.pdf#page=21"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0105/VOL_0105_ISSUE_0006.pdf#page=21"
+        ]
+      }
+    }
   },
   {
     "result": "L",
@@ -113,8 +130,56 @@
     },
     "opponentId": "SYR",
     "score": {"away": 7, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 6, 0, 8]},
     "headCoach": "Hugh Devore",
-    "weather": {"icon": "clear-night", "temperature": 46}
+    "weather": {"icon": "clear-night", "temperature": 46},
+    "sources": {
+      "linescore": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"],
+      "stats": {
+        "firstDowns": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"],
+        "passYards": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"
+        ],
+        "rushYards": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"
+        ],
+        "fumblesLost": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-29/ed-1/seq-36.pdf"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "passYards": 184,
+        "passCompletions": 10,
+        "passAttempts": 19,
+        "yardsPerPass": 9.7,
+        "interceptionsThrown": 3,
+        "rushYards": 202,
+        "penaltyYards": 30,
+        "fumblesLost": 3
+      },
+      "away": {
+        "firstDowns": 9,
+        "passYards": 73,
+        "passCompletions": 6,
+        "passAttempts": 15,
+        "yardsPerPass": 4.9,
+        "interceptionsThrown": 0,
+        "rushYards": 101,
+        "penaltyYards": 75,
+        "fumblesLost": 2
+      }
+    }
   }
 ]

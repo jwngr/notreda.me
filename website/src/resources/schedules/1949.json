@@ -111,7 +111,59 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 17}},
-    "weather": {"icon": "cloudy", "temperature": 20}
+    "weather": {"icon": "cloudy", "temperature": 20},
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "passYards": 112,
+        "passCompletions": 7,
+        "passAttempts": 22,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 2,
+        "penalties": 8,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 9,
+        "passYards": 148,
+        "passCompletions": 16,
+        "interceptionsThrown": 3,
+        "rushYards": 17,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "fumblesLost": 4,
+        "fumbles": 7
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "passYards": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "penalties": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "fumbles": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "rushYards": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"]
+      }
+    }
   },
   {
     "result": "W",
