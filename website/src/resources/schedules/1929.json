@@ -161,9 +161,13 @@
     "location": {"city": "Pittsburgh", "state": "PA", "coordinates": [40.438739, -80.00268]},
     "opponentId": "CAR",
     "score": {"away": 7, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Knute Rockne",
     "sources": {
+      "linescore": [
+        "https://dailyiowan.lib.uiowa.edu/DI/1929/di1929-10-27.pdf#page=7",
+        "https://archives.nd.edu/Scholastic/VOL_0063/VOL_0063_ISSUE_0007.pdf#page=12"
+      ],
       "stats": {
         "firstDowns": [
           "https://archives.nd.edu/Scholastic/VOL_0063/VOL_0063_ISSUE_0007.pdf#page=12"

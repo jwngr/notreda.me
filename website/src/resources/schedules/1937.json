@@ -5,8 +5,14 @@
     "date": "10/02/1937",
     "opponentId": "DRKE",
     "score": {"away": 0, "home": 21},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 14, 0]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0003.pdf#page=19",
+        "https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0003.pdf#page=20"
+      ]
+    }
   },
   {
     "result": "T",
@@ -83,9 +89,16 @@
     },
     "opponentId": "MINN",
     "score": {"away": 7, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 6, 0, 0]},
     "headCoach": "Elmer Layden",
-    "rankings": {"home": {"ap": 4}}
+    "rankings": {"home": {"ap": 4}},
+    "sources": {
+      "linescore": [
+        "https://gateway.okhistory.org/ark:/67531/metadc2013933/m1/33/ocr/",
+        "https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0007.pdf#page=20",
+        "https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0007.pdf#page=23"
+      ]
+    }
   },
   {
     "result": "L",
@@ -184,9 +197,12 @@
     },
     "opponentId": "NW",
     "score": {"away": 7, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Elmer Layden",
-    "rankings": {"away": {"ap": 12}}
+    "rankings": {"away": {"ap": 12}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0009.pdf#page=19"]
+    }
   },
   {
     "result": "W",

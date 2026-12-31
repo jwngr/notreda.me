@@ -16,10 +16,11 @@
     "date": "10/01/1955",
     "opponentId": "IND",
     "score": {"away": 0, "home": 19},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [6, 0, 7, 6]},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 4}},
-    "weather": {"icon": "clear-night", "temperature": 43}
+    "weather": {"icon": "clear-night", "temperature": 43},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=14"]}
   },
   {
     "result": "W",
@@ -33,10 +34,11 @@
     },
     "opponentId": "MIAMI",
     "score": {"away": 14, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 15}},
-    "weather": {"icon": "clear-night", "temperature": 79}
+    "weather": {"icon": "clear-night", "temperature": 79},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1955s.pdf#page=15"]}
   },
   {
     "result": "L",

@@ -29,8 +29,9 @@
     },
     "opponentId": "GT",
     "score": {"away": 20, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Frank Leahy"
+    "linescore": {"away": [7, 7, 6, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Frank Leahy",
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1941.pdf#page=7"]}
   },
   {
     "result": "W",

@@ -394,7 +394,7 @@
     },
     "opponentId": "MSU",
     "score": {"away": 7, "home": 12},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 6, 0, 6]},
     "headCoach": "Hugh Devore",
     "rankings": {"home": {"ap": 4}},
     "weather": {"icon": "cloudy", "temperature": 47},
@@ -420,7 +420,13 @@
           "https://archives.nd.edu/Football/Football-1963s.pdf#page=44"
         ],
         "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=44"]
-      }
+      },
+      "linescore": [
+        "https://archive.lib.msu.edu/DMC/state_news/1963/state_news_19631118.pdf#page=1",
+        "https://archive.lib.msu.edu/DMC/state_news/1963/state_news_19631118.pdf#page=4",
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1963-11-17/ed-1/seq-13.pdf#page=1",
+        "https://archives.nd.edu/Football/Football-1963s.pdf#page=44"
+      ]
     }
   },
   {

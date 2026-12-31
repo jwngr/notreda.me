@@ -202,8 +202,9 @@
     "date": "11/20/1926",
     "opponentId": "DRKE",
     "score": {"away": 0, "home": 21},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 0, 14]},
+    "headCoach": "Knute Rockne",
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1926.pdf#page=41"]}
   },
   {
     "result": "L",
@@ -217,8 +218,9 @@
     },
     "opponentId": "CAR",
     "score": {"away": 0, "home": 19},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 13, 6, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1926.pdf#page=43"]}
   },
   {
     "result": "W",

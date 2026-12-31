@@ -54,10 +54,11 @@
     "date": "10/22/1938",
     "opponentId": "CAR",
     "score": {"away": 0, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 7]},
     "headCoach": "Elmer Layden",
     "rankings": {"home": {"ap": 5}},
     "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0072/VOL_0072_ISSUE_0006.pdf#page=15"],
       "stats": {
         "firstDowns": [
           "https://archives.nd.edu/Scholastic/VOL_0072/VOL_0072_ISSUE_0006.pdf#page=16"
@@ -168,10 +169,11 @@
     "date": "11/12/1938",
     "opponentId": "MINN",
     "score": {"away": 0, "home": 19},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 6, 0, 6]},
     "headCoach": "Elmer Layden",
     "rankings": {"home": {"ap": 2}, "away": {"ap": 12}},
     "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0072/VOL_0072_ISSUE_0008.pdf#page=16"],
       "stats": {
         "firstDowns": [
           "https://archives.nd.edu/Scholastic/VOL_0072/VOL_0072_ISSUE_0008.pdf#page=16"

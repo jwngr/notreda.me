@@ -405,9 +405,74 @@
     "date": "11/17/1962",
     "opponentId": "UNC",
     "score": {"away": 7, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 0, 14, 7]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "rain", "temperature": 37}
+    "weather": {"icon": "rain", "temperature": 37},
+    "sources": {
+      "linescore": [
+        "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1",
+        "https://archives.nd.edu/Football/Football-1962s.pdf#page=33"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "passYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1",
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=33"
+        ],
+        "rushYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "totalYards": 253,
+        "passYards": 56,
+        "passCompletions": 3,
+        "passAttempts": 13,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 1,
+        "rushYards": 197,
+        "penaltyYards": 36,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 178,
+        "passYards": 104,
+        "passCompletions": 12,
+        "passAttempts": 24,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 4,
+        "rushYards": 74,
+        "penaltyYards": 5,
+        "fumblesLost": 0
+      }
+    }
   },
   {
     "result": "W",

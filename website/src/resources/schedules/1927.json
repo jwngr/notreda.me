@@ -133,8 +133,9 @@
     "date": "11/05/1927",
     "opponentId": "MINN",
     "score": {"away": 7, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 7], "home": [7, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1927.pdf#page=33"]}
   },
   {
     "result": "L",

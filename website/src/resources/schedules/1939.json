@@ -5,9 +5,10 @@
     "date": "09/30/1939",
     "opponentId": "PUR",
     "score": {"away": 0, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 3]},
     "headCoach": "Elmer Layden",
     "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0073/VOL_0073_ISSUE_0011.pdf#page=17"],
       "stats": {
         "firstDowns": [
           "https://archives.nd.edu/Scholastic/VOL_0073/VOL_0073_ISSUE_0003.pdf#page=15"
@@ -177,9 +178,12 @@
     "date": "11/18/1939",
     "opponentId": "NW",
     "score": {"away": 0, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 7]},
     "headCoach": "Elmer Layden",
-    "rankings": {"home": {"ap": 9}}
+    "rankings": {"home": {"ap": 9}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0073/VOL_0073_ISSUE_0011.pdf#page=19"]
+    }
   },
   {
     "result": "L",

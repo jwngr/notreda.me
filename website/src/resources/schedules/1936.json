@@ -124,8 +124,14 @@
     "date": "10/31/1936",
     "opponentId": "OSU",
     "score": {"away": 2, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 2, 0, 0], "home": [0, 7, 0, 0]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": [
+        "https://www.inkl.com/news/notre-dame-fighting-irish-v-ohio-state-buckeyes-football-series-history",
+        "https://archives.nd.edu/Alumnus/VOL_0015/VOL_0015_ISSUE_0003.pdf#page=16"
+      ]
+    }
   },
   {
     "result": "L",
@@ -133,10 +139,13 @@
     "date": "11/07/1936",
     "opponentId": "NAVY",
     "score": {"away": 3, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 3, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Elmer Layden",
     "rankings": {"home": {"ap": 13}},
-    "weather": {"temperature": 47, "icon": "unknown"}
+    "weather": {"temperature": 47, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0007.pdf#page=17"]
+    }
   },
   {
     "result": "W",

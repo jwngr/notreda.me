@@ -198,9 +198,10 @@
     "date": "11/16/1940",
     "opponentId": "IOWA",
     "score": {"away": 7, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [0, 0, 0, 0]},
     "headCoach": "Elmer Layden",
-    "rankings": {"home": {"ap": 7}}
+    "rankings": {"home": {"ap": 7}},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1940s.pdf#page=3"]}
   },
   {
     "result": "L",

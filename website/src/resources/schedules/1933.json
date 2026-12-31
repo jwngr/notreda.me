@@ -218,8 +218,11 @@
     "date": "11/04/1933",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 0, 7, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0008.pdf#page=16"]
+    }
   },
   {
     "result": "L",
@@ -269,8 +272,11 @@
     "date": "11/25/1933",
     "opponentId": "USC",
     "score": {"away": 19, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 7, 6, 6], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0010.pdf#page=18"]
+    }
   },
   {
     "result": "W",

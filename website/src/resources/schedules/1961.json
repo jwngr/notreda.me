@@ -110,10 +110,17 @@
     },
     "opponentId": "MSU",
     "score": {"away": 7, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 0, 14, 3]},
     "headCoach": "Joe Kuharich",
     "rankings": {"away": {"ap": 6}, "home": {"ap": 1}},
-    "weather": {"icon": "fog", "temperature": 45}
+    "weather": {"icon": "fog", "temperature": 45},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn97071090/1961-10-22/ed-1/seq-15.pdf#page=1",
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-10-22/ed-1/seq-11.pdf#page=1",
+        "https://archive.lib.msu.edu/DMC/state_news/1961/state_news_19611023.pdf#page=4"
+      ]
+    }
   },
   {
     "result": "L",
