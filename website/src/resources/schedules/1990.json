@@ -5,11 +5,119 @@
     "date": "Sun Sep 16, 1990 00:00:00 GMT-0400",
     "opponentId": "MICH",
     "score": {"away": 24, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 14, 0], "home": [14, 0, 0, 14]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 4}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 60}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 60},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=15"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=15"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=15"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 399,
+        "passYards": 165,
+        "passCompletions": 14,
+        "passAttempts": 23,
+        "yardsPerPass": 7.2,
+        "interceptionsThrown": 1,
+        "rushYards": 234,
+        "rushAttempts": 50,
+        "yardsPerRush": 4.7,
+        "penalties": 5,
+        "penaltyYards": 31,
+        "possession": "30:27",
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 443,
+        "passYards": 190,
+        "passCompletions": 17,
+        "passAttempts": 30,
+        "yardsPerPass": 6.3,
+        "interceptionsThrown": 2,
+        "rushYards": 253,
+        "rushAttempts": 40,
+        "yardsPerRush": 6.3,
+        "penalties": 4,
+        "penaltyYards": 31,
+        "possession": "29:33",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -23,11 +131,109 @@
     },
     "opponentId": "MSU",
     "score": {"away": 20, "home": 19},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 13], "home": [0, 12, 7, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 1}, "home": {"ap": 24}},
-    "weather": {"icon": "cloudy", "temperature": 52}
+    "weather": {"icon": "cloudy", "temperature": 52},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=7"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Michigan-State-Full-Book.pdf#page=9"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 8,
+        "totalYards": 313,
+        "passYards": 196,
+        "passCompletions": 17,
+        "passAttempts": 25,
+        "yardsPerPass": 7.8,
+        "interceptionsThrown": 1,
+        "rushYards": 117,
+        "rushAttempts": 43,
+        "yardsPerRush": 2.7,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "possession": "30:26",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 8,
+        "totalYards": 311,
+        "passYards": 155,
+        "passCompletions": 14,
+        "passAttempts": 21,
+        "yardsPerPass": 7.4,
+        "interceptionsThrown": 0,
+        "rushYards": 156,
+        "rushAttempts": 49,
+        "yardsPerRush": 3.2,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "possession": "29:34",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -35,10 +241,118 @@
     "date": "Sat Sep 29, 1990 15:00:00 GMT-0400",
     "opponentId": "PUR",
     "score": {"away": 11, "home": 37},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 0, 8], "home": [6, 21, 10, 0]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 66}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 66},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Purdue-Full-Book.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 502,
+        "passYards": 140,
+        "passCompletions": 12,
+        "passAttempts": 21,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 0,
+        "rushYards": 362,
+        "rushAttempts": 65,
+        "yardsPerRush": 5.6,
+        "penalties": 8,
+        "penaltyYards": 72,
+        "possession": "38:48",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 0,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 378,
+        "passYards": 354,
+        "passCompletions": 21,
+        "passAttempts": 37,
+        "yardsPerPass": 9.6,
+        "interceptionsThrown": 0,
+        "rushYards": 24,
+        "rushAttempts": 19,
+        "yardsPerRush": 1.3,
+        "penalties": 7,
+        "penaltyYards": 67,
+        "possession": "21:12",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
@@ -46,10 +360,118 @@
     "date": "Sat Oct 06, 1990 15:00:00 GMT-0400",
     "opponentId": "STAN",
     "score": {"away": 36, "home": 31},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 8, 14, 7], "home": [7, 17, 7, 0]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "clear-day", "temperature": 84}
+    "weather": {"icon": "clear-day", "temperature": 84},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Stanford-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 433,
+        "passYards": 235,
+        "passCompletions": 15,
+        "passAttempts": 26,
+        "yardsPerPass": 9,
+        "interceptionsThrown": 0,
+        "rushYards": 198,
+        "rushAttempts": 54,
+        "yardsPerRush": 3.7,
+        "penalties": 4,
+        "penaltyYards": 43,
+        "possession": "33:18",
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 343,
+        "passYards": 256,
+        "passCompletions": 26,
+        "passAttempts": 34,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 0,
+        "rushYards": 87,
+        "rushAttempts": 31,
+        "yardsPerRush": 2.8,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "possession": "26:42",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -57,10 +479,118 @@
     "date": "Sat Oct 13, 1990 15:00:00 GMT-0400",
     "opponentId": "AF",
     "score": {"away": 27, "home": 57},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 13], "home": [17, 14, 5, 21]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "clear-day", "temperature": 63}
+    "weather": {"icon": "clear-day", "temperature": 63},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=16"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Air-Force-Full-Book.pdf#page=4"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 4,
+        "thirdDownConversions": 1,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 542,
+        "passYards": 253,
+        "passCompletions": 11,
+        "passAttempts": 15,
+        "yardsPerPass": 16.9,
+        "interceptionsThrown": 0,
+        "rushYards": 289,
+        "rushAttempts": 45,
+        "yardsPerRush": 6.4,
+        "penalties": 8,
+        "penaltyYards": 51,
+        "possession": "21:49",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 337,
+        "passYards": 93,
+        "passCompletions": 9,
+        "passAttempts": 14,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 0,
+        "rushYards": 244,
+        "rushAttempts": 62,
+        "yardsPerRush": 3.9,
+        "penalties": 7,
+        "penaltyYards": 62,
+        "possession": "38:11",
+        "fumblesLost": 0,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "W",
@@ -68,11 +598,121 @@
     "date": "Sat Oct 20, 1990 18:30:00 GMT-0400",
     "opponentId": "MIAMI",
     "score": {"away": 20, "home": 29},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 7, 0, 3], "home": [10, 6, 6, 7]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 6}, "away": {"ap": 2}},
-    "weather": {"icon": "clear-day", "temperature": 62}
+    "weather": {"icon": "clear-day", "temperature": 62},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=16"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=4"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=4"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Miami-FL-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 429,
+        "passYards": 153,
+        "passCompletions": 8,
+        "passAttempts": 16,
+        "yardsPerPass": 9.6,
+        "interceptionsThrown": 1,
+        "rushYards": 276,
+        "rushAttempts": 59,
+        "yardsPerRush": 4.7,
+        "penalties": 6,
+        "penaltyYards": 51,
+        "possession": "35:44",
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 473,
+        "passYards": 355,
+        "passCompletions": 20,
+        "passAttempts": 36,
+        "yardsPerPass": 9.9,
+        "interceptionsThrown": 2,
+        "rushYards": 118,
+        "rushAttempts": 34,
+        "yardsPerRush": 3.5,
+        "penalties": 6,
+        "penaltyYards": 60,
+        "possession": "24:16",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -86,11 +726,119 @@
     },
     "opponentId": "PITT",
     "score": {"away": 31, "home": 22},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 3, 14], "home": [0, 7, 0, 15]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 3}},
-    "weather": {"icon": "cloudy", "temperature": 52}
+    "weather": {"icon": "cloudy", "temperature": 52},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 0,
+        "totalYards": 468,
+        "passYards": 384,
+        "passCompletions": 37,
+        "passAttempts": 51,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 2,
+        "rushYards": 84,
+        "rushAttempts": 29,
+        "yardsPerRush": 2.9,
+        "penalties": 11,
+        "penaltyYards": 125,
+        "possession": "32:04",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 381,
+        "passYards": 85,
+        "passCompletions": 5,
+        "passAttempts": 16,
+        "yardsPerPass": 5.3,
+        "interceptionsThrown": 1,
+        "rushYards": 296,
+        "rushAttempts": 51,
+        "yardsPerRush": 5.8,
+        "penalties": 7,
+        "penaltyYards": 57,
+        "possession": "27:56",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -98,10 +846,108 @@
     "date": "Sat Nov 03, 1990 15:00:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 31, "home": 52},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 7, 14], "home": [7, 3, 21, 21]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 78}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 78},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Navy-Full-Book.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 8,
+        "totalYards": 477,
+        "passYards": 265,
+        "passCompletions": 13,
+        "passAttempts": 20,
+        "yardsPerPass": 13.3,
+        "interceptionsThrown": 1,
+        "rushYards": 212,
+        "rushAttempts": 44,
+        "yardsPerRush": 4.8,
+        "penalties": 5,
+        "penaltyYards": 40,
+        "possession": "26:06",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 7,
+        "totalYards": 382,
+        "passYards": 161,
+        "passCompletions": 9,
+        "passAttempts": 14,
+        "yardsPerPass": 11.5,
+        "interceptionsThrown": 0,
+        "rushYards": 221,
+        "rushAttempts": 57,
+        "yardsPerRush": 3.9,
+        "penalties": 3,
+        "penaltyYards": 25,
+        "possession": "33:54",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -115,11 +961,119 @@
     },
     "opponentId": "TENN",
     "score": {"away": 34, "home": 29},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 3, 7, 17], "home": [6, 0, 14, 9]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 1}, "home": {"ap": 9}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 44}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 44},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=12"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=12"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Tennessee-Full-Book.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 516,
+        "passYards": 399,
+        "passCompletions": 35,
+        "passAttempts": 60,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 2,
+        "rushYards": 117,
+        "rushAttempts": 32,
+        "yardsPerRush": 3.7,
+        "penalties": 4,
+        "penaltyYards": 46,
+        "possession": "28:18",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 408,
+        "passYards": 92,
+        "passCompletions": 5,
+        "passAttempts": 10,
+        "yardsPerPass": 9.2,
+        "interceptionsThrown": 0,
+        "rushYards": 316,
+        "rushAttempts": 53,
+        "yardsPerRush": 6,
+        "penalties": 10,
+        "penaltyYards": 78,
+        "possession": "31:42",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
@@ -127,11 +1081,110 @@
     "date": "Sat Nov 17, 1990 19:00:00 GMT-0500",
     "opponentId": "PSU",
     "score": {"away": 24, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 7, 10], "home": [14, 7, 0, 0]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 18}},
-    "weather": {"icon": "clear-night", "temperature": 40}
+    "weather": {"icon": "clear-night", "temperature": 40},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3",
+          "https://archives.nd.edu/Football/Football-1990s.pdf#page=44"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 21,
+        "thirdDownConversions": 14,
+        "totalYards": 367,
+        "passYards": 161,
+        "passCompletions": 8,
+        "passAttempts": 21,
+        "yardsPerPass": 7.7,
+        "interceptionsThrown": 2,
+        "rushYards": 206,
+        "rushAttempts": 59,
+        "yardsPerRush": 3.5,
+        "penalties": 1,
+        "penaltyYards": 15,
+        "possession": "34:26",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "totalYards": 338,
+        "passYards": 277,
+        "passCompletions": 20,
+        "passAttempts": 34,
+        "yardsPerPass": 8.1,
+        "interceptionsThrown": 0,
+        "rushYards": 61,
+        "rushAttempts": 30,
+        "yardsPerRush": 2,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "possession": "25:34",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -145,11 +1198,109 @@
     },
     "opponentId": "USC",
     "score": {"away": 10, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 7, 0], "home": [3, 0, 3, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 7}, "home": {"ap": 18}},
-    "weather": {"icon": "clear-night", "temperature": 60}
+    "weather": {"icon": "clear-night", "temperature": 60},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Southern-Cal-Full-Book.pdf#page=8"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 2,
+        "totalYards": 302,
+        "passYards": 273,
+        "passCompletions": 26,
+        "passAttempts": 39,
+        "yardsPerPass": 7,
+        "interceptionsThrown": 0,
+        "rushYards": 29,
+        "rushAttempts": 28,
+        "yardsPerRush": 1,
+        "penalties": 5,
+        "penaltyYards": 40,
+        "possession": "31:17",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 7,
+        "totalYards": 338,
+        "passYards": 130,
+        "passCompletions": 7,
+        "passAttempts": 15,
+        "yardsPerPass": 8.7,
+        "interceptionsThrown": 0,
+        "rushYards": 208,
+        "rushAttempts": 53,
+        "yardsPerRush": 3.9,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "possession": "28:43",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
@@ -170,6 +1321,105 @@
     "nickname": "Orange Bowl",
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 74}
+    "weather": {"icon": "clear-night", "temperature": 74},
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 295,
+        "passYards": 109,
+        "passCompletions": 9,
+        "passAttempts": 19,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 0,
+        "rushYards": 186,
+        "rushAttempts": 54,
+        "yardsPerRush": 3.4,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "possession": "35:36",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 264,
+        "passYards": 141,
+        "passCompletions": 13,
+        "passAttempts": 31,
+        "yardsPerPass": 4.5,
+        "interceptionsThrown": 3,
+        "rushYards": 123,
+        "rushAttempts": 35,
+        "yardsPerRush": 3.5,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "possession": "24:24",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://cubuffs.com/news/1991/1/1/291624"],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": ["https://cubuffs.com/news/1991/1/1/291624"],
+        "fourthDownConversions": ["https://cubuffs.com/news/1991/1/1/291624"],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1990-NDFB-Colorado-Orange-Bowl-Full-Book.pdf#page=2"
+        ]
+      }
+    }
   }
 ]

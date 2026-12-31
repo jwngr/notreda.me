@@ -11,11 +11,119 @@
     },
     "opponentId": "NW",
     "score": {"away": 42, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 14, 14], "home": [7, 0, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 3}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 79}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 79},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Northwestern-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 408,
+        "passYards": 327,
+        "passCompletions": 29,
+        "passAttempts": 45,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 0,
+        "rushYards": 81,
+        "rushAttempts": 34,
+        "yardsPerRush": 2.4,
+        "penalties": 6,
+        "penaltyYards": 64,
+        "possession": "32:19",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 28,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 11,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 561,
+        "passYards": 170,
+        "passCompletions": 9,
+        "passAttempts": 18,
+        "yardsPerPass": 9.4,
+        "interceptionsThrown": 1,
+        "rushYards": 391,
+        "rushAttempts": 53,
+        "yardsPerRush": 7.4,
+        "penalties": 5,
+        "penaltyYards": 60,
+        "possession": "27:41",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "T",
@@ -23,11 +131,109 @@
     "date": "Sat Sep 12, 1992 16:30:00 GMT-0400",
     "opponentId": "MICH",
     "score": {"away": 17, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 3, 7], "home": [7, 0, 0, 10]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 3}, "away": {"ap": 6}},
-    "weather": {"icon": "cloudy", "temperature": 74}
+    "weather": {"icon": "cloudy", "temperature": 74},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Michigan-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": ["https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"],
+        "thirdDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=10",
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=10",
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=16"
+        ],
+        "totalYards": ["https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"],
+        "passYards": ["https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"],
+        "passCompletions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "rushYards": ["https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"],
+        "rushAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "penalties": ["https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"],
+        "penaltyYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "possession": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=16"
+        ],
+        "fumblesLost": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"
+        ],
+        "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1992/1992nd.pdf#page=3"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 398,
+        "passYards": 161,
+        "passCompletions": 14,
+        "passAttempts": 26,
+        "yardsPerPass": 6.2,
+        "interceptionsThrown": 0,
+        "rushYards": 237,
+        "rushAttempts": 43,
+        "yardsPerRush": 5.5,
+        "penalties": 6,
+        "penaltyYards": 37,
+        "possession": "30:55",
+        "fumblesLost": 3,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 378,
+        "passYards": 242,
+        "passCompletions": 17,
+        "passAttempts": 28,
+        "yardsPerPass": 8.6,
+        "interceptionsThrown": 3,
+        "rushYards": 136,
+        "rushAttempts": 35,
+        "yardsPerRush": 3.9,
+        "penalties": 5,
+        "penaltyYards": 30,
+        "possession": "29:05",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -41,11 +247,70 @@
     },
     "opponentId": "MSU",
     "score": {"away": 52, "home": 31},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [21, 17, 7, 7], "home": [3, 7, 0, 21]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 7}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 59}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 59},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=16"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 28,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 6,
+        "totalYards": 483,
+        "passYards": 231,
+        "passCompletions": 23,
+        "passAttempts": 41,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 2,
+        "rushYards": 252,
+        "rushAttempts": 42,
+        "yardsPerRush": 6,
+        "penalties": 5,
+        "penaltyYards": 59,
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 8,
+        "totalYards": 509,
+        "passYards": 331,
+        "passCompletions": 16,
+        "passAttempts": 30,
+        "yardsPerPass": 11,
+        "interceptionsThrown": 1,
+        "rushYards": 178,
+        "rushAttempts": 45,
+        "yardsPerRush": 4,
+        "penalties": 5,
+        "penaltyYards": 40,
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -53,11 +318,119 @@
     "date": "Sat Sep 26, 1992 16:30:00 GMT-0400",
     "opponentId": "PUR",
     "score": {"away": 0, "home": 48},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 6, 22, 13]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 6}},
-    "weather": {"icon": "rain", "temperature": 64}
+    "weather": {"icon": "rain", "temperature": 64},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=16"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Purdue-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 580,
+        "passYards": 122,
+        "passCompletions": 6,
+        "passAttempts": 16,
+        "yardsPerPass": 7.6,
+        "interceptionsThrown": 0,
+        "rushYards": 458,
+        "rushAttempts": 60,
+        "yardsPerRush": 7.6,
+        "penalties": 9,
+        "penaltyYards": 75,
+        "possession": "33:41",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 226,
+        "passYards": 124,
+        "passCompletions": 8,
+        "passAttempts": 26,
+        "yardsPerPass": 4.8,
+        "interceptionsThrown": 2,
+        "rushYards": 102,
+        "rushAttempts": 34,
+        "yardsPerRush": 3,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "possession": "26:19",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "L",
@@ -65,11 +438,119 @@
     "date": "Sat Oct 03, 1992 16:30:00 GMT-0400",
     "opponentId": "STAN",
     "score": {"away": 33, "home": 16},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 14, 13], "home": [9, 7, 0, 0]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 6}, "away": {"ap": 18}},
-    "weather": {"icon": "clear-day", "temperature": 79}
+    "weather": {"icon": "clear-day", "temperature": 79},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=19"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=19"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=19"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Stanford-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 10,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 349,
+        "passYards": 195,
+        "passCompletions": 13,
+        "passAttempts": 38,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 1,
+        "rushYards": 154,
+        "rushAttempts": 42,
+        "yardsPerRush": 3.7,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "possession": "26:51",
+        "fumblesLost": 4,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 372,
+        "passYards": 215,
+        "passCompletions": 21,
+        "passAttempts": 33,
+        "yardsPerPass": 6.5,
+        "interceptionsThrown": 0,
+        "rushYards": 157,
+        "rushAttempts": 46,
+        "yardsPerRush": 3.4,
+        "penalties": 6,
+        "penaltyYards": 69,
+        "possession": "33:09",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -83,11 +564,119 @@
     },
     "opponentId": "PITT",
     "score": {"away": 52, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 21, 7, 17], "home": [6, 0, 8, 7]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 13}},
-    "weather": {"icon": "cloudy", "temperature": 58}
+    "weather": {"icon": "cloudy", "temperature": 58},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Pittsburgh-Full-Book.pdf#page=4"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 333,
+        "passYards": 252,
+        "passCompletions": 26,
+        "passAttempts": 46,
+        "yardsPerPass": 5.5,
+        "interceptionsThrown": 2,
+        "rushYards": 81,
+        "rushAttempts": 32,
+        "yardsPerRush": 2.5,
+        "penalties": 4,
+        "penaltyYards": 50,
+        "possession": "34:10",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 521,
+        "passYards": 213,
+        "passCompletions": 10,
+        "passAttempts": 17,
+        "yardsPerPass": 12.5,
+        "interceptionsThrown": 0,
+        "rushYards": 308,
+        "rushAttempts": 48,
+        "yardsPerRush": 6.4,
+        "penalties": 6,
+        "penaltyYards": 60,
+        "possession": "25:50",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -95,11 +684,119 @@
     "date": "Sat Oct 24, 1992 16:30:00 GMT-0400",
     "opponentId": "BYU",
     "score": {"away": 16, "home": 42},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 6, 7, 0], "home": [7, 7, 7, 21]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 10}},
-    "weather": {"icon": "clear-day", "temperature": 59}
+    "weather": {"icon": "clear-day", "temperature": 59},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=16"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=16"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-BYU-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 455,
+        "passYards": 164,
+        "passCompletions": 13,
+        "passAttempts": 18,
+        "yardsPerPass": 9.1,
+        "interceptionsThrown": 0,
+        "rushYards": 291,
+        "rushAttempts": 61,
+        "yardsPerRush": 4.8,
+        "penalties": 5,
+        "penaltyYards": 56,
+        "possession": "36:38",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 352,
+        "passYards": 339,
+        "passCompletions": 28,
+        "passAttempts": 56,
+        "yardsPerPass": 6.1,
+        "interceptionsThrown": 3,
+        "rushYards": 13,
+        "rushAttempts": 16,
+        "yardsPerRush": 0.8,
+        "penalties": 2,
+        "penaltyYards": 17,
+        "possession": "23:22",
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -107,10 +804,108 @@
     "date": "Sat Oct 31, 1992 16:00:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [7, 24, 0, 7]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 10}},
-    "weather": {"icon": "cloudy", "temperature": 46}
+    "weather": {"icon": "cloudy", "temperature": 46},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Navy-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 30,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 10,
+        "totalYards": 476,
+        "passYards": 253,
+        "passCompletions": 17,
+        "passAttempts": 29,
+        "yardsPerPass": 8.7,
+        "interceptionsThrown": 2,
+        "rushYards": 223,
+        "rushAttempts": 49,
+        "yardsPerRush": 4.6,
+        "penalties": 7,
+        "penaltyYards": 64,
+        "possession": "29:31",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 4,
+        "totalYards": 253,
+        "passYards": 93,
+        "passCompletions": 9,
+        "passAttempts": 15,
+        "yardsPerPass": 6.2,
+        "interceptionsThrown": 0,
+        "rushYards": 160,
+        "rushAttempts": 55,
+        "yardsPerRush": 2.9,
+        "penalties": 2,
+        "penaltyYards": 15,
+        "possession": "30:29",
+        "fumblesLost": 0,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "W",
@@ -118,11 +913,119 @@
     "date": "Sat Nov 07, 1992 16:30:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 7, "home": 54},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [21, 16, 10, 7]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 8}, "away": {"ap": 9}},
-    "weather": {"icon": "cloudy", "temperature": 40}
+    "weather": {"icon": "cloudy", "temperature": 40},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=16"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=16"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 576,
+        "passYards": 236,
+        "passCompletions": 15,
+        "passAttempts": 23,
+        "yardsPerPass": 10.3,
+        "interceptionsThrown": 1,
+        "rushYards": 340,
+        "rushAttempts": 56,
+        "yardsPerRush": 6.1,
+        "penalties": 8,
+        "penaltyYards": 60,
+        "possession": "36:40",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 9,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 1,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 176,
+        "passYards": 121,
+        "passCompletions": 11,
+        "passAttempts": 28,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 1,
+        "rushYards": 55,
+        "rushAttempts": 28,
+        "yardsPerRush": 2,
+        "penalties": 4,
+        "penaltyYards": 36,
+        "possession": "23:20",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -130,11 +1033,119 @@
     "date": "Sat Nov 14, 1992 16:30:00 GMT-0500",
     "opponentId": "PSU",
     "score": {"away": 16, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [6, 0, 0, 10], "home": [3, 3, 3, 8]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 8}, "away": {"ap": 22}},
-    "weather": {"icon": "cloudy", "temperature": 31}
+    "weather": {"icon": "cloudy", "temperature": 31},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=16"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=16"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=16"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1992-NDFB-Penn-State-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 344,
+        "passYards": 164,
+        "passCompletions": 12,
+        "passAttempts": 24,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 1,
+        "rushYards": 180,
+        "rushAttempts": 53,
+        "yardsPerRush": 3.4,
+        "penalties": 4,
+        "penaltyYards": 32,
+        "possession": "33:42",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 238,
+        "passYards": 131,
+        "passCompletions": 7,
+        "passAttempts": 28,
+        "yardsPerPass": 4.7,
+        "interceptionsThrown": 1,
+        "rushYards": 107,
+        "rushAttempts": 40,
+        "yardsPerRush": 2.7,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "possession": "26:18",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -148,11 +1159,70 @@
     },
     "opponentId": "USC",
     "score": {"away": 31, "home": 23},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 10, 7, 7], "home": [10, 6, 7, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 19}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 65}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 65},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=43"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "totalYards": 380,
+        "passYards": 302,
+        "passCompletions": 27,
+        "passAttempts": 41,
+        "yardsPerPass": 7.4,
+        "interceptionsThrown": 1,
+        "rushYards": 78,
+        "rushAttempts": 37,
+        "yardsPerRush": 2.1,
+        "penalties": 4,
+        "penaltyYards": 24,
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 1,
+        "totalYards": 405,
+        "passYards": 75,
+        "passCompletions": 5,
+        "passAttempts": 14,
+        "yardsPerPass": 5.4,
+        "interceptionsThrown": 1,
+        "rushYards": 330,
+        "rushAttempts": 45,
+        "yardsPerRush": 7.3,
+        "penalties": 5,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -173,6 +1243,64 @@
     "nickname": "Cotton Bowl",
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 34}
+    "weather": {"icon": "cloudy", "temperature": 34},
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 3,
+        "totalYards": 165,
+        "passYards": 87,
+        "passCompletions": 7,
+        "passAttempts": 18,
+        "yardsPerPass": 4.8,
+        "interceptionsThrown": 0,
+        "rushYards": 78,
+        "rushAttempts": 33,
+        "yardsPerRush": 2.4,
+        "penalties": 7,
+        "penaltyYards": 42,
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 28,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 12,
+        "totalYards": 439,
+        "passYards": 149,
+        "passCompletions": 9,
+        "passAttempts": 18,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 0,
+        "rushYards": 290,
+        "rushAttempts": 64,
+        "yardsPerRush": 4.5,
+        "penalties": 3,
+        "penaltyYards": 30,
+        "fumblesLost": 3,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1992s.pdf#page=46"]
+      }
+    }
   }
 ]

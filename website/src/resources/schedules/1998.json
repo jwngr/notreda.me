@@ -6,11 +6,119 @@
     "date": "Sat Sep 05, 1998 17:30:00 GMT-0400",
     "opponentId": "MICH",
     "score": {"away": 20, "home": 36},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 10, 0, 7], "home": [3, 3, 17, 13]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 22}, "away": {"ap": 5}},
-    "weather": {"icon": "clear-day", "temperature": 87}
+    "weather": {"icon": "clear-day", "temperature": 87},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Michigan-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 376,
+        "passYards": 96,
+        "passCompletions": 4,
+        "passAttempts": 10,
+        "yardsPerPass": 9.6,
+        "interceptionsThrown": 1,
+        "rushYards": 280,
+        "rushAttempts": 55,
+        "yardsPerRush": 5.1,
+        "penalties": 5,
+        "penaltyYards": 32,
+        "possession": "30:14",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 472,
+        "passYards": 322,
+        "passCompletions": 28,
+        "passAttempts": 44,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 0,
+        "rushYards": 150,
+        "rushAttempts": 38,
+        "yardsPerRush": 3.9,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "possession": "29:46",
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "L",
@@ -24,11 +132,119 @@
     },
     "opponentId": "MSU",
     "score": {"away": 23, "home": 45},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 6, 14], "home": [21, 21, 0, 3]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 10}},
-    "weather": {"icon": "clear-night", "temperature": 66}
+    "weather": {"icon": "clear-night", "temperature": 66},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 451,
+        "passYards": 209,
+        "passCompletions": 12,
+        "passAttempts": 19,
+        "yardsPerPass": 11,
+        "interceptionsThrown": 0,
+        "rushYards": 242,
+        "rushAttempts": 53,
+        "yardsPerRush": 4.6,
+        "penalties": 9,
+        "penaltyYards": 92,
+        "possession": "29:15",
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 1,
+        "totalYards": 323,
+        "passYards": 205,
+        "passCompletions": 13,
+        "passAttempts": 31,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 2,
+        "rushYards": 118,
+        "rushAttempts": 42,
+        "yardsPerRush": 2.8,
+        "penalties": 8,
+        "penaltyYards": 78,
+        "possession": "30:45",
+        "fumblesLost": 1,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "W",
@@ -36,11 +252,119 @@
     "date": "Sat Sep 26, 1998 17:30:00 GMT-0400",
     "opponentId": "PUR",
     "score": {"away": 30, "home": 31},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 10, 3, 3], "home": [0, 14, 7, 10]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 23}},
-    "weather": {"icon": "clear-day", "temperature": 90}
+    "weather": {"icon": "clear-day", "temperature": 90},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 382,
+        "passYards": 199,
+        "passCompletions": 13,
+        "passAttempts": 24,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 0,
+        "rushYards": 183,
+        "rushAttempts": 45,
+        "yardsPerRush": 4.1,
+        "penalties": 5,
+        "penaltyYards": 48,
+        "possession": "30:22",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 384,
+        "passYards": 261,
+        "passCompletions": 24,
+        "passAttempts": 36,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 2,
+        "rushYards": 123,
+        "rushAttempts": 33,
+        "yardsPerRush": 3.7,
+        "penalties": 5,
+        "penaltyYards": 35,
+        "possession": "29:38",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -48,11 +372,119 @@
     "date": "Sat Oct 03, 1998 17:30:00 GMT-0400",
     "opponentId": "STAN",
     "score": {"away": 17, "home": 35},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 0, 14], "home": [21, 7, 7, 0]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 23}},
-    "weather": {"icon": "cloudy", "temperature": 52}
+    "weather": {"icon": "cloudy", "temperature": 52},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Stanford-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 472,
+        "passYards": 163,
+        "passCompletions": 11,
+        "passAttempts": 15,
+        "yardsPerPass": 10.9,
+        "interceptionsThrown": 1,
+        "rushYards": 309,
+        "rushAttempts": 55,
+        "yardsPerRush": 5.6,
+        "penalties": 7,
+        "penaltyYards": 51,
+        "possession": "32:06",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 1,
+        "totalYards": 347,
+        "passYards": 284,
+        "passCompletions": 29,
+        "passAttempts": 50,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 0,
+        "rushYards": 63,
+        "rushAttempts": 29,
+        "yardsPerRush": 2.2,
+        "penalties": 7,
+        "penaltyYards": 45,
+        "possession": "27:54",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -66,11 +498,114 @@
     },
     "opponentId": "ASU",
     "score": {"away": 28, "home": 9},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 7, 7], "home": [0, 3, 0, 6]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 22}},
-    "weather": {"icon": "clear-day", "temperature": 90}
+    "weather": {"icon": "clear-day", "temperature": 90},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Arizona-State-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-at-Arizona-State-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 315,
+        "passYards": 168,
+        "passCompletions": 19,
+        "passAttempts": 30,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 3,
+        "rushYards": 147,
+        "rushAttempts": 37,
+        "yardsPerRush": 4,
+        "penalties": 5,
+        "penaltyYards": 49,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 332,
+        "passYards": 69,
+        "passCompletions": 7,
+        "passAttempts": 13,
+        "yardsPerPass": 5.3,
+        "interceptionsThrown": 0,
+        "rushYards": 263,
+        "rushAttempts": 43,
+        "yardsPerRush": 6.1,
+        "penalties": 13,
+        "penaltyYards": 112,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -78,11 +613,119 @@
     "date": "Sat Oct 24, 1998 17:30:00 GMT-0400",
     "opponentId": "ARMY",
     "score": {"away": 17, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 0, 7], "home": [3, 7, 7, 3]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 18, "bcs": 16}},
-    "weather": {"icon": "clear-day", "temperature": 65}
+    "weather": {"icon": "clear-day", "temperature": 65},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Army-Full-Book.pdf#page=11"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1998-NDFB-Army-Final-Stats.pdf#page=2"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 388,
+        "passYards": 265,
+        "passCompletions": 18,
+        "passAttempts": 32,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 1,
+        "rushYards": 123,
+        "rushAttempts": 32,
+        "yardsPerRush": 3.8,
+        "penalties": 4,
+        "penaltyYards": 43,
+        "possession": "29:00",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 12,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 230,
+        "passYards": 12,
+        "passCompletions": 2,
+        "passAttempts": 6,
+        "yardsPerPass": 2,
+        "interceptionsThrown": 1,
+        "rushYards": 218,
+        "rushAttempts": 49,
+        "yardsPerRush": 4.4,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "possession": "31:00",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -90,11 +733,119 @@
     "date": "Sat Oct 31, 1998 17:30:00 GMT-0500",
     "opponentId": "BAY",
     "score": {"away": 3, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 0, 0], "home": [3, 14, 7, 3]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 16, "bcs": 13}},
-    "weather": {"icon": "cloudy", "temperature": 57}
+    "weather": {"icon": "cloudy", "temperature": 57},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Baylor-Full-Book.pdf#page=14"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 462,
+        "passYards": 133,
+        "passCompletions": 5,
+        "passAttempts": 11,
+        "yardsPerPass": 12.1,
+        "interceptionsThrown": 1,
+        "rushYards": 329,
+        "rushAttempts": 50,
+        "yardsPerRush": 6.6,
+        "penalties": 6,
+        "penaltyYards": 76,
+        "possession": "29:38",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 172,
+        "passYards": 139,
+        "passCompletions": 18,
+        "passAttempts": 30,
+        "yardsPerPass": 4.6,
+        "interceptionsThrown": 0,
+        "rushYards": 33,
+        "rushAttempts": 38,
+        "yardsPerRush": 0.9,
+        "penalties": 9,
+        "penaltyYards": 84,
+        "possession": "30:22",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -108,11 +859,119 @@
     },
     "opponentId": "BC",
     "score": {"away": 31, "home": 26},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 10, 7], "home": [7, 10, 0, 9]},
     "coverage": ["CBS"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 13, "bcs": 12}},
-    "weather": {"icon": "cloudy", "temperature": 46}
+    "weather": {"icon": "cloudy", "temperature": 46},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Boston-College-Full-Book.pdf#page=11"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 491,
+        "passYards": 318,
+        "passCompletions": 22,
+        "passAttempts": 35,
+        "yardsPerPass": 9.1,
+        "interceptionsThrown": 1,
+        "rushYards": 173,
+        "rushAttempts": 40,
+        "yardsPerRush": 4.3,
+        "penalties": 6,
+        "penaltyYards": 47,
+        "possession": "31:25",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 383,
+        "passYards": 210,
+        "passCompletions": 10,
+        "passAttempts": 21,
+        "yardsPerPass": 10,
+        "interceptionsThrown": 0,
+        "rushYards": 173,
+        "rushAttempts": 42,
+        "yardsPerRush": 4.1,
+        "penalties": 7,
+        "penaltyYards": 62,
+        "possession": "28:35",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -126,11 +985,119 @@
     },
     "opponentId": "NAVY",
     "score": {"away": 30, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 13, 3], "home": [0, 0, 0, 0]},
     "coverage": ["CBS"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 12, "bcs": 10}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 54}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 54},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Navy-Full-Book.pdf#page=13"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 0,
+        "totalYards": 239,
+        "passYards": 102,
+        "passCompletions": 7,
+        "passAttempts": 17,
+        "yardsPerPass": 6,
+        "interceptionsThrown": 1,
+        "rushYards": 137,
+        "rushAttempts": 43,
+        "yardsPerRush": 3.2,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "possession": "28:31",
+        "fumblesLost": 3,
+        "fumbles": 6
+      },
+      "away": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 402,
+        "passYards": 159,
+        "passCompletions": 12,
+        "passAttempts": 14,
+        "yardsPerPass": 11.4,
+        "interceptionsThrown": 0,
+        "rushYards": 243,
+        "rushAttempts": 55,
+        "yardsPerRush": 4.4,
+        "penalties": 9,
+        "penaltyYards": 87,
+        "possession": "31:29",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -138,11 +1105,119 @@
     "date": "Sat Nov 21, 1998 16:30:00 GMT-0500",
     "opponentId": "LSU",
     "score": {"away": 36, "home": 39},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 14, 13, 2], "home": [7, 7, 13, 12]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 10, "bcs": 9}},
-    "weather": {"icon": "clear-day", "temperature": 41}
+    "weather": {"icon": "clear-day", "temperature": 41},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-LSU-Full-Book.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 11,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 470,
+        "passYards": 276,
+        "passCompletions": 13,
+        "passAttempts": 21,
+        "yardsPerPass": 13.1,
+        "interceptionsThrown": 1,
+        "rushYards": 194,
+        "rushAttempts": 48,
+        "yardsPerRush": 4,
+        "penalties": 4,
+        "penaltyYards": 35,
+        "possession": "31:24",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 404,
+        "passYards": 256,
+        "passCompletions": 18,
+        "passAttempts": 30,
+        "yardsPerPass": 8.5,
+        "interceptionsThrown": 2,
+        "rushYards": 148,
+        "rushAttempts": 44,
+        "yardsPerRush": 3.4,
+        "penalties": 5,
+        "penaltyYards": 35,
+        "possession": "28:36",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
@@ -156,11 +1231,119 @@
     },
     "opponentId": "USC",
     "score": {"away": 0, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 10, 0]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 9, "bcs": 9}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 54}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 54},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Southern-Cal-Full-Book.pdf#page=11"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 314,
+        "passYards": 188,
+        "passCompletions": 14,
+        "passAttempts": 33,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 2,
+        "rushYards": 126,
+        "rushAttempts": 41,
+        "yardsPerRush": 3.1,
+        "penalties": 10,
+        "penaltyYards": 104,
+        "possession": "31:11",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 217,
+        "passYards": 94,
+        "passCompletions": 7,
+        "passAttempts": 22,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 4,
+        "rushYards": 123,
+        "rushAttempts": 40,
+        "yardsPerRush": 3.1,
+        "penalties": 10,
+        "penaltyYards": 107,
+        "possession": "28:49",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
@@ -181,6 +1364,111 @@
     "nickname": "Gator Bowl",
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 12, "bcs": 12}, "away": {"ap": 17}},
-    "weather": {"temperature": 63, "icon": "unknown"}
+    "weather": {"temperature": 63, "icon": "unknown"},
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 436,
+        "passYards": 242,
+        "passCompletions": 14,
+        "passAttempts": 21,
+        "yardsPerPass": 11.5,
+        "interceptionsThrown": 0,
+        "rushYards": 194,
+        "rushAttempts": 47,
+        "yardsPerRush": 4.1,
+        "penalties": 7,
+        "penaltyYards": 53,
+        "possession": "30:47",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 309,
+        "passYards": 150,
+        "passCompletions": 13,
+        "passAttempts": 24,
+        "yardsPerPass": 6.3,
+        "interceptionsThrown": 0,
+        "rushYards": 159,
+        "rushAttempts": 41,
+        "yardsPerRush": 3.9,
+        "penalties": 6,
+        "penaltyYards": 30,
+        "possession": "29:13",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1998-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ]
+      }
+    }
   }
 ]
