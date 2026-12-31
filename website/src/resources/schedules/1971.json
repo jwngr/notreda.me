@@ -477,7 +477,7 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 13, 1971 16:30:00 GMT-0500",
+    "date": "Sat Nov 13, 1971 13:30:00 GMT-0500",
     "opponentId": "TULN",
     "score": {"away": 7, "home": 21},
     "linescore": {"away": [0, 7, 0, 0], "home": [0, 0, 14, 7]},
@@ -501,7 +501,11 @@
         "rushYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=23"],
         "penaltyYards": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=23"],
         "fumblesLost": ["https://archives.nd.edu/Football/Football-1971s.pdf#page=23"]
-      }
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1971-11-12_v06_045.pdf#page=3",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
     },
     "stats": {
       "home": {
