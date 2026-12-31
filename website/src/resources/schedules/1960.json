@@ -7,7 +7,11 @@
     "score": {"away": 7, "home": 21},
     "linescore": {"away": [], "home": []},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "partly-cloudy-night", "temperature": 65}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 65},
+    "stats": {"home": {}, "away": {"rushYards": 41}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1960s.pdf#page=14"]}
+    }
   },
   {
     "result": "L",
@@ -18,7 +22,17 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Joe Kuharich",
     "rankings": {"home": {"ap": 12}},
-    "weather": {"icon": "clear-night", "temperature": 39}
+    "weather": {"icon": "clear-night", "temperature": 39},
+    "stats": {
+      "home": {"firstDowns": 18, "totalYards": 358},
+      "away": {"firstDowns": 17, "totalYards": 358}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1960s.pdf#page=15"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1960s.pdf#page=15"]
+      }
+    }
   },
   {
     "result": "L",
@@ -73,7 +87,18 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Joe Kuharich",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "rain", "temperature": 46}
+    "weather": {"icon": "rain", "temperature": 46},
+    "stats": {
+      "home": {"firstDowns": 16, "passYards": 165, "rushYards": 175},
+      "away": {"firstDowns": 13, "passYards": 101, "rushYards": 168}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1960s.pdf#page=20"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1960s.pdf#page=20"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1960s.pdf#page=20"]
+      }
+    }
   },
   {
     "result": "L",
@@ -127,6 +152,10 @@
     "score": {"away": 17, "home": 0},
     "linescore": {"away": [], "home": []},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "cloudy", "temperature": 55}
+    "weather": {"icon": "cloudy", "temperature": 55},
+    "stats": {"home": {"totalYards": 74}, "away": {"totalYards": 306}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1960s.pdf#page=13"]}
+    }
   }
 ]

@@ -24,7 +24,14 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 44}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 44},
+    "stats": {"home": {}, "away": {"passYards": 225, "rushYards": 226}},
+    "sources": {
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=11"]
+      }
+    }
   },
   {
     "result": "W",
@@ -61,7 +68,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 1}, "home": {"ap": 10}},
-    "weather": {"temperature": 61, "icon": "unknown"}
+    "weather": {"temperature": 61, "icon": "unknown"},
+    "stats": {"home": {"rushYards": 39}, "away": {}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=12"]}
+    }
   },
   {
     "result": "W",
@@ -72,7 +83,15 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "clear-night", "temperature": 42}
+    "weather": {"icon": "clear-night", "temperature": 42},
+    "stats": {"home": {}, "away": {"firstDowns": 5, "passYards": 28, "rushYards": 36}},
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=20"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=20"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=20"]
+      }
+    }
   },
   {
     "result": "W",
@@ -94,7 +113,17 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "cloudy", "temperature": 36}
+    "weather": {"icon": "cloudy", "temperature": 36},
+    "stats": {
+      "home": {"firstDowns": 17, "totalYards": 425},
+      "away": {"firstDowns": 15, "totalYards": 185}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=22"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1966s.pdf#page=22"]
+      }
+    }
   },
   {
     "result": "T",

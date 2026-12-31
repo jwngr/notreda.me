@@ -13,7 +13,11 @@
     "score": {"away": 31, "home": 7},
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
-    "weather": {"icon": "cloudy", "temperature": 61}
+    "weather": {"icon": "cloudy", "temperature": 61},
+    "stats": {"home": {"rushYards": -51}, "away": {}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=19"]}
+    }
   },
   {
     "result": "W",
@@ -41,7 +45,14 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 6}},
-    "weather": {"temperature": 50, "icon": "unknown"}
+    "weather": {"temperature": 50, "icon": "unknown"},
+    "stats": {"home": {"passYards": 123, "rushYards": 38}, "away": {}},
+    "sources": {
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=21"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=21"]
+      }
+    }
   },
   {
     "result": "W",
@@ -63,7 +74,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 33}
+    "weather": {"icon": "clear-night", "temperature": 33},
+    "stats": {"home": {"totalYards": 482}, "away": {"totalYards": 56}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=24"]}
+    }
   },
   {
     "result": "W",
@@ -74,7 +89,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 46}
+    "weather": {"icon": "clear-night", "temperature": 46},
+    "stats": {"home": {"totalYards": 504}, "away": {}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=25"]}
+    }
   },
   {
     "result": "W",
@@ -113,7 +132,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "snow", "temperature": 21}
+    "weather": {"icon": "snow", "temperature": 21},
+    "stats": {"home": {"rushYards": 197}, "away": {"rushYards": 34}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=30"]}
+    }
   },
   {
     "result": "L",

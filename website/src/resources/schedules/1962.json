@@ -11,9 +11,14 @@
     },
     "opponentId": "OKLA",
     "score": {"away": 13, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 6, 0], "home": [7, 0, 0, 0]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "clear-night", "temperature": 61}
+    "weather": {"icon": "clear-night", "temperature": 61},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=19"],
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=19"]}
+    },
+    "stats": {"home": {}, "away": {"rushYards": 202}}
   },
   {
     "result": "L",
@@ -21,9 +26,10 @@
     "date": "10/06/1962",
     "opponentId": "PUR",
     "score": {"away": 24, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 7, 7], "home": [0, 0, 0, 6]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "fog", "temperature": 49}
+    "weather": {"icon": "fog", "temperature": 49},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=20"]}
   },
   {
     "result": "L",
@@ -37,9 +43,10 @@
     },
     "opponentId": "WIS",
     "score": {"away": 8, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 8], "home": [10, 0, 7, 0]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "clear-night", "temperature": 41}
+    "weather": {"icon": "clear-night", "temperature": 41},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=21"]}
   },
   {
     "result": "L",
@@ -47,9 +54,10 @@
     "date": "10/20/1962",
     "opponentId": "MSU",
     "score": {"away": 31, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [12, 0, 19, 0], "home": [7, 0, 0, 0]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "cloudy", "temperature": 59}
+    "weather": {"icon": "cloudy", "temperature": 59},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=22"]}
   },
   {
     "result": "L",
@@ -66,7 +74,14 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Joe Kuharich",
     "rankings": {"home": {"ap": 3}},
-    "weather": {"icon": "cloudy", "temperature": 36}
+    "weather": {"icon": "cloudy", "temperature": 36},
+    "stats": {"home": {"rushYards": 202}, "away": {"passYards": 190}},
+    "sources": {
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=23"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=23"]
+      }
+    }
   },
   {
     "result": "W",
@@ -74,9 +89,10 @@
     "date": "11/03/1962",
     "opponentId": "NAVY",
     "score": {"away": 12, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 6, 6], "home": [0, 7, 0, 13]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "cloudy", "temperature": 46}
+    "weather": {"icon": "cloudy", "temperature": 46},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=25"]}
   },
   {
     "result": "W",
@@ -106,7 +122,11 @@
     "score": {"away": 12, "home": 35},
     "linescore": {"away": [], "home": []},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "cloudy", "temperature": 38}
+    "weather": {"icon": "cloudy", "temperature": 38},
+    "stats": {"home": {"rushYards": 283}, "away": {"rushYards": 110}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=34"]}
+    }
   },
   {
     "result": "L",

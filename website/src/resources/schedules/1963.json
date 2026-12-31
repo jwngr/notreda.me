@@ -5,10 +5,11 @@
     "date": "09/28/1963",
     "opponentId": "WIS",
     "score": {"away": 14, "home": 9},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 7], "home": [7, 2, 0, 0]},
     "headCoach": "Hugh Devore",
     "rankings": {"away": {"ap": 6}},
-    "weather": {"icon": "clear-night", "temperature": 56}
+    "weather": {"icon": "clear-night", "temperature": 56},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=33"]}
   },
   {
     "result": "L",
@@ -22,8 +23,9 @@
     },
     "opponentId": "PUR",
     "score": {"away": 6, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Hugh Devore"
+    "linescore": {"away": [0, 6, 0, 0], "home": [0, 0, 0, 7]},
+    "headCoach": "Hugh Devore",
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=34"]}
   },
   {
     "result": "W",
@@ -42,9 +44,14 @@
     "date": "10/19/1963",
     "opponentId": "UCLA",
     "score": {"away": 12, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 0, 6], "home": [7, 7, 6, 7]},
     "headCoach": "Hugh Devore",
-    "weather": {"icon": "rain", "temperature": 61}
+    "weather": {"icon": "rain", "temperature": 61},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=37"],
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=37"]}
+    },
+    "stats": {"home": {}, "away": {"rushYards": 72}}
   },
   {
     "result": "L",
@@ -85,10 +92,11 @@
     "date": "11/02/1963",
     "opponentId": "NAVY",
     "score": {"away": 35, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 21, 7], "home": [0, 7, 0, 7]},
     "headCoach": "Hugh Devore",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 40}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 40},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=40"]}
   },
   {
     "result": "L",
@@ -96,10 +104,21 @@
     "date": "11/09/1963",
     "opponentId": "PITT",
     "score": {"away": 27, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [6, 6, 8, 7], "home": [7, 0, 0, 0]},
     "headCoach": "Hugh Devore",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"icon": "fog", "temperature": 37}
+    "weather": {"icon": "fog", "temperature": 37},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=41"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=41"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=41"]
+      }
+    },
+    "stats": {
+      "home": {"passYards": 80, "rushYards": 87},
+      "away": {"passYards": 130, "rushYards": 158}
+    }
   },
   {
     "result": "L",
@@ -116,7 +135,31 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Hugh Devore",
     "rankings": {"home": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 47}
+    "weather": {"icon": "cloudy", "temperature": 47},
+    "stats": {
+      "home": {
+        "totalYards": 233,
+        "passYards": 0,
+        "passCompletions": 1,
+        "passAttempts": 8,
+        "yardsPerPass": 0,
+        "interceptionsThrown": 2
+      },
+      "away": {}
+    },
+    "sources": {
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=26"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=26"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=44"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=44"],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Football/Football-1963s.pdf#page=26",
+          "https://archives.nd.edu/Football/Football-1963s.pdf#page=44"
+        ],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1963s.pdf#page=44"]
+      }
+    }
   },
   {
     "result": "L",

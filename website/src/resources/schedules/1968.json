@@ -7,7 +7,59 @@
     "score": {"away": 21, "home": 45},
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 3}, "away": {"ap": 5}}
+    "rankings": {"home": {"ap": 3}, "away": {"ap": 5}},
+    "stats": {
+      "home": {
+        "firstDowns": 35,
+        "totalYards": 571,
+        "passYards": 214,
+        "passCompletions": 19,
+        "passAttempts": 28,
+        "yardsPerPass": 7.6,
+        "interceptionsThrown": 2,
+        "rushYards": 357,
+        "rushAttempts": 69,
+        "yardsPerRush": 5.2,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 257,
+        "passYards": 172,
+        "passCompletions": 10,
+        "passAttempts": 26,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 0,
+        "rushYards": 85,
+        "rushAttempts": 36,
+        "yardsPerRush": 2.4,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "totalYards": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "passYards": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "passCompletions": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "passAttempts": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "rushYards": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "penalties": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"],
+        "fumbles": ["https://archives.nd.edu/observer/1968-09-23_v03_006.pdf#page=4"]
+      }
+    }
   },
   {
     "result": "L",
@@ -34,7 +86,43 @@
     "score": {"away": 51, "home": 28},
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
-    "rankings": {"away": {"ap": 5}}
+    "rankings": {"away": {"ap": 5}},
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "passYards": 246,
+        "passCompletions": 12,
+        "passAttempts": 27,
+        "yardsPerPass": 9.1,
+        "rushYards": 60,
+        "penaltyYards": 35,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 35,
+        "totalYards": 587,
+        "passYards": 256,
+        "passCompletions": 16,
+        "passAttempts": 26,
+        "yardsPerPass": 9.8,
+        "rushYards": 331,
+        "penaltyYards": 43,
+        "fumblesLost": 0
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1968-10-07_v03_017.pdf#page=8"]
+      }
+    }
   },
   {
     "result": "W",
@@ -44,7 +132,56 @@
     "score": {"away": 7, "home": 27},
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 5}}
+    "rankings": {"home": {"ap": 5}},
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "passYards": 55,
+        "passCompletions": 6,
+        "passAttempts": 18,
+        "yardsPerPass": 3.1,
+        "interceptionsThrown": 2,
+        "rushAttempts": 61,
+        "penalties": 5,
+        "penaltyYards": 35,
+        "fumblesLost": 0,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 20,
+        "totalYards": 276,
+        "passYards": 183,
+        "passCompletions": 12,
+        "passAttempts": 32,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 2,
+        "rushYards": 93,
+        "rushAttempts": 46,
+        "yardsPerRush": 2,
+        "penalties": 7,
+        "penaltyYards": 61,
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1968-10-14_v03_023.pdf#page=8"]
+      }
+    }
   },
   {
     "result": "W",
@@ -54,7 +191,19 @@
     "score": {"away": 8, "home": 58},
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 6}}
+    "rankings": {"home": {"ap": 6}},
+    "stats": {
+      "home": {"totalYards": 673, "rushYards": 461},
+      "away": {"totalYards": 214, "passYards": 124, "interceptionsThrown": 3, "rushYards": 90}
+    },
+    "sources": {
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1968-10-21_v03_029.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1968-10-21_v03_029.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1968-10-21_v03_029.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1968-10-21_v03_029.pdf#page=8"]
+      }
+    }
   },
   {
     "result": "L",
@@ -72,7 +221,58 @@
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 5}},
-    "weather": {"icon": "cloudy", "temperature": 50}
+    "weather": {"icon": "cloudy", "temperature": 50},
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "totalYards": 247,
+        "passYards": 93,
+        "passCompletions": 6,
+        "passAttempts": 11,
+        "yardsPerPass": 8.5,
+        "interceptionsThrown": 2,
+        "rushYards": 154,
+        "rushAttempts": 52,
+        "yardsPerRush": 3,
+        "penalties": 6,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 26,
+        "totalYards": 455,
+        "passYards": 312,
+        "passCompletions": 27,
+        "passAttempts": 43,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 1,
+        "rushYards": 143,
+        "rushAttempts": 46,
+        "yardsPerRush": 3.1,
+        "penalties": 4,
+        "penaltyYards": 47,
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1968-10-28_v03_034.pdf#page=8"]
+      }
+    }
   },
   {
     "result": "W",
@@ -93,7 +293,59 @@
     "score": {"away": 7, "home": 56},
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
-    "rankings": {"home": {"ap": 12}}
+    "rankings": {"home": {"ap": 12}},
+    "stats": {
+      "home": {
+        "firstDowns": 33,
+        "totalYards": 550,
+        "passYards": 172,
+        "passCompletions": 8,
+        "passAttempts": 11,
+        "yardsPerPass": 15.6,
+        "interceptionsThrown": 0,
+        "rushYards": 378,
+        "rushAttempts": 75,
+        "yardsPerRush": 5,
+        "penalties": 6,
+        "penaltyYards": 40,
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 6,
+        "totalYards": 116,
+        "passYards": 101,
+        "passCompletions": 10,
+        "passAttempts": 29,
+        "yardsPerPass": 3.5,
+        "interceptionsThrown": 0,
+        "rushYards": 15,
+        "rushAttempts": 15,
+        "yardsPerRush": 1,
+        "penalties": 1,
+        "penaltyYards": 34,
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1968-11-11_v03_044.pdf#page=8"]
+      }
+    }
   },
   {
     "result": "W",

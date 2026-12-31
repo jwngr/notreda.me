@@ -9,7 +9,59 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 11}},
     "weather": {"icon": "partly-cloudy-day", "temperature": 69},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=7"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=7"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-09-22_v04_005.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "totalYards": 367,
+        "passYards": 88,
+        "passCompletions": 6,
+        "passAttempts": 12,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 3,
+        "rushYards": 279,
+        "rushAttempts": 62,
+        "yardsPerRush": 4.5,
+        "penalties": 2,
+        "penaltyYards": 39,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 15,
+        "totalYards": 146,
+        "passYards": 112,
+        "passCompletions": 10,
+        "passAttempts": 25,
+        "yardsPerPass": 4.5,
+        "interceptionsThrown": 3,
+        "rushYards": 34,
+        "rushAttempts": 41,
+        "yardsPerRush": 0.8,
+        "penalties": 5,
+        "penaltyYards": 46,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
@@ -26,7 +78,59 @@
     "linescore": {"away": [0, 7, 0, 7], "home": [7, 7, 7, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 9}, "home": {"ap": 16}},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=10"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=10"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-09-29_v04_010.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "totalYards": 414,
+        "passYards": 213,
+        "passCompletions": 12,
+        "passAttempts": 20,
+        "yardsPerPass": 10.7,
+        "interceptionsThrown": 1,
+        "rushYards": 201,
+        "rushAttempts": 57,
+        "yardsPerRush": 3.5,
+        "penalties": 12,
+        "penaltyYards": 104,
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 21,
+        "totalYards": 280,
+        "passYards": 153,
+        "passCompletions": 14,
+        "passAttempts": 26,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 1,
+        "rushYards": 127,
+        "rushAttempts": 37,
+        "yardsPerRush": 3.4,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -38,7 +142,59 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 14}},
     "weather": {"icon": "clear-day", "temperature": 71},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=13"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=13"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-10-06_v04_015.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 33,
+        "totalYards": 519,
+        "passYards": 294,
+        "passCompletions": 20,
+        "passAttempts": 33,
+        "yardsPerPass": 8.9,
+        "interceptionsThrown": 2,
+        "rushYards": 225,
+        "rushAttempts": 61,
+        "yardsPerRush": 3.7,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 15,
+        "totalYards": 303,
+        "passYards": 178,
+        "passCompletions": 9,
+        "passAttempts": 25,
+        "yardsPerPass": 7.1,
+        "interceptionsThrown": 2,
+        "rushYards": 125,
+        "rushAttempts": 43,
+        "yardsPerRush": 2.9,
+        "penalties": 5,
+        "penaltyYards": 75,
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -50,7 +206,59 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 15}},
     "weather": {"icon": "partly-cloudy-day", "temperature": 70},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=15"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=15"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "passYards": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "penalties": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-10-13_v04_020.pdf#page=4"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 31,
+        "totalYards": 617,
+        "passYards": 252,
+        "passCompletions": 19,
+        "passAttempts": 29,
+        "yardsPerPass": 8.7,
+        "interceptionsThrown": 2,
+        "rushYards": 365,
+        "rushAttempts": 70,
+        "yardsPerRush": 5.2,
+        "penalties": 6,
+        "penaltyYards": 54,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 160,
+        "passYards": 112,
+        "passCompletions": 11,
+        "passAttempts": 33,
+        "yardsPerPass": 3.4,
+        "interceptionsThrown": 3,
+        "rushYards": 48,
+        "rushAttempts": 29,
+        "yardsPerRush": 1.7,
+        "penalties": 3,
+        "penaltyYards": 41,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "T",
@@ -62,7 +270,59 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 11}, "away": {"ap": 3}},
     "weather": {"icon": "cloudy", "temperature": 52},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=20"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=20"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-10-20_v04_025.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "totalYards": 203,
+        "passYards": 113,
+        "passCompletions": 11,
+        "passAttempts": 19,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 1,
+        "rushYards": 90,
+        "rushAttempts": 50,
+        "yardsPerRush": 1.8,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 15,
+        "totalYards": 219,
+        "passYards": 116,
+        "passCompletions": 11,
+        "passAttempts": 35,
+        "yardsPerPass": 3.3,
+        "interceptionsThrown": 0,
+        "rushYards": 103,
+        "rushAttempts": 43,
+        "yardsPerRush": 2.4,
+        "penalties": 4,
+        "penaltyYards": 37,
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -80,7 +340,44 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 12}},
     "weather": {"icon": "partly-cloudy-night", "temperature": 67},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=21"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=21"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "passYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-10-27_v04_030.pdf#page=4"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 13,
+        "passYards": 81,
+        "passCompletions": 10,
+        "passAttempts": 23,
+        "yardsPerPass": 3.5,
+        "interceptionsThrown": 3,
+        "rushYards": 114,
+        "penaltyYards": 22,
+        "fumblesLost": 2
+      },
+      "away": {
+        "firstDowns": 23,
+        "passYards": 108,
+        "passCompletions": 7,
+        "passAttempts": 12,
+        "yardsPerPass": 9,
+        "interceptionsThrown": 2,
+        "rushYards": 384,
+        "penaltyYards": 85,
+        "fumblesLost": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -92,7 +389,59 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 10}},
     "weather": {"icon": "cloudy", "temperature": 49},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=22"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=22"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-11-03_v04_035.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 29,
+        "totalYards": 720,
+        "passYards": 123,
+        "passCompletions": 3,
+        "passAttempts": 8,
+        "yardsPerPass": 15.4,
+        "interceptionsThrown": 0,
+        "rushYards": 597,
+        "rushAttempts": 91,
+        "yardsPerRush": 6.6,
+        "penalties": 6,
+        "penaltyYards": 70,
+        "fumblesLost": 3,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 5,
+        "totalYards": 93,
+        "passYards": 74,
+        "passCompletions": 11,
+        "passAttempts": 32,
+        "yardsPerPass": 2.3,
+        "interceptionsThrown": 3,
+        "rushYards": 19,
+        "rushAttempts": 22,
+        "yardsPerRush": 0.9,
+        "penalties": 0,
+        "penaltyYards": 0,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -110,7 +459,59 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 8}},
     "weather": {"icon": "cloudy", "temperature": 49},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=25"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=25"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "passYards": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "penalties": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-11-10_v04_040.pdf#page=4"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "totalYards": 188,
+        "passYards": 122,
+        "passCompletions": 13,
+        "passAttempts": 29,
+        "yardsPerPass": 4.2,
+        "interceptionsThrown": 1,
+        "rushYards": 66,
+        "rushAttempts": 31,
+        "yardsPerRush": 2.1,
+        "penalties": 6,
+        "penaltyYards": 52,
+        "fumblesLost": 2,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 27,
+        "totalYards": 481,
+        "passYards": 126,
+        "passCompletions": 9,
+        "passAttempts": 15,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 0,
+        "rushYards": 355,
+        "rushAttempts": 79,
+        "yardsPerRush": 4.5,
+        "penalties": 5,
+        "penaltyYards": 59,
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -129,7 +530,44 @@
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 9}},
     "weather": {"icon": "clear-night", "temperature": 29},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=26"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=26"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "passYards": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-11-17_v04_044.pdf#page=4"]
+      }
+    },
+    "stats": {
+      "home": {
+        "totalYards": 240,
+        "passYards": 169,
+        "passCompletions": 12,
+        "passAttempts": 30,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 4,
+        "rushYards": 71,
+        "rushAttempts": 42,
+        "yardsPerRush": 1.7
+      },
+      "away": {
+        "totalYards": 409,
+        "passYards": 176,
+        "passCompletions": 12,
+        "passAttempts": 29,
+        "yardsPerPass": 6.1,
+        "interceptionsThrown": 3,
+        "rushYards": 233,
+        "rushAttempts": 60,
+        "yardsPerRush": 3.9
+      }
+    }
   },
   {
     "result": "W",
@@ -137,11 +575,63 @@
     "date": "Sat Nov 22, 1969 16:30:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 6, "home": 13},
-    "linescore": {"away": [0, 0, 3, 3], "home": [7, 6, 0, 0]},
+    "linescore": {"away": [0, 3, 0, 3], "home": [7, 6, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 8}},
     "weather": {"icon": "cloudy", "temperature": 48},
-    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1969s.pdf#page=27"]}
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "totalYards": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "passCompletions": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "passAttempts": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "penalties": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"],
+        "fumbles": ["https://archives.nd.edu/observer/1969-11-24_v04_049.pdf#page=12"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "totalYards": 414,
+        "passYards": 144,
+        "passCompletions": 11,
+        "passAttempts": 21,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 2,
+        "rushYards": 270,
+        "rushAttempts": 77,
+        "yardsPerRush": 3.5,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 3,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 230,
+        "passYards": 159,
+        "passCompletions": 13,
+        "passAttempts": 37,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 1,
+        "rushYards": 71,
+        "rushAttempts": 28,
+        "yardsPerRush": 2.5,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "L",
