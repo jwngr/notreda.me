@@ -107,7 +107,8 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1947 game chapter, p. 293, Statistics table"
-        ]
+        ],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=34"]
       }
     },
     "stats": {
@@ -119,7 +120,8 @@
         "firstDowns": 22,
         "passYards": 28,
         "passCompletions": 4,
-        "passAttempts": 10
+        "passAttempts": 10,
+        "rushYards": 361
       },
       "away": {
         "interceptionsThrown": 3,

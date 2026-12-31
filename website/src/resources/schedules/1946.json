@@ -115,6 +115,14 @@
         ],
         "fumblesLost": [
           "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1946 game chapter, p. 283, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 283, right page, Statistics table beneath the 0–0 linescore and officials",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1946 game chapter, p. 283, Statistics table"
         ]
       }
     },
@@ -127,7 +135,9 @@
         "passCompletions": 5,
         "interceptionsThrown": 4,
         "fumbles": 5,
-        "fumblesLost": 3
+        "fumblesLost": 3,
+        "penalties": 1,
+        "penaltyYards": 5
       },
       "away": {
         "firstDowns": 9,
@@ -137,7 +147,9 @@
         "passCompletions": 4,
         "interceptionsThrown": 2,
         "fumbles": 3,
-        "fumblesLost": 2
+        "fumblesLost": 2,
+        "penalties": 2,
+        "penaltyYards": 30
       }
     }
   },

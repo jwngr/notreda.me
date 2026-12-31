@@ -113,6 +113,15 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1935 game chapter, p. 177, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1935 game chapter, p. 177, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1935 game chapter, p. 177, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1935 game chapter, p. 177, Statistics table"
         ]
       }
     },
@@ -122,14 +131,20 @@
         "rushYards": 140,
         "passYards": 110,
         "passCompletions": 9,
-        "passAttempts": 24
+        "passAttempts": 24,
+        "fumbles": 2,
+        "penalties": 3,
+        "penaltyYards": 15
       },
       "away": {
         "firstDowns": 4,
         "rushYards": 134,
         "passYards": 40,
         "passCompletions": 1,
-        "passAttempts": 4
+        "passAttempts": 4,
+        "fumbles": 1,
+        "penalties": 1,
+        "penaltyYards": 15
       }
     }
   },

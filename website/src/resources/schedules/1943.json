@@ -121,6 +121,23 @@
         "passCompletions": [
           "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table"
+        ],
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, The Big Game: 1913–1947 (University of Notre Dame Archives copy), Printed p. 250, left page, Statistics table above the 1944 heading",
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1943 game chapter, p. 250, Statistics table",
+          "https://archives.nd.edu/Football/Football-1943s.pdf#page=14"
         ]
       }
     },
@@ -130,14 +147,22 @@
         "rushYards": 237,
         "passYards": 176,
         "passAttempts": 16,
-        "passCompletions": 8
+        "passCompletions": 8,
+        "fumbles": 1,
+        "penalties": 6,
+        "penaltyYards": 55,
+        "interceptionsThrown": 1
       },
       "away": {
         "firstDowns": 9,
         "rushYards": 114,
         "passYards": 36,
         "passAttempts": 10,
-        "passCompletions": 4
+        "passCompletions": 4,
+        "fumbles": 6,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "interceptionsThrown": 3
       }
     }
   },

@@ -94,12 +94,50 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "fumblesLost": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
+        ],
+        "rushAttempts": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1936 game chapter, p. 184, Statistics table"
         ]
       }
     },
     "stats": {
-      "home": {"passYards": 54, "passCompletions": 2, "passAttempts": 5},
-      "away": {"passYards": 105, "passCompletions": 9, "passAttempts": 16}
+      "home": {
+        "passYards": 54,
+        "passCompletions": 2,
+        "passAttempts": 5,
+        "fumbles": 1,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "fumblesLost": 0,
+        "interceptionsThrown": 1,
+        "rushAttempts": 50
+      },
+      "away": {
+        "passYards": 105,
+        "passCompletions": 9,
+        "passAttempts": 16,
+        "fumbles": 5,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 2,
+        "interceptionsThrown": 4,
+        "rushAttempts": 36
+      }
     }
   },
   {

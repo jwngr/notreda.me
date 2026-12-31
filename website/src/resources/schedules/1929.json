@@ -125,12 +125,42 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1929 game chapter, p. 128, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1929 game chapter, p. 128, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1929 game chapter, p. 128, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1929 game chapter, p. 128, Statistics table"
+        ],
+        "fumblesLost": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1929 game chapter, p. 128, Statistics table"
         ]
       }
     },
     "stats": {
-      "home": {"firstDowns": 7, "rushYards": 108, "passCompletions": 0, "passAttempts": 4},
-      "away": {"firstDowns": 5, "rushYards": 137, "passCompletions": 0, "passAttempts": 7}
+      "home": {
+        "firstDowns": 7,
+        "rushYards": 108,
+        "passCompletions": 0,
+        "passAttempts": 4,
+        "fumbles": 3,
+        "penalties": 5,
+        "penaltyYards": 35,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 5,
+        "rushYards": 137,
+        "passCompletions": 0,
+        "passAttempts": 7,
+        "fumbles": 1,
+        "penalties": 3,
+        "penaltyYards": 25,
+        "fumblesLost": 0
+      }
     }
   }
 ]

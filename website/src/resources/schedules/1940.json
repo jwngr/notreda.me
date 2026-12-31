@@ -84,6 +84,21 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "fumblesLost": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
         ]
       }
     },
@@ -93,14 +108,24 @@
         "rushYards": 69,
         "passYards": 2,
         "passCompletions": 1,
-        "passAttempts": 8
+        "passAttempts": 8,
+        "fumbles": 3,
+        "penalties": 5,
+        "penaltyYards": 65,
+        "fumblesLost": 2,
+        "interceptionsThrown": 1
       },
       "away": {
         "firstDowns": 15,
         "rushYards": 167,
         "passYards": 78,
         "passCompletions": 6,
-        "passAttempts": 19
+        "passAttempts": 19,
+        "fumbles": 1,
+        "penalties": 1,
+        "penaltyYards": 15,
+        "fumblesLost": 0,
+        "interceptionsThrown": 4
       }
     }
   },
