@@ -5,8 +5,11 @@
     "date": "10/02/1915",
     "opponentId": "ALMA",
     "score": {"away": 0, "home": 32},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 0, 0], "home": [6, 7, 6, 13]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0005.pdf#page=14"]
+    }
   },
   {
     "result": "W",
@@ -14,8 +17,11 @@
     "date": "10/09/1915",
     "opponentId": "HASK",
     "score": {"away": 0, "home": 34},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 0, 0], "home": [13, 7, 0, 14]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0006.pdf#page=15"]
+    }
   },
   {
     "result": "L",
@@ -29,8 +35,9 @@
     },
     "opponentId": "NEB",
     "score": {"away": 19, "home": 20},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [6, 7, 0, 6], "home": [0, 7, 6, 7]},
+    "headCoach": "Jesse Harper",
+    "sources": {"linescore": ["https://www.huskermax.com/games/1915/04notredame15.html"]}
   },
   {
     "result": "W",
@@ -38,8 +45,11 @@
     "date": "10/30/1915",
     "opponentId": "SD",
     "score": {"away": 0, "home": 6},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 6, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0009.pdf#page=14"]
+    }
   },
   {
     "result": "W",
@@ -68,8 +78,49 @@
     "location": {"city": "Omaha", "state": "NE", "coordinates": [41.250907, -95.938403]},
     "opponentId": "CREI",
     "score": {"away": 41, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [14, 7, 13, 7], "home": [0, 0, 0, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0011.pdf#page=14"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0011.pdf#page=15"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0011.pdf#page=15"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0011.pdf#page=15"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0011.pdf#page=15"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0011.pdf#page=15"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0011.pdf#page=15"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 8,
+        "passYards": 56,
+        "passCompletions": 6,
+        "passAttempts": 25,
+        "yardsPerPass": 2.2,
+        "penaltyYards": 15
+      },
+      "away": {
+        "firstDowns": 25,
+        "passYards": 42,
+        "passCompletions": 3,
+        "passAttempts": 9,
+        "yardsPerPass": 4.7,
+        "penaltyYards": 80
+      }
+    }
   },
   {
     "result": "W",
@@ -83,8 +134,46 @@
     },
     "opponentId": "TEX",
     "score": {"away": 36, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [10, 6, 13, 7], "home": [0, 0, 7, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=13"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"
+        ],
+        "penalties": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"
+        ],
+        "fumbles": ["https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 3, "penaltyYards": 30, "fumbles": 4},
+      "away": {
+        "passYards": 0,
+        "passCompletions": 0,
+        "passAttempts": 11,
+        "yardsPerPass": 0,
+        "penalties": 6,
+        "penaltyYards": 107
+      }
+    }
   },
   {
     "result": "W",
@@ -98,7 +187,10 @@
     },
     "opponentId": "RICE",
     "score": {"away": 55, "home": 2},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [14, 0, 28, 13], "home": [0, 2, 0, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0049/VOL_0049_ISSUE_0013.pdf#page=14"]
+    }
   }
 ]

@@ -25,8 +25,11 @@
     },
     "opponentId": "WIS",
     "score": {"away": 0, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0051/VOL_0051_ISSUE_0004.pdf#page=15"]
+    }
   },
   {
     "result": "L",
@@ -45,8 +48,15 @@
     "sources": {
       "linescore": [
         "University of Notre Dame Archives, 1917 Nebraska game, “Nebraska Downs Notre Dame 7-0,” score by periods"
-      ]
-    }
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2020/09/2020-Football-Media-Guide.pdf#page=101",
+          "https://storage.googleapis.com/huskers-com-prod/2023/06/08/Sf6bnowATwx1pOmNCyzwAU1Wyc3BPWKh7iCVo59o.pdf#page=8"
+        ]
+      }
+    },
+    "stats": {"home": {}, "away": {"firstDowns": 2}}
   },
   {
     "result": "W",
@@ -109,8 +119,17 @@
     "date": "11/17/1917",
     "opponentId": "MSU",
     "score": {"away": 0, "home": 23},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 0, 7, 9]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0051/VOL_0051_ISSUE_0009.pdf#page=15"],
+      "stats": {
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0051/VOL_0051_ISSUE_0009.pdf#page=15"
+        ]
+      }
+    },
+    "stats": {"home": {"passCompletions": 1}, "away": {}}
   },
   {
     "result": "W",
@@ -124,7 +143,19 @@
     },
     "opponentId": "W&J",
     "score": {"away": 3, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 3, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1917s.pdf#page=27"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1917s.pdf#page=26"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1917s.pdf#page=26"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1917s.pdf#page=26"]
+      }
+    },
+    "stats": {
+      "home": {"passAttempts": 19},
+      "away": {"firstDowns": 3, "passCompletions": 0, "passAttempts": 3}
+    }
   }
 ]

@@ -47,8 +47,11 @@
     },
     "opponentId": "PITT",
     "score": {"away": 3, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "John L. Marks"
+    "linescore": {"away": [0, 0, 0, 3], "home": [0, 0, 0, 0]},
+    "headCoach": "John L. Marks",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0046/VOL_0046_ISSUE_0008.pdf#page=15"]
+    }
   },
   {
     "result": "W",

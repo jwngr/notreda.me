@@ -8,9 +8,10 @@
     "sources": {
       "score": [
         "https://fightingirish.com/news/2018/08/08/m-footbl-archive-m-footbl-sched-1921-html"
-      ]
+      ],
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0002.pdf#page=15"]
     },
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [35, 7, 14, 0]},
     "headCoach": "Knute Rockne"
   },
   {
@@ -34,17 +35,19 @@
     },
     "opponentId": "IOWA",
     "score": {"away": 7, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [10, 0, 0, 0]},
     "headCoach": "Knute Rockne",
     "stats": {
       "home": {"firstDowns": 18, "passCompletions": 1},
-      "away": {"firstDowns": 21, "passCompletions": 15}
+      "away": {"firstDowns": 21, "passCompletions": 15, "passAttempts": 21}
     },
     "sources": {
       "stats": {
         "firstDowns": ["https://archives.nd.edu/Football/Football-1921.pdf#page=11"],
-        "passCompletions": ["https://archives.nd.edu/Football/Football-1921.pdf#page=11"]
-      }
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1921.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1921.pdf#page=11"]
+      },
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0004.pdf#page=16"]
     }
   },
   {
@@ -59,8 +62,20 @@
     },
     "opponentId": "PUR",
     "score": {"away": 33, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [9, 21, 3, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0005.pdf#page=15"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0005.pdf#page=12"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0005.pdf#page=12"
+        ]
+      }
+    },
+    "stats": {"home": {"firstDowns": 3}, "away": {"passAttempts": 2}}
   },
   {
     "result": "W",
@@ -88,13 +103,14 @@
     },
     "opponentId": "IND",
     "score": {"away": 7, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 7, 7, 14]},
     "headCoach": "Knute Rockne",
     "sources": {
       "location": [
         "University of Notre Dame Archives, Football Review of 1921, Indiana game report, opening paragraph",
         "https://en.wikipedia.org/wiki/Washington_Park_(Indianapolis)"
-      ]
+      ],
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0007.pdf#page=15"]
     }
   },
   {
@@ -114,7 +130,43 @@
     "sources": {
       "linescore": [
         "University of Notre Dame Archives, Army–Notre Dame series history, 1921 chapter, box score by quarter"
-      ]
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0008.pdf#page=3"
+        ],
+        "passYards": ["https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0008.pdf#page=3"],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0008.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0008.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0008.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0055/VOL_0055_ISSUE_0008.pdf#page=3"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 2,
+        "passYards": 8,
+        "passCompletions": 1,
+        "passAttempts": 5,
+        "yardsPerPass": 1.6,
+        "penaltyYards": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "passYards": 165,
+        "passCompletions": 7,
+        "passAttempts": 10,
+        "yardsPerPass": 16.5,
+        "penaltyYards": 70
+      }
     }
   },
   {

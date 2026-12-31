@@ -34,7 +34,45 @@
     "sources": {
       "linescore": [
         "University of Notre Dame Archives, 1919 Nebraska game, “Cornhuskers Bow to Notre Dame, 14 to 9,” score by periods"
-      ]
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0005.pdf#page=18"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0005.pdf#page=18"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0005.pdf#page=18"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0005.pdf#page=18"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0005.pdf#page=18"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0005.pdf#page=18"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 7,
+        "passYards": 10,
+        "passCompletions": 1,
+        "passAttempts": 4,
+        "yardsPerPass": 2.5,
+        "penaltyYards": 39
+      },
+      "away": {
+        "firstDowns": 8,
+        "passYards": 117,
+        "passCompletions": 5,
+        "passAttempts": 8,
+        "yardsPerPass": 14.6,
+        "penaltyYards": 60
+      }
     }
   },
   {
@@ -67,7 +105,45 @@
       "location": [
         "University of Notre Dame Archives, Notre Dame Record, 1919, p. 4, Indiana game report",
         "https://en.wikipedia.org/wiki/Washington_Park_(Indianapolis)"
-      ]
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0007.pdf#page=18"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0007.pdf#page=18"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0007.pdf#page=18"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0007.pdf#page=18"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0007.pdf#page=18"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0007.pdf#page=18"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "passYards": 47,
+        "passCompletions": 3,
+        "passAttempts": 6,
+        "yardsPerPass": 7.8,
+        "penaltyYards": 30
+      },
+      "away": {
+        "firstDowns": 1,
+        "passYards": 5,
+        "passCompletions": 1,
+        "passAttempts": 3,
+        "yardsPerPass": 1.7,
+        "penaltyYards": 10
+      }
     }
   },
   {
@@ -96,8 +172,20 @@
     "date": "11/15/1919",
     "opponentId": "MSU",
     "score": {"away": 0, "home": 13},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 6, 0, 7]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0009.pdf#page=18"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0009.pdf#page=17"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0009.pdf#page=17"
+        ]
+      }
+    },
+    "stats": {"home": {}, "away": {"firstDowns": 3, "passCompletions": 0}}
   },
   {
     "result": "W",
@@ -111,8 +199,53 @@
     },
     "opponentId": "PUR",
     "score": {"away": 33, "home": 13},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 13, 6, 14], "home": [7, 0, 0, 6]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"
+        ],
+        "totalYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0053/VOL_0053_ISSUE_0010.pdf#page=19"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 8,
+        "totalYards": 184,
+        "passYards": 35,
+        "passCompletions": 2,
+        "passAttempts": 5,
+        "yardsPerPass": 7,
+        "penaltyYards": 0
+      },
+      "away": {
+        "firstDowns": 29,
+        "totalYards": 497,
+        "passYards": 162,
+        "passCompletions": 12,
+        "passAttempts": 20,
+        "yardsPerPass": 8.1
+      }
+    }
   },
   {
     "result": "W",

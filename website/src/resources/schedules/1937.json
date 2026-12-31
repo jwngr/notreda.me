@@ -20,9 +20,12 @@
     },
     "opponentId": "ILL",
     "score": {"away": 0, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Elmer Layden",
-    "weather": {"temperature": 46, "icon": "unknown"}
+    "weather": {"temperature": 46, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0004.pdf#page=19"]
+    }
   },
   {
     "result": "L",
@@ -31,8 +34,17 @@
     "location": {"city": "Pittsburgh", "state": "PA", "coordinates": [40.438739, -80.00268]},
     "opponentId": "CAR",
     "score": {"away": 7, "home": 9},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 6, 3, 0]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0005.pdf#page=19"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0005.pdf#page=19"
+        ]
+      }
+    },
+    "stats": {"home": {"firstDowns": 2}, "away": {"firstDowns": 15}}
   },
   {
     "result": "W",
@@ -40,8 +52,24 @@
     "date": "10/23/1937",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 9},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 0, 0, 9]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0006.pdf#page=19"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0006.pdf#page=23"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0006.pdf#page=23"
+        ],
+        "fumbles": ["https://archives.nd.edu/Scholastic/VOL_0071/VOL_0071_ISSUE_0006.pdf#page=23"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 9, "passAttempts": 1, "fumbles": 7},
+      "away": {"firstDowns": 6, "passAttempts": 2, "fumbles": 4}
+    }
   },
   {
     "result": "W",

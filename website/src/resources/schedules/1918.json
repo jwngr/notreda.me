@@ -30,8 +30,11 @@
     "date": "11/09/1918",
     "opponentId": "GRTLK",
     "score": {"away": 7, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 7, 0], "home": [7, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0052/VOL_0052_ISSUE_0006.pdf#page=12"]
+    }
   },
   {
     "result": "L",
@@ -46,7 +49,11 @@
     "opponentId": "MSU",
     "score": {"away": 7, "home": 13},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {"firstDowns": ["https://archives.nd.edu/Football/Football-1918s.pdf#page=2"]}
+    },
+    "stats": {"home": {"firstDowns": 12}, "away": {"firstDowns": 16}}
   },
   {
     "result": "W",
@@ -75,7 +82,12 @@
     },
     "opponentId": "NEB",
     "score": {"away": 0, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": ["https://www.huskermax.com/game/1918-notre-dame-football/"],
+      "stats": {"firstDowns": ["https://archives.nd.edu/Football/Football-1918s.pdf#page=2"]}
+    },
+    "stats": {"home": {"firstDowns": 0}, "away": {"firstDowns": 12}}
   }
 ]

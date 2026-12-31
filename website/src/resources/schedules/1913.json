@@ -14,8 +14,11 @@
     "date": "10/18/1913",
     "opponentId": "SD",
     "score": {"away": 7, "home": 20},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 0, 10, 10]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0047/VOL_0047_ISSUE_0005.pdf#page=15"]
+    }
   },
   {
     "result": "W",

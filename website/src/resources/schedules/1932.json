@@ -6,7 +6,47 @@
     "opponentId": "HASK",
     "score": {"away": 0, "home": 73},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "passYards": 125,
+        "passCompletions": 4,
+        "passAttempts": 7,
+        "yardsPerPass": 17.9,
+        "interceptionsThrown": 0,
+        "penalties": 10,
+        "penaltyYards": 70,
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 3,
+        "passYards": 0,
+        "passCompletions": 0,
+        "passAttempts": 5,
+        "yardsPerPass": 0,
+        "interceptionsThrown": 1,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -15,7 +55,47 @@
     "opponentId": "DRKE",
     "score": {"away": 0, "home": 62},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 8,
+        "passYards": 65,
+        "passCompletions": 3,
+        "passAttempts": 8,
+        "yardsPerPass": 8.1,
+        "interceptionsThrown": 0,
+        "penalties": 10,
+        "penaltyYards": 110,
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 3,
+        "passYards": 20,
+        "passCompletions": 2,
+        "passAttempts": 5,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 2,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -24,7 +104,47 @@
     "opponentId": "CAR",
     "score": {"away": 0, "home": 42},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "passYards": 97,
+        "passCompletions": 6,
+        "passAttempts": 11,
+        "yardsPerPass": 8.8,
+        "interceptionsThrown": 0,
+        "penalties": 7,
+        "penaltyYards": 60,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 4,
+        "passYards": 31,
+        "passCompletions": 5,
+        "passAttempts": 11,
+        "yardsPerPass": 2.8,
+        "interceptionsThrown": 1,
+        "penalties": 2,
+        "penaltyYards": 30,
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
@@ -39,7 +159,44 @@
     "opponentId": "PITT",
     "score": {"away": 0, "home": 12},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 6,
+        "passAttempts": 3,
+        "interceptionsThrown": 2,
+        "penalties": 7,
+        "penaltyYards": 45,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 16,
+        "passYards": 90,
+        "passCompletions": 10,
+        "passAttempts": 29,
+        "yardsPerPass": 3.1,
+        "interceptionsThrown": 2,
+        "penalties": 10,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -54,7 +211,47 @@
     "opponentId": "KU",
     "score": {"away": 24, "home": 6},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 7,
+        "passYards": 92,
+        "passCompletions": 4,
+        "passAttempts": 9,
+        "yardsPerPass": 10.2,
+        "interceptionsThrown": 1,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "fumblesLost": 1,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 11,
+        "passYards": 0,
+        "passCompletions": 0,
+        "passAttempts": 4,
+        "yardsPerPass": 0,
+        "interceptionsThrown": 1,
+        "penalties": 5,
+        "penaltyYards": 65,
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -63,7 +260,47 @@
     "opponentId": "NW",
     "score": {"away": 0, "home": 21},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 10,
+        "passYards": 80,
+        "passCompletions": 4,
+        "passAttempts": 10,
+        "yardsPerPass": 8,
+        "interceptionsThrown": 1,
+        "penalties": 6,
+        "penaltyYards": 60,
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 8,
+        "passYards": 52,
+        "passCompletions": 4,
+        "passAttempts": 20,
+        "yardsPerPass": 2.6,
+        "interceptionsThrown": 4,
+        "penalties": 5,
+        "penaltyYards": 55,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -72,7 +309,47 @@
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 12},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "passYards": 38,
+        "passCompletions": 2,
+        "passAttempts": 7,
+        "yardsPerPass": 5.4,
+        "interceptionsThrown": 1,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 4,
+        "passYards": 21,
+        "passCompletions": 2,
+        "passAttempts": 11,
+        "yardsPerPass": 1.9,
+        "interceptionsThrown": 4,
+        "penalties": 3,
+        "penaltyYards": 20,
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -121,7 +398,8 @@
         ],
         "fumblesLost": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1932 game chapter, p. 149, Statistics table"
-        ]
+        ],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
       }
     },
     "stats": {
@@ -133,7 +411,8 @@
         "fumbles": 3,
         "penalties": 4,
         "penaltyYards": 50,
-        "fumblesLost": 3
+        "fumblesLost": 3,
+        "interceptionsThrown": 0
       },
       "away": {
         "firstDowns": 5,
@@ -143,7 +422,8 @@
         "fumbles": 2,
         "penalties": 5,
         "penaltyYards": 25,
-        "fumblesLost": 2
+        "fumblesLost": 2,
+        "interceptionsThrown": 3
       }
     }
   },
@@ -160,6 +440,46 @@
     "opponentId": "USC",
     "score": {"away": 0, "home": 13},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1932.pdf#page=64"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 6,
+        "passYards": 13,
+        "passCompletions": 1,
+        "passAttempts": 8,
+        "yardsPerPass": 1.6,
+        "interceptionsThrown": 0,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "fumblesLost": 0,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 13,
+        "passYards": 113,
+        "passCompletions": 7,
+        "passAttempts": 17,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 2,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   }
 ]

@@ -5,8 +5,67 @@
     "date": "10/03/1936",
     "opponentId": "CAR",
     "score": {"away": 7, "home": 21},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 7, 14, 0]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "interceptionsThrown": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "penalties": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "fumblesLost": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"
+        ],
+        "fumbles": ["https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0003.pdf#page=17"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "passYards": 24,
+        "passCompletions": 3,
+        "passAttempts": 6,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 1,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 7,
+        "passYards": 145,
+        "passCompletions": 9,
+        "passAttempts": 18,
+        "yardsPerPass": 8.1,
+        "interceptionsThrown": 1,
+        "penalties": 1,
+        "penaltyYards": 20,
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -15,7 +74,24 @@
     "opponentId": "WASHU",
     "score": {"away": 6, "home": 14},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0004.pdf#page=23"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0004.pdf#page=23"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0070/VOL_0070_ISSUE_0004.pdf#page=23"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 19},
+      "away": {"firstDowns": 4, "passCompletions": 5, "passAttempts": 13}
+    }
   },
   {
     "result": "W",

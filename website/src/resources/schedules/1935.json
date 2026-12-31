@@ -16,7 +16,15 @@
     "opponentId": "CAR",
     "score": {"away": 14, "home": 3},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0069/VOL_0069_ISSUE_0003.pdf#page=19"
+        ]
+      }
+    },
+    "stats": {"home": {"firstDowns": 4}, "away": {"firstDowns": 19}}
   },
   {
     "result": "W",
@@ -155,6 +163,23 @@
     "opponentId": "USC",
     "score": {"away": 13, "home": 20},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0069/VOL_0069_ISSUE_0009.pdf#page=14"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0069/VOL_0069_ISSUE_0009.pdf#page=14"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0069/VOL_0069_ISSUE_0009.pdf#page=14"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 10, "passYards": 118, "penaltyYards": 25},
+      "away": {"firstDowns": 13, "passYards": 117, "penaltyYards": 0}
+    }
   }
 ]

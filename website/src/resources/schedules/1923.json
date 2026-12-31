@@ -95,12 +95,27 @@
         ],
         "passAttempts": [
           "University of Notre Dame Archives, Dan Daniel, ‘Princeton Eleven Meets Waterloo,’ New York Herald, Princeton, Oct. 20, 1923, ‘Figures Showing How Hoosiers Beat Tigers’"
+        ],
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0057/VOL_0057_ISSUE_0002.pdf#page=62"
         ]
       }
     },
     "stats": {
-      "home": {"passYards": 39, "totalYards": 101, "passCompletions": 5, "passAttempts": 21},
-      "away": {"passYards": 66, "totalYards": 462, "passCompletions": 4, "passAttempts": 8}
+      "home": {
+        "passYards": 39,
+        "totalYards": 101,
+        "passCompletions": 5,
+        "passAttempts": 21,
+        "firstDowns": 4
+      },
+      "away": {
+        "passYards": 66,
+        "totalYards": 462,
+        "passCompletions": 4,
+        "passAttempts": 8,
+        "firstDowns": 28
+      }
     }
   },
   {
@@ -164,7 +179,15 @@
     "opponentId": "BUT",
     "score": {"away": 7, "home": 34},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0057/VOL_0057_ISSUE_0004.pdf#page=58"
+        ]
+      }
+    },
+    "stats": {"home": {"firstDowns": 24}, "away": {"firstDowns": 4}}
   },
   {
     "result": "W",
