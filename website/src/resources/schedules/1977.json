@@ -11,11 +11,12 @@
     },
     "opponentId": "PITT",
     "score": {"away": 19, "home": 9},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 0, 13], "home": [7, 2, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 3}, "home": {"ap": 7}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 69}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 69},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=6"]}
   },
   {
     "result": "L",
@@ -29,10 +30,26 @@
     },
     "opponentId": "MISS",
     "score": {"away": 13, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 6], "home": [3, 7, 0, 10]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 3}},
-    "weather": {"icon": "clear-day", "temperature": 87}
+    "weather": {"icon": "clear-day", "temperature": 87},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=7"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1977-09-19_v12_015.pdf#page=12"],
+        "totalYards": [
+          "https://archives.nd.edu/observer/1977-09-19_v12_015.pdf#page=12",
+          "https://archives.nd.edu/Football/Football-1977s.pdf#page=7"
+        ],
+        "passYards": ["https://archives.nd.edu/observer/1977-09-19_v12_015.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/observer/1977-09-19_v12_015.pdf#page=12"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 17, "totalYards": 351, "passYards": 194, "rushYards": 157},
+      "away": {"firstDowns": 19, "totalYards": 274}
+    }
   },
   {
     "result": "W",
@@ -46,10 +63,21 @@
     },
     "opponentId": "PUR",
     "score": {"away": 31, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 0, 17], "home": [10, 14, 0, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 11}},
-    "weather": {"temperature": 75, "icon": "unknown"}
+    "weather": {"temperature": 75, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=9"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1977-09-26_v12_020.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1977-09-26_v12_020.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {"totalYards": 403, "passYards": 351},
+      "away": {"totalYards": 424, "passYards": 315}
+    }
   },
   {
     "result": "W",
@@ -57,10 +85,19 @@
     "date": "Sat Oct 01, 1977 17:30:00 GMT-0400",
     "opponentId": "MSU",
     "score": {"away": 6, "home": 16},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 3, 0], "home": [0, 10, 6, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 14}},
-    "weather": {"icon": "cloudy", "temperature": 56}
+    "weather": {"icon": "cloudy", "temperature": 56},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=10"],
+      "stats": {
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1977-10-03_v12_025.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1977-10-03_v12_025.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1977-10-03_v12_025.pdf#page=8"]
+      }
+    },
+    "stats": {"home": {"interceptionsThrown": 3, "rushYards": 315, "fumblesLost": 3}, "away": {}}
   },
   {
     "result": "W",
@@ -68,10 +105,22 @@
     "date": "Sat Oct 15, 1977 16:30:00 GMT-0400",
     "opponentId": "ARMY",
     "score": {"away": 0, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 10, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 11}},
-    "weather": {"icon": "clear-day", "temperature": 59}
+    "weather": {"icon": "clear-day", "temperature": 59},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=12"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1977-10-17_v12_035.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1977-10-17_v12_035.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1977-10-17_v12_035.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 27, "totalYards": 464, "rushYards": 342},
+      "away": {"firstDowns": 15}
+    }
   },
   {
     "result": "W",
@@ -79,11 +128,26 @@
     "date": "Thu Oct 20, 1977 16:50:00 GMT-0400",
     "opponentId": "USC",
     "score": {"away": 19, "home": 49},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 6, 6], "home": [7, 15, 13, 14]},
     "coverage": ["ABC"],
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 11}, "away": {"ap": 5}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 62}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 62},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=8",
+        "https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=7",
+        "https://archives.nd.edu/Football/Football-1977s.pdf#page=13"
+      ],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=7"],
+        "totalYards": ["https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=7"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 14, "totalYards": 386},
+      "away": {"firstDowns": 19, "totalYards": 347}
+    }
   },
   {
     "result": "W",
@@ -91,10 +155,15 @@
     "date": "Sat Oct 29, 1977 17:30:00 GMT-0400",
     "opponentId": "NAVY",
     "score": {"away": 10, "home": 43},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 3, 7], "home": [7, 9, 14, 13]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 54}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 54},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=15"],
+      "stats": {"totalYards": ["https://archives.nd.edu/observer/1977-11-01_v12_039.pdf#page=7"]}
+    },
+    "stats": {"home": {"totalYards": 468}, "away": {"totalYards": 193}}
   },
   {
     "result": "W",
@@ -102,10 +171,23 @@
     "date": "Sat Nov 05, 1977 16:30:00 GMT-0500",
     "opponentId": "GT",
     "score": {"away": 14, "home": 69},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 7], "home": [0, 21, 21, 27]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "cloudy", "temperature": 66}
+    "weather": {"icon": "cloudy", "temperature": 66},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=17"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1977-11-07_v12_043.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1977-11-07_v12_043.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1977-11-07_v12_043.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1977-11-07_v12_043.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 34, "totalYards": 667, "passYards": 318, "rushYards": 349},
+      "away": {"firstDowns": 8, "totalYards": 125, "passYards": 41, "rushYards": 84}
+    }
   },
   {
     "result": "W",
@@ -119,10 +201,21 @@
     },
     "opponentId": "CLEM",
     "score": {"away": 21, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 14], "home": [0, 10, 7, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 15}},
-    "weather": {"temperature": 55, "icon": "unknown"}
+    "weather": {"temperature": 55, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=16"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1977-11-14_v12_048.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1977-11-14_v12_048.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 22, "totalYards": 345},
+      "away": {"firstDowns": 17, "totalYards": 374}
+    }
   },
   {
     "result": "W",
@@ -130,10 +223,23 @@
     "date": "Sat Nov 19, 1977 16:30:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 0, "home": 49},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [21, 14, 7, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 6}},
-    "weather": {"icon": "cloudy", "temperature": 41}
+    "weather": {"icon": "cloudy", "temperature": 41},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=18"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1977-11-21_v12_053.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1977-11-21_v12_053.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1977-11-21_v12_053.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1977-11-21_v12_053.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 32, "totalYards": 680},
+      "away": {"firstDowns": 5, "totalYards": 102, "passYards": 57, "rushYards": 45}
+    }
   },
   {
     "result": "W",
@@ -147,10 +253,25 @@
     },
     "opponentId": "MIAMI",
     "score": {"away": 48, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 6, 21, 7], "home": [0, 10, 0, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 5}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 73}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 73},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=19"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1977-12-05_v12_059.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1977s.pdf#page=19"],
+        "rushYards": [
+          "https://archives.nd.edu/Football/Football-1977s.pdf#page=19",
+          "https://archives.nd.edu/observer/1977-12-05_v12_059.pdf#page=12"
+        ]
+      }
+    },
+    "stats": {
+      "home": {"totalYards": 128, "passYards": 100, "rushYards": 28},
+      "away": {"totalYards": 404, "passYards": 216, "rushYards": 188}
+    }
   },
   {
     "result": "W",
@@ -171,6 +292,86 @@
     "nickname": "Cotton Bowl",
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 5}},
-    "weather": {"icon": "clear-day", "temperature": 41}
+    "weather": {"icon": "clear-day", "temperature": 41},
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 291,
+        "passYards": 160,
+        "passCompletions": 11,
+        "passAttempts": 24,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 3,
+        "rushYards": 131,
+        "rushAttempts": 50,
+        "yardsPerRush": 2.6,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 26,
+        "totalYards": 399,
+        "passYards": 156,
+        "passCompletions": 14,
+        "passAttempts": 32,
+        "yardsPerPass": 4.9,
+        "interceptionsThrown": 1,
+        "rushYards": 243,
+        "rushAttempts": 53,
+        "yardsPerRush": 4.6,
+        "penalties": 4,
+        "penaltyYards": 37,
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "totalYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "passYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "passCompletions": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "passAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "yardsPerPass": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "interceptionsThrown": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "rushYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "rushAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "yardsPerRush": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "penalties": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "penaltyYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "fumblesLost": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ],
+        "fumbles": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=55"
+        ]
+      }
+    }
   }
 ]

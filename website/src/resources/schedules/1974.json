@@ -11,11 +11,49 @@
     },
     "opponentId": "GT",
     "score": {"away": 31, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 10, 7, 7], "home": [7, 0, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 69}
+    "weather": {"icon": "clear-night", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=7"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "interceptionsThrown": [
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=34",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
+        ],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 31,
+        "passCompletions": 3,
+        "passAttempts": 5,
+        "yardsPerPass": 6.2,
+        "interceptionsThrown": 0,
+        "rushYards": 143,
+        "rushAttempts": 48,
+        "yardsPerRush": 3
+      },
+      "away": {
+        "passYards": 170,
+        "passCompletions": 10,
+        "passAttempts": 14,
+        "yardsPerPass": 12.1,
+        "interceptionsThrown": 0,
+        "rushYards": 271,
+        "rushAttempts": 63,
+        "yardsPerRush": 4.3
+      }
+    }
   },
   {
     "result": "W",
@@ -29,10 +67,48 @@
     },
     "opponentId": "NW",
     "score": {"away": 49, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 21, 14], "home": [0, 3, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 1}},
-    "weather": {"icon": "cloudy", "temperature": 61}
+    "weather": {"icon": "cloudy", "temperature": 61},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=9"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1974-09-23_v09_018.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
+      }
+    },
+    "stats": {
+      "home": {
+        "totalYards": 132,
+        "passYards": 57,
+        "passCompletions": 7,
+        "passAttempts": 22,
+        "yardsPerPass": 2.6,
+        "interceptionsThrown": 1,
+        "rushYards": 75,
+        "rushAttempts": 41,
+        "yardsPerRush": 1.8
+      },
+      "away": {
+        "totalYards": 610,
+        "passYards": 214,
+        "passCompletions": 15,
+        "passAttempts": 26,
+        "yardsPerPass": 8.2,
+        "interceptionsThrown": 2,
+        "rushYards": 396,
+        "rushAttempts": 68,
+        "yardsPerRush": 5.8
+      }
+    }
   },
   {
     "result": "L",
@@ -40,10 +116,53 @@
     "date": "Sat Sep 28, 1974 17:30:00 GMT-0400",
     "opponentId": "PUR",
     "score": {"away": 31, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [24, 0, 0, 7], "home": [0, 7, 7, 6]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "rain", "temperature": 69}
+    "weather": {"icon": "rain", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=11"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushAttempts": [
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=34",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
+        ],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=34",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1974-09-30_v09_023.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 264,
+        "passCompletions": 22,
+        "passAttempts": 37,
+        "yardsPerPass": 7.1,
+        "interceptionsThrown": 3,
+        "rushYards": 143,
+        "rushAttempts": 43,
+        "yardsPerRush": 3.3
+      },
+      "away": {
+        "passYards": 106,
+        "passCompletions": 7,
+        "passAttempts": 11,
+        "yardsPerPass": 9.6,
+        "interceptionsThrown": 0,
+        "rushYards": 164,
+        "rushAttempts": 63,
+        "yardsPerRush": 2.6,
+        "penalties": 1
+      }
+    }
   },
   {
     "result": "W",
@@ -57,10 +176,47 @@
     },
     "opponentId": "MSU",
     "score": {"away": 19, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 9, 0, 3], "home": [0, 0, 7, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 7}},
-    "weather": {"icon": "clear-day", "temperature": 74}
+    "weather": {"icon": "clear-day", "temperature": 74},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=15"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1974-10-07_v09_028.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 102,
+        "passCompletions": 4,
+        "passAttempts": 11,
+        "yardsPerPass": 9.3,
+        "interceptionsThrown": 1,
+        "rushYards": 163,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.6
+      },
+      "away": {
+        "totalYards": 296,
+        "passYards": 35,
+        "passCompletions": 3,
+        "passAttempts": 6,
+        "yardsPerPass": 5.8,
+        "interceptionsThrown": 0,
+        "rushYards": 261,
+        "rushAttempts": 73,
+        "yardsPerRush": 3.6
+      }
+    }
   },
   {
     "result": "W",
@@ -68,10 +224,48 @@
     "date": "Sat Oct 12, 1974 17:30:00 GMT-0400",
     "opponentId": "RICE",
     "score": {"away": 3, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 0, 0], "home": [0, 3, 0, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 6}},
-    "weather": {"icon": "cloudy", "temperature": 58}
+    "weather": {"icon": "cloudy", "temperature": 58},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=17"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1974-10-14_v09_033.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=34"]
+      }
+    },
+    "stats": {
+      "home": {
+        "totalYards": 370,
+        "passYards": 173,
+        "passCompletions": 15,
+        "passAttempts": 26,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 0,
+        "rushYards": 197,
+        "rushAttempts": 58,
+        "yardsPerRush": 3.4
+      },
+      "away": {
+        "totalYards": 149,
+        "passYards": 99,
+        "passCompletions": 12,
+        "passAttempts": 19,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 0,
+        "rushYards": 50,
+        "rushAttempts": 35,
+        "yardsPerRush": 1.4
+      }
+    }
   },
   {
     "result": "W",
@@ -79,10 +273,53 @@
     "date": "Sat Oct 19, 1974 17:30:00 GMT-0400",
     "opponentId": "ARMY",
     "score": {"away": 0, "home": 48},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 13, 21, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"icon": "cloudy", "temperature": 38}
+    "weather": {"icon": "cloudy", "temperature": 38},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=19"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushYards": [
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=35",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
+        ],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=35",
+          "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
+        ],
+        "totalYards": ["https://archives.nd.edu/observer/1974-10-21_v09_038.pdf#page=12"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 68,
+        "passCompletions": 5,
+        "passAttempts": 7,
+        "yardsPerPass": 9.7,
+        "interceptionsThrown": 1,
+        "rushYards": 545,
+        "rushAttempts": 83,
+        "yardsPerRush": 6.6
+      },
+      "away": {
+        "totalYards": 89,
+        "passYards": 8,
+        "passCompletions": 1,
+        "passAttempts": 14,
+        "yardsPerPass": 0.6,
+        "interceptionsThrown": 0,
+        "rushYards": 81,
+        "rushAttempts": 49,
+        "yardsPerRush": 1.7
+      }
+    }
   },
   {
     "result": "W",
@@ -90,11 +327,46 @@
     "date": "Sat Oct 26, 1974 16:50:00 GMT-0400",
     "opponentId": "MIAMI",
     "score": {"away": 7, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 0], "home": [17, 21, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 7}, "away": {"ap": 19}},
-    "weather": {"icon": "clear-day", "temperature": 64}
+    "weather": {"icon": "clear-day", "temperature": 64},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=23"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 186,
+        "passCompletions": 17,
+        "passAttempts": 28,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 0,
+        "rushYards": 237,
+        "rushAttempts": 55,
+        "yardsPerRush": 4.3
+      },
+      "away": {
+        "passYards": 81,
+        "passCompletions": 9,
+        "passAttempts": 26,
+        "yardsPerPass": 3.1,
+        "interceptionsThrown": 2,
+        "rushYards": 137,
+        "rushAttempts": 46,
+        "yardsPerRush": 3
+      }
+    }
   },
   {
     "result": "W",
@@ -102,10 +374,51 @@
     "date": "Sat Nov 02, 1974 16:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 6, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 3, 0], "home": [0, 0, 0, 14]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 72}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 72},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=25"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=25"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=25"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "totalYards": 341,
+        "passYards": 59,
+        "passCompletions": 5,
+        "passAttempts": 22,
+        "yardsPerPass": 2.7,
+        "interceptionsThrown": 2,
+        "rushYards": 282,
+        "rushAttempts": 59,
+        "yardsPerRush": 4.8
+      },
+      "away": {
+        "firstDowns": 7,
+        "totalYards": 138,
+        "passYards": 62,
+        "passCompletions": 7,
+        "passAttempts": 26,
+        "yardsPerPass": 2.4,
+        "interceptionsThrown": 1,
+        "rushYards": 76,
+        "rushAttempts": 40,
+        "yardsPerRush": 1.9
+      }
+    }
   },
   {
     "result": "W",
@@ -113,10 +426,53 @@
     "date": "Sat Nov 16, 1974 16:30:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 10, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 3, 0], "home": [7, 0, 0, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 5}, "away": {"ap": 17}},
-    "weather": {"icon": "rain", "temperature": 41}
+    "weather": {"icon": "rain", "temperature": 41},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1974-11-18_v09_050.pdf#page=8",
+        "https://archives.nd.edu/Football/Football-1974s.pdf#page=26",
+        "https://archives.nd.edu/Football/Football-1974s.pdf#page=27",
+        "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
+      ],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1974-11-18_v09_050.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
+      }
+    },
+    "stats": {
+      "home": {
+        "totalYards": 374,
+        "passYards": 151,
+        "passCompletions": 13,
+        "passAttempts": 22,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 1,
+        "rushYards": 223,
+        "rushAttempts": 59,
+        "yardsPerRush": 3.8
+      },
+      "away": {
+        "totalYards": 198,
+        "passYards": 104,
+        "passCompletions": 7,
+        "passAttempts": 18,
+        "yardsPerPass": 5.8,
+        "interceptionsThrown": 0,
+        "rushYards": 94,
+        "rushAttempts": 42,
+        "yardsPerRush": 2.2
+      }
+    }
   },
   {
     "result": "W",
@@ -124,10 +480,53 @@
     "date": "Sat Nov 23, 1974 16:30:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 0, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 21, 10, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "rain", "temperature": 59}
+    "weather": {"icon": "rain", "temperature": 59},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1974-11-25_v09_055.pdf#page=20",
+        "https://archives.nd.edu/Football/Football-1974s.pdf#page=28",
+        "https://archives.nd.edu/Football/Football-1974s.pdf#page=29",
+        "https://archives.nd.edu/Football/Football-1974s.pdf#page=33"
+      ],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1974-11-25_v09_055.pdf#page=20"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
+      }
+    },
+    "stats": {
+      "home": {
+        "totalYards": 537,
+        "passYards": 160,
+        "passCompletions": 13,
+        "passAttempts": 25,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 0,
+        "rushYards": 377,
+        "rushAttempts": 64,
+        "yardsPerRush": 5.9
+      },
+      "away": {
+        "totalYards": 117,
+        "passYards": 115,
+        "passCompletions": 12,
+        "passAttempts": 33,
+        "yardsPerPass": 3.5,
+        "interceptionsThrown": 2,
+        "rushYards": 2,
+        "rushAttempts": 32,
+        "yardsPerRush": 0.1
+      }
+    }
   },
   {
     "result": "L",
@@ -141,11 +540,46 @@
     },
     "opponentId": "USC",
     "score": {"away": 24, "home": 55},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 10, 0, 0], "home": [0, 6, 35, 14]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 6}},
-    "weather": {"icon": "cloudy", "temperature": 64}
+    "weather": {"icon": "cloudy", "temperature": 64},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=31"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1974s.pdf#page=35"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 254,
+        "passCompletions": 13,
+        "passAttempts": 20,
+        "yardsPerPass": 12.7,
+        "interceptionsThrown": 1,
+        "rushYards": 146,
+        "rushAttempts": 47,
+        "yardsPerRush": 3.1
+      },
+      "away": {
+        "passYards": 180,
+        "passCompletions": 14,
+        "passAttempts": 22,
+        "yardsPerPass": 8.2,
+        "interceptionsThrown": 3,
+        "rushYards": 187,
+        "rushAttempts": 59,
+        "yardsPerRush": 3.2
+      }
+    }
   },
   {
     "result": "W",
@@ -166,6 +600,86 @@
     "nickname": "Orange Bowl",
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}, "away": {"ap": 9}},
-    "weather": {"icon": "clear-night", "temperature": 69}
+    "weather": {"icon": "clear-night", "temperature": 69},
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "totalYards": 285,
+        "passYards": 223,
+        "passCompletions": 15,
+        "passAttempts": 29,
+        "yardsPerPass": 7.7,
+        "interceptionsThrown": 2,
+        "rushYards": 62,
+        "rushAttempts": 33,
+        "yardsPerRush": 1.9,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 2,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 15,
+        "totalYards": 204,
+        "passYards": 19,
+        "passCompletions": 4,
+        "passAttempts": 8,
+        "yardsPerPass": 2.4,
+        "interceptionsThrown": 2,
+        "rushYards": 185,
+        "rushAttempts": 66,
+        "yardsPerRush": 2.8,
+        "penalties": 1,
+        "penaltyYards": 15,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "totalYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "passYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "passCompletions": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "passAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "yardsPerPass": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "interceptionsThrown": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "rushYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "rushAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "yardsPerRush": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "penalties": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "penaltyYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "fumblesLost": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ],
+        "fumbles": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=77"
+        ]
+      }
+    }
   }
 ]

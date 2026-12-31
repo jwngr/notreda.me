@@ -5,10 +5,15 @@
     "date": "Sat Sep 22, 1973 17:30:00 GMT-0400",
     "opponentId": "NW",
     "score": {"away": 0, "home": 44},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [16, 21, 0, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 76}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 76},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"],
+      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"]}
+    },
+    "stats": {"home": {"totalYards": 473}, "away": {"totalYards": 146}}
   },
   {
     "result": "W",
@@ -22,11 +27,22 @@
     },
     "opponentId": "PUR",
     "score": {"away": 20, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 7, 3], "home": [0, 7, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 7}},
-    "weather": {"temperature": 77, "icon": "unknown"}
+    "weather": {"temperature": 77, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8",
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"]
+      }
+    },
+    "stats": {"home": {"passYards": 153, "rushYards": 33}, "away": {}}
   },
   {
     "result": "W",
@@ -34,10 +50,23 @@
     "date": "Sat Oct 06, 1973 17:30:00 GMT-0400",
     "opponentId": "MSU",
     "score": {"away": 10, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 3, 7], "home": [0, 14, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "cloudy", "temperature": 67}
+    "weather": {"icon": "cloudy", "temperature": 67},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 17, "totalYards": 299, "interceptionsThrown": 2, "fumblesLost": 3},
+      "away": {"firstDowns": 6, "totalYards": 151, "interceptionsThrown": 2, "fumblesLost": 1}
+    }
   },
   {
     "result": "W",
@@ -51,10 +80,23 @@
     },
     "opponentId": "RICE",
     "score": {"away": 28, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 7, 7], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 9}},
-    "weather": {"icon": "cloudy", "temperature": 72}
+    "weather": {"icon": "cloudy", "temperature": 72},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"]
+      }
+    },
+    "stats": {
+      "home": {"totalYards": 142, "interceptionsThrown": 2, "fumblesLost": 2},
+      "away": {"totalYards": 536, "rushYards": 406, "fumblesLost": 4}
+    }
   },
   {
     "result": "W",
@@ -71,7 +113,20 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"temperature": 62, "icon": "unknown"}
+    "weather": {"temperature": 62, "icon": "unknown"},
+    "stats": {
+      "home": {"firstDowns": 8, "passYards": 72, "interceptionsThrown": 3, "rushYards": 10},
+      "away": {"firstDowns": 29, "totalYards": 593}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"]
+      }
+    }
   },
   {
     "result": "W",
@@ -91,10 +146,16 @@
     "date": "Sat Nov 03, 1973 16:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 44},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [7, 7, 14, 16]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 47}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 47},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1973-11-05_v08_040.pdf#page=8",
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ]
+    }
   },
   {
     "result": "W",
@@ -108,10 +169,16 @@
     },
     "opponentId": "PITT",
     "score": {"away": 31, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 3, 7, 14], "home": [0, 3, 0, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 20}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 32}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 32},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1973-11-12_v08_045.pdf#page=8",
+        "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
+      ]
+    }
   },
   {
     "result": "W",
@@ -123,7 +190,11 @@
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "clear-day", "temperature": 62}
+    "weather": {"icon": "clear-day", "temperature": 62},
+    "stats": {"home": {"totalYards": 527}, "away": {}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-11-27_v08_050.pdf#page=12"]}
+    }
   },
   {
     "result": "W",
@@ -140,7 +211,18 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 15}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 72}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 72},
+    "stats": {
+      "home": {"firstDowns": 8, "totalYards": 168},
+      "away": {"firstDowns": 28, "totalYards": 574, "rushYards": 448}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"]
+      }
+    }
   },
   {
     "result": "W",
@@ -161,6 +243,86 @@
     "nickname": "Sugar Bowl",
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 3}},
-    "weather": {"icon": "cloudy", "temperature": 51}
+    "weather": {"icon": "cloudy", "temperature": 51},
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "totalYards": 317,
+        "passYards": 127,
+        "passCompletions": 10,
+        "passAttempts": 15,
+        "yardsPerPass": 8.5,
+        "interceptionsThrown": 1,
+        "rushYards": 190,
+        "rushAttempts": 52,
+        "yardsPerRush": 3.7,
+        "penalties": 3,
+        "penaltyYards": 32,
+        "fumblesLost": 2,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 20,
+        "totalYards": 421,
+        "passYards": 169,
+        "passCompletions": 7,
+        "passAttempts": 12,
+        "yardsPerPass": 14.1,
+        "interceptionsThrown": 0,
+        "rushYards": 252,
+        "rushAttempts": 59,
+        "yardsPerRush": 4.3,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "fumblesLost": 3,
+        "fumbles": 4
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "totalYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "passYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "passCompletions": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "passAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "yardsPerPass": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "interceptionsThrown": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "rushYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "rushAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "yardsPerRush": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "penalties": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "penaltyYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "fumblesLost": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ],
+        "fumbles": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=76"
+        ]
+      }
+    }
   }
 ]
