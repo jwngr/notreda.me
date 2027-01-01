@@ -424,7 +424,7 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 25, 1978 13:00:00 GMT-0800",
+    "date": "Sat Nov 25, 1978 13:10:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -441,6 +441,7 @@
     "sources": {
       "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=35"],
       "date": [
+        "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/208c2f53-1c78-416d-812f-b68b742c27e2/content#page=16",
         "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
       ]
     }
