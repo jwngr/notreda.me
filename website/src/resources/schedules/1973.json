@@ -4,57 +4,21 @@
     "isHomeGame": true,
     "date": "Sat Sep 22, 1973 13:30:00 GMT-0500",
     "opponentId": "NW",
-    "score": {
-      "away": 0,
-      "home": 44
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "home": [
-        16,
-        21,
-        0,
-        7
-      ]
-    },
+    "score": {"away": 0, "home": 44},
+    "linescore": {"away": [0, 0, 0, 0], "home": [16, 21, 0, 7]},
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "home": {
-        "ap": 8
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 76
-    },
+    "rankings": {"home": {"ap": 8}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 76},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"
-      ],
-      "stats": {
-        "totalYards": [
-          "https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"
-        ]
-      },
+      "linescore": ["https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"],
+      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-09-24_v08_014.pdf#page=8"]},
       "date": [
         "https://archives.nd.edu/observer/1973-09-21_v08_013.pdf#page=2",
         "https://archives.nd.edu/dir/DIR_1973_1974.pdf#page=8",
         "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
       ]
     },
-    "stats": {
-      "home": {
-        "totalYards": 473
-      },
-      "away": {
-        "totalYards": 146
-      }
-    }
+    "stats": {"home": {"totalYards": 473}, "away": {"totalYards": 146}}
   },
   {
     "result": "W",
@@ -64,123 +28,49 @@
       "city": "West Lafayette",
       "state": "IN",
       "stadium": "Ross-Ade Stadium",
-      "coordinates": [
-        40.434042,
-        -86.918267
-      ]
+      "coordinates": [40.434042, -86.918267]
     },
     "opponentId": "PUR",
-    "score": {
-      "away": 20,
-      "home": 7
-    },
-    "linescore": {
-      "away": [
-        3,
-        7,
-        7,
-        3
-      ],
-      "home": [
-        0,
-        7,
-        0,
-        0
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 20, "home": 7},
+    "linescore": {"away": [3, 7, 7, 3], "home": [0, 7, 0, 0]},
+    "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "away": {
-        "ap": 7
-      }
-    },
-    "weather": {
-      "temperature": 77,
-      "icon": "unknown"
-    },
+    "rankings": {"away": {"ap": 7}},
+    "weather": {"temperature": 77, "icon": "unknown"},
     "sources": {
       "linescore": [
         "https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8",
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries"
       ],
       "stats": {
-        "passYards": [
-          "https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"
-        ]
+        "passYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-01_v08_019.pdf#page=8"]
       },
       "date": [
         "https://archives.nd.edu/observer/1973-09-28_v08_018.pdf#page=12",
         "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
       ]
     },
-    "stats": {
-      "home": {
-        "passYards": 153,
-        "rushYards": 33,
-        "totalYards": 186
-      },
-      "away": {}
-    }
+    "stats": {"home": {"passYards": 153, "rushYards": 33, "totalYards": 186}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
     "date": "Sat Oct 06, 1973 13:30:00 GMT-0500",
     "opponentId": "MSU",
-    "score": {
-      "away": 10,
-      "home": 14
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        3,
-        7
-      ],
-      "home": [
-        0,
-        14,
-        0,
-        0
-      ]
-    },
+    "score": {"away": 10, "home": 14},
+    "linescore": {"away": [0, 0, 3, 7], "home": [0, 14, 0, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "home": {
-        "ap": 8
-      }
-    },
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 67
-    },
+    "rankings": {"home": {"ap": 8}},
+    "weather": {"icon": "cloudy", "temperature": 67},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"
-      ],
+      "linescore": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"
-        ]
+        "firstDowns": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1973-10-08_v08_024.pdf#page=8"]
       },
       "date": [
         "https://archives.nd.edu/observer/1973-10-05_v08_023.pdf#page=12",
@@ -189,18 +79,8 @@
       ]
     },
     "stats": {
-      "home": {
-        "firstDowns": 17,
-        "totalYards": 299,
-        "interceptionsThrown": 2,
-        "fumblesLost": 3
-      },
-      "away": {
-        "firstDowns": 6,
-        "totalYards": 151,
-        "interceptionsThrown": 2,
-        "fumblesLost": 1
-      }
+      "home": {"firstDowns": 17, "totalYards": 299, "interceptionsThrown": 2, "fumblesLost": 3},
+      "away": {"firstDowns": 6, "totalYards": 151, "interceptionsThrown": 2, "fumblesLost": 1}
     }
   },
   {
@@ -211,57 +91,21 @@
       "city": "Houston",
       "state": "TX",
       "stadium": "Rice Stadium",
-      "coordinates": [
-        29.716227,
-        -95.409267
-      ]
+      "coordinates": [29.716227, -95.409267]
     },
     "opponentId": "RICE",
-    "score": {
-      "away": 28,
-      "home": 0
-    },
-    "linescore": {
-      "away": [
-        7,
-        7,
-        7,
-        7
-      ],
-      "home": [
-        0,
-        0,
-        0,
-        0
-      ]
-    },
+    "score": {"away": 28, "home": 0},
+    "linescore": {"away": [7, 7, 7, 7], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "away": {
-        "ap": 9
-      }
-    },
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 72
-    },
+    "rankings": {"away": {"ap": 9}},
+    "weather": {"icon": "cloudy", "temperature": 72},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"
-      ],
+      "linescore": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
       "stats": {
-        "totalYards": [
-          "https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"
-        ]
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-15_v08_029.pdf#page=8"]
       },
       "date": [
         "https://archives.nd.edu/observer/1973-10-12_v08_028.pdf#page=12",
@@ -269,16 +113,8 @@
       ]
     },
     "stats": {
-      "home": {
-        "totalYards": 142,
-        "interceptionsThrown": 2,
-        "fumblesLost": 2
-      },
-      "away": {
-        "totalYards": 536,
-        "rushYards": 406,
-        "fumblesLost": 4
-      }
+      "home": {"totalYards": 142, "interceptionsThrown": 2, "fumblesLost": 2},
+      "away": {"totalYards": 536, "rushYards": 406, "fumblesLost": 4}
     }
   },
   {
@@ -289,40 +125,14 @@
       "city": "West Point",
       "state": "NY",
       "stadium": "Michie Stadium",
-      "coordinates": [
-        41.387396,
-        -73.964121
-      ]
+      "coordinates": [41.387396, -73.964121]
     },
     "opponentId": "ARMY",
-    "score": {
-      "away": 62,
-      "home": 3
-    },
-    "linescore": {
-      "away": [
-        0,
-        28,
-        20,
-        14
-      ],
-      "home": [
-        3,
-        0,
-        0,
-        0
-      ]
-    },
+    "score": {"away": 62, "home": 3},
+    "linescore": {"away": [0, 28, 20, 14], "home": [3, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "away": {
-        "ap": 8
-      }
-    },
-    "weather": {
-      "temperature": 62,
-      "icon": "unknown"
-    },
+    "rankings": {"away": {"ap": 8}},
+    "weather": {"temperature": 62, "icon": "unknown"},
     "stats": {
       "home": {
         "firstDowns": 8,
@@ -331,28 +141,15 @@
         "rushYards": 10,
         "totalYards": 82
       },
-      "away": {
-        "firstDowns": 29,
-        "totalYards": 593
-      }
+      "away": {"firstDowns": 29, "totalYards": 593}
     },
     "sources": {
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"
-        ]
+        "firstDowns": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-10-24_v08_032.pdf#page=12"]
       },
       "linescore": [
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
@@ -371,40 +168,12 @@
     "isHomeGame": true,
     "date": "Sat Oct 27, 1973 12:50:00 GMT-0500",
     "opponentId": "USC",
-    "score": {
-      "away": 14,
-      "home": 23
-    },
-    "linescore": {
-      "away": [
-        7,
-        0,
-        7,
-        0
-      ],
-      "home": [
-        3,
-        10,
-        10,
-        0
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 14, "home": 23},
+    "linescore": {"away": [7, 0, 7, 0], "home": [3, 10, 10, 0]},
+    "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "home": {
-        "ap": 8
-      },
-      "away": {
-        "ap": 6
-      }
-    },
-    "weather": {
-      "icon": "rain",
-      "temperature": 56
-    },
+    "rankings": {"home": {"ap": 8}, "away": {"ap": 6}},
+    "weather": {"icon": "rain", "temperature": 56},
     "sources": {
       "linescore": [
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
@@ -421,46 +190,18 @@
         "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=155"
       ]
     },
-    "stats": {
-      "home": {
-        "rushYards": 318
-      },
-      "away": {}
-    }
+    "stats": {"home": {"rushYards": 318}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
     "date": "Sat Nov 03, 1973 13:30:00 GMT-0500",
     "opponentId": "NAVY",
-    "score": {
-      "away": 7,
-      "home": 44
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        0,
-        7
-      ],
-      "home": [
-        7,
-        7,
-        14,
-        16
-      ]
-    },
+    "score": {"away": 7, "home": 44},
+    "linescore": {"away": [0, 0, 0, 7], "home": [7, 7, 14, 16]},
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "home": {
-        "ap": 5
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 47
-    },
+    "rankings": {"home": {"ap": 5}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 47},
     "sources": {
       "linescore": [
         "https://archives.nd.edu/observer/1973-11-05_v08_040.pdf#page=8",
@@ -481,43 +222,14 @@
       "city": "Pittsburgh",
       "state": "PA",
       "stadium": "Pitt Stadium",
-      "coordinates": [
-        40.444,
-        -79.962
-      ]
+      "coordinates": [40.444, -79.962]
     },
     "opponentId": "PITT",
-    "score": {
-      "away": 31,
-      "home": 10
-    },
-    "linescore": {
-      "away": [
-        7,
-        3,
-        7,
-        14
-      ],
-      "home": [
-        0,
-        3,
-        0,
-        7
-      ]
-    },
+    "score": {"away": 31, "home": 10},
+    "linescore": {"away": [7, 3, 7, 14], "home": [0, 3, 0, 7]},
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "away": {
-        "ap": 5
-      },
-      "home": {
-        "ap": 20
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 32
-    },
+    "rankings": {"away": {"ap": 5}, "home": {"ap": 20}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 32},
     "sources": {
       "linescore": [
         "https://archives.nd.edu/observer/1973-11-12_v08_045.pdf#page=8",
@@ -534,49 +246,15 @@
     "isHomeGame": true,
     "date": "Thu Nov 22, 1973 13:20:00 GMT-0500",
     "opponentId": "AF",
-    "score": {
-      "away": 15,
-      "home": 48
-    },
-    "linescore": {
-      "away": [
-        0,
-        6,
-        3,
-        6
-      ],
-      "home": [
-        28,
-        6,
-        0,
-        14
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 15, "home": 48},
+    "linescore": {"away": [0, 6, 3, 6], "home": [28, 6, 0, 14]},
+    "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "home": {
-        "ap": 5
-      }
-    },
-    "weather": {
-      "icon": "clear-day",
-      "temperature": 62
-    },
-    "stats": {
-      "home": {
-        "totalYards": 527
-      },
-      "away": {}
-    },
+    "rankings": {"home": {"ap": 5}},
+    "weather": {"icon": "clear-day", "temperature": 62},
+    "stats": {"home": {"totalYards": 527}, "away": {}},
     "sources": {
-      "stats": {
-        "totalYards": [
-          "https://archives.nd.edu/observer/1973-11-27_v08_050.pdf#page=12"
-        ]
-      },
+      "stats": {"totalYards": ["https://archives.nd.edu/observer/1973-11-27_v08_050.pdf#page=12"]},
       "linescore": [
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
         "https://storage.googleapis.com/fightingirish-com/2022/10/NDFB_1973_Final_Stats.pdf#page=1",
@@ -596,65 +274,23 @@
       "city": "Miami",
       "state": "FL",
       "stadium": "Miami Orange Bowl",
-      "coordinates": [
-        25.777936,
-        -80.220957
-      ]
+      "coordinates": [25.777936, -80.220957]
     },
     "opponentId": "MIAMI",
-    "score": {
-      "away": 44,
-      "home": 0
-    },
-    "linescore": {
-      "away": [
-        7,
-        17,
-        14,
-        6
-      ],
-      "home": [
-        0,
-        0,
-        0,
-        0
-      ]
-    },
+    "score": {"away": 44, "home": 0},
+    "linescore": {"away": [7, 17, 14, 6], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "away": {
-        "ap": 5
-      },
-      "home": {
-        "ap": 15
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-night",
-      "temperature": 72
-    },
+    "rankings": {"away": {"ap": 5}, "home": {"ap": 15}},
+    "weather": {"icon": "partly-cloudy-night", "temperature": 72},
     "stats": {
-      "home": {
-        "firstDowns": 8,
-        "totalYards": 168
-      },
-      "away": {
-        "firstDowns": 28,
-        "totalYards": 574,
-        "rushYards": 448
-      }
+      "home": {"firstDowns": 8, "totalYards": 168},
+      "away": {"firstDowns": 28, "totalYards": 574, "rushYards": 448}
     },
     "sources": {
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"
-        ]
+        "firstDowns": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1973-12-03_v08_054.pdf#page=8"]
       },
       "linescore": [
         "https://en.wikipedia.org/wiki/1973_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
@@ -677,47 +313,16 @@
       "city": "New Orleans",
       "state": "LA",
       "stadium": "Tulane Stadium",
-      "coordinates": [
-        29.942778,
-        -90.1175
-      ]
+      "coordinates": [29.942778, -90.1175]
     },
     "opponentId": "BAMA",
-    "score": {
-      "away": 24,
-      "home": 23
-    },
-    "linescore": {
-      "away": [
-        6,
-        8,
-        7,
-        3
-      ],
-      "home": [
-        0,
-        10,
-        7,
-        6
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 24, "home": 23},
+    "linescore": {"away": [6, 8, 7, 3], "home": [0, 10, 7, 6]},
+    "coverage": ["ABC"],
     "nickname": "Sugar Bowl",
     "headCoach": "Ara Parseghian",
-    "rankings": {
-      "home": {
-        "ap": 1
-      },
-      "away": {
-        "ap": 3
-      }
-    },
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 51
-    },
+    "rankings": {"home": {"ap": 1}, "away": {"ap": 3}},
+    "weather": {"icon": "cloudy", "temperature": 51},
     "stats": {
       "home": {
         "firstDowns": 23,

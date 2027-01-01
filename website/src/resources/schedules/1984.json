@@ -4,91 +4,32 @@
     "isHomeGame": true,
     "date": "Sat Sep 08, 1984 12:30:00 GMT-0500",
     "opponentId": "PUR",
-    "score": {
-      "away": 23,
-      "home": 21
-    },
-    "linescore": {
-      "away": [
-        3,
-        10,
-        3,
-        7
-      ],
-      "home": [
-        14,
-        0,
-        0,
-        7
-      ]
-    },
+    "score": {"away": 23, "home": 21},
+    "linescore": {"away": [3, 10, 3, 7], "home": [14, 0, 0, 7]},
     "headCoach": "Gerry Faust",
-    "rankings": {
-      "home": {
-        "ap": 7
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 81
-    },
+    "rankings": {"home": {"ap": 7}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 81},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=11"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=11"]
       },
-      "date": [
-        "https://archives.nd.edu/Observer/v19/1984-09-07_v19_010.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/Observer/v19/1984-09-07_v19_010.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -137,95 +78,35 @@
       "city": "East Lansing",
       "state": "MI",
       "stadium": "Spartan Stadium",
-      "coordinates": [
-        42.727122,
-        -84.486078
-      ]
+      "coordinates": [42.727122, -84.486078]
     },
     "opponentId": "MSU",
-    "score": {
-      "away": 24,
-      "home": 20
-    },
-    "linescore": {
-      "away": [
-        0,
-        3,
-        7,
-        14
-      ],
-      "home": [
-        17,
-        0,
-        3,
-        0
-      ]
-    },
+    "score": {"away": 24, "home": 20},
+    "linescore": {"away": [0, 3, 7, 14], "home": [17, 0, 3, 0]},
     "headCoach": "Gerry Faust",
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 61
-    },
+    "weather": {"icon": "partly-cloudy-day", "temperature": 61},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "possession": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=15"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "possession": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=15"]
       },
-      "date": [
-        "https://archives.nd.edu/Observer/1984-09-14_v19_015.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/Observer/1984-09-14_v19_015.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -273,86 +154,31 @@
     "isHomeGame": true,
     "date": "Sat Sep 22, 1984 13:30:00 GMT-0500",
     "opponentId": "COL",
-    "score": {
-      "away": 14,
-      "home": 55
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        7,
-        7
-      ],
-      "home": [
-        21,
-        17,
-        14,
-        3
-      ]
-    },
+    "score": {"away": 14, "home": 55},
+    "linescore": {"away": [0, 0, 7, 7], "home": [21, 17, 14, 3]},
     "headCoach": "Gerry Faust",
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 81
-    },
+    "weather": {"icon": "cloudy", "temperature": 81},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=19"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=19"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1984-09-21_v19_020.pdf#page=14"
-      ]
+      "date": ["https://archives.nd.edu/observer/1984-09-21_v19_020.pdf#page=14"]
     },
     "stats": {
       "home": {
@@ -401,103 +227,37 @@
       "city": "Columbia",
       "state": "MO",
       "stadium": "Memorial Stadium",
-      "coordinates": [
-        38.935833,
-        -92.333056
-      ]
+      "coordinates": [38.935833, -92.333056]
     },
     "opponentId": "MIZ",
-    "score": {
-      "away": 16,
-      "home": 14
-    },
-    "linescore": {
-      "away": [
-        3,
-        10,
-        0,
-        3
-      ],
-      "home": [
-        2,
-        0,
-        6,
-        6
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 16, "home": 14},
+    "linescore": {"away": [3, 10, 0, 3], "home": [2, 0, 6, 6]},
+    "coverage": ["ABC"],
     "headCoach": "Gerry Faust",
-    "rankings": {
-      "away": {
-        "ap": 19
-      }
-    },
-    "weather": {
-      "icon": "clear-day",
-      "temperature": 54
-    },
+    "rankings": {"away": {"ap": 19}},
+    "weather": {"icon": "clear-day", "temperature": 54},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "possession": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=23"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "possession": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=23"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1984-09-28_v19_026.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/observer/1984-09-28_v19_026.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -545,93 +305,31 @@
     "isHomeGame": true,
     "date": "Sat Oct 06, 1984 18:45:00 GMT-0500",
     "opponentId": "MIAMI",
-    "score": {
-      "away": 31,
-      "home": 13
-    },
-    "linescore": {
-      "away": [
-        0,
-        7,
-        14,
-        10
-      ],
-      "home": [
-        0,
-        10,
-        3,
-        0
-      ]
-    },
-    "coverage": [
-      "ESPN"
-    ],
+    "score": {"away": 31, "home": 13},
+    "linescore": {"away": [0, 7, 14, 10], "home": [0, 10, 3, 0]},
+    "coverage": ["ESPN"],
     "headCoach": "Gerry Faust",
-    "rankings": {
-      "home": {
-        "ap": 16
-      },
-      "away": {
-        "ap": 14
-      }
-    },
-    "weather": {
-      "icon": "rain",
-      "temperature": 61
-    },
+    "rankings": {"home": {"ap": 16}, "away": {"ap": 14}},
+    "weather": {"icon": "rain", "temperature": 61},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=27"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=27"]
       },
       "date": [
         "https://archives.nd.edu/observer/1984-10-05_v19_031.pdf#page=9",
@@ -682,89 +380,32 @@
     "isHomeGame": true,
     "date": "Sat Oct 13, 1984 11:20:00 GMT-0500",
     "opponentId": "AF",
-    "score": {
-      "away": 21,
-      "home": 7
-    },
-    "linescore": {
-      "away": [
-        6,
-        8,
-        0,
-        7
-      ],
-      "home": [
-        0,
-        7,
-        0,
-        0
-      ]
-    },
-    "coverage": [
-      "ESPN"
-    ],
+    "score": {"away": 21, "home": 7},
+    "linescore": {"away": [6, 8, 0, 7], "home": [0, 7, 0, 0]},
+    "coverage": ["ESPN"],
     "headCoach": "Gerry Faust",
-    "weather": {
-      "icon": "fog",
-      "temperature": 63
-    },
+    "weather": {"icon": "fog", "temperature": 63},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=31"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=31"]
       },
-      "date": [
-        "https://archives.nd.edu/Observer/1984-10-12_v19_037.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/Observer/1984-10-12_v19_037.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -808,94 +449,33 @@
     "isHomeGame": true,
     "date": "Sat Oct 20, 1984 11:20:00 GMT-0500",
     "opponentId": "SCAR",
-    "score": {
-      "away": 36,
-      "home": 32
-    },
-    "linescore": {
-      "away": [
-        7,
-        7,
-        0,
-        22
-      ],
-      "home": [
-        0,
-        17,
-        9,
-        6
-      ]
-    },
-    "coverage": [
-      "ESPN"
-    ],
+    "score": {"away": 36, "home": 32},
+    "linescore": {"away": [7, 7, 0, 22], "home": [0, 17, 9, 6]},
+    "coverage": ["ESPN"],
     "headCoach": "Gerry Faust",
-    "rankings": {
-      "away": {
-        "ap": 11
-      }
-    },
-    "weather": {
-      "icon": "rain",
-      "temperature": 51
-    },
+    "rankings": {"away": {"ap": 11}},
+    "weather": {"icon": "rain", "temperature": 51},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=35"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=35"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1984-10-20_v19_044.pdf#page=8"
-      ]
+      "date": ["https://archives.nd.edu/observer/1984-10-20_v19_044.pdf#page=8"]
     },
     "stats": {
       "home": {
@@ -944,96 +524,34 @@
       "city": "Baton Rouge",
       "state": "LA",
       "stadium": "Tiger Stadium",
-      "coordinates": [
-        30.411887,
-        -91.183795
-      ]
+      "coordinates": [30.411887, -91.183795]
     },
     "opponentId": "LSU",
-    "score": {
-      "away": 30,
-      "home": 22
-    },
-    "linescore": {
-      "away": [
-        7,
-        10,
-        3,
-        10
-      ],
-      "home": [
-        7,
-        0,
-        7,
-        8
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 30, "home": 22},
+    "linescore": {"away": [7, 10, 3, 10], "home": [7, 0, 7, 8]},
+    "coverage": ["ABC"],
     "headCoach": "Gerry Faust",
-    "rankings": {
-      "home": {
-        "ap": 7
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 83
-    },
+    "rankings": {"home": {"ap": 7}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 83},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=39"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=39"]
       },
       "date": [
         "https://static.lsusports.net/assets/docs/fb/pdf/19841027.pdf#page=2",
@@ -1087,94 +605,34 @@
       "city": "East Rutherford",
       "state": "NJ",
       "stadium": "Giants Stadium",
-      "coordinates": [
-        40.812222,
-        -74.076944
-      ]
+      "coordinates": [40.812222, -74.076944]
     },
     "opponentId": "NAVY",
-    "score": {
-      "away": 18,
-      "home": 17
-    },
-    "linescore": {
-      "away": [
-        7,
-        0,
-        0,
-        11
-      ],
-      "home": [
-        0,
-        7,
-        7,
-        3
-      ]
-    },
-    "coverage": [
-      "ESPN"
-    ],
+    "score": {"away": 18, "home": 17},
+    "linescore": {"away": [7, 0, 0, 11], "home": [0, 7, 7, 3]},
+    "coverage": ["ESPN"],
     "headCoach": "Gerry Faust",
-    "weather": {
-      "icon": "clear-day",
-      "temperature": 50
-    },
+    "weather": {"icon": "clear-day", "temperature": 50},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "possession": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=43"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "possession": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=43"]
       },
       "date": [
         "https://archives.nd.edu/observer/1984-11-02_v19_048.pdf#page=12",
@@ -1229,83 +687,30 @@
     "isHomeGame": true,
     "date": "Sat Nov 17, 1984 12:20:00 GMT-0500",
     "opponentId": "PSU",
-    "score": {
-      "away": 7,
-      "home": 44
-    },
-    "linescore": {
-      "away": [
-        7,
-        0,
-        0,
-        0
-      ],
-      "home": [
-        7,
-        24,
-        3,
-        10
-      ]
-    },
-    "coverage": [
-      "ESPN"
-    ],
+    "score": {"away": 7, "home": 44},
+    "linescore": {"away": [7, 0, 0, 0], "home": [7, 24, 3, 10]},
+    "coverage": ["ESPN"],
     "headCoach": "Gerry Faust",
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 42
-    },
+    "weather": {"icon": "cloudy", "temperature": 42},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=47"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=47"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1984-11-16_v19_058.pdf#page=14"
-      ]
+      "date": ["https://archives.nd.edu/observer/1984-11-16_v19_058.pdf#page=14"]
     },
     "stats": {
       "home": {
@@ -1350,99 +755,35 @@
       "city": "Los Angeles",
       "state": "CA",
       "stadium": "LA Memorial Coliseum",
-      "coordinates": [
-        34.014167,
-        -118.287778
-      ]
+      "coordinates": [34.014167, -118.287778]
     },
     "opponentId": "USC",
-    "score": {
-      "away": 19,
-      "home": 7
-    },
-    "linescore": {
-      "away": [
-        0,
-        13,
-        6,
-        0
-      ],
-      "home": [
-        0,
-        7,
-        0,
-        0
-      ]
-    },
-    "coverage": [
-      "CBS"
-    ],
+    "score": {"away": 19, "home": 7},
+    "linescore": {"away": [0, 13, 6, 0], "home": [0, 7, 0, 0]},
+    "coverage": ["CBS"],
     "headCoach": "Gerry Faust",
-    "rankings": {
-      "home": {
-        "ap": 14
-      }
-    },
-    "weather": {
-      "icon": "rain",
-      "temperature": 55
-    },
+    "rankings": {"home": {"ap": 14}},
+    "weather": {"icon": "rain", "temperature": 55},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "possession": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=51"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "possession": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=51"]
       },
       "date": [
         "https://archives.nd.edu/observer/1984-11-20_v19_061.pdf#page=16",
@@ -1500,47 +841,16 @@
       "city": "Honolulu",
       "state": "HI",
       "stadium": "Aloha Stadium",
-      "coordinates": [
-        21.373,
-        -157.93
-      ]
+      "coordinates": [21.373, -157.93]
     },
     "opponentId": "SMU",
-    "score": {
-      "away": 20,
-      "home": 27
-    },
-    "linescore": {
-      "away": [
-        0,
-        10,
-        7,
-        3
-      ],
-      "home": [
-        7,
-        10,
-        0,
-        10
-      ]
-    },
-    "coverage": [
-      "ESPN"
-    ],
+    "score": {"away": 20, "home": 27},
+    "linescore": {"away": [0, 10, 7, 3], "home": [7, 10, 0, 10]},
+    "coverage": ["ESPN"],
     "nickname": "Aloha Bowl",
     "headCoach": "Gerry Faust",
-    "rankings": {
-      "home": {
-        "ap": 10
-      },
-      "away": {
-        "ap": 17
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-night",
-      "temperature": 73
-    },
+    "rankings": {"home": {"ap": 10}, "away": {"ap": 17}},
+    "weather": {"icon": "partly-cloudy-night", "temperature": 73},
     "stats": {
       "home": {
         "firstDowns": 26,
@@ -1583,61 +893,25 @@
     },
     "sources": {
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "thirdDownAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "thirdDownConversions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "possession": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1984.pdf#page=55"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "possession": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1984.pdf#page=55"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1984-12-12_v19_073.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/observer/1984-12-12_v19_073.pdf#page=12"]
     }
   }
 ]

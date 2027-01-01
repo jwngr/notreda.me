@@ -4,91 +4,31 @@
     "isHomeGame": true,
     "date": "Sat Sep 06, 1980 14:20:00 GMT-0500",
     "opponentId": "PUR",
-    "score": {
-      "away": 10,
-      "home": 31
-    },
-    "linescore": {
-      "away": [
-        0,
-        10,
-        0,
-        0
-      ],
-      "home": [
-        10,
-        7,
-        7,
-        7
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 10, "home": 31},
+    "linescore": {"away": [0, 10, 0, 0], "home": [10, 7, 7, 7]},
+    "coverage": ["ABC"],
     "headCoach": "Dan Devine",
-    "rankings": {
-      "home": {
-        "ap": 11
-      },
-      "away": {
-        "ap": 9
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 78
-    },
+    "rankings": {"home": {"ap": 11}, "away": {"ap": 9}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 78},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=8"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=8"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/v14/1980-04-09_v14_115.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/observer/v14/1980-04-09_v14_115.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -130,84 +70,28 @@
     "isHomeGame": true,
     "date": "Sat Sep 20, 1980 13:35:00 GMT-0500",
     "opponentId": "MICH",
-    "score": {
-      "away": 27,
-      "home": 29
-    },
-    "linescore": {
-      "away": [
-        0,
-        14,
-        7,
-        6
-      ],
-      "home": [
-        0,
-        14,
-        6,
-        9
-      ]
-    },
+    "score": {"away": 27, "home": 29},
+    "linescore": {"away": [0, 14, 7, 6], "home": [0, 14, 6, 9]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "home": {
-        "ap": 8
-      },
-      "away": {
-        "ap": 14
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 86
-    },
+    "rankings": {"home": {"ap": 8}, "away": {"ap": 14}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 86},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=11"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=11"]
       },
       "date": [
         "https://bentley.umich.edu/athdept/football/fbstats/1980/1980nd.pdf#page=1",
@@ -257,91 +141,33 @@
       "city": "East Lansing",
       "state": "MI",
       "stadium": "Spartan Stadium",
-      "coordinates": [
-        42.727122,
-        -84.486078
-      ]
+      "coordinates": [42.727122, -84.486078]
     },
     "opponentId": "MSU",
-    "score": {
-      "away": 26,
-      "home": 21
-    },
-    "linescore": {
-      "away": [
-        0,
-        6,
-        7,
-        13
-      ],
-      "home": [
-        9,
-        0,
-        0,
-        12
-      ]
-    },
+    "score": {"away": 26, "home": 21},
+    "linescore": {"away": [0, 6, 7, 13], "home": [9, 0, 0, 12]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "away": {
-        "ap": 7
-      }
-    },
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 43
-    },
+    "rankings": {"away": {"ap": 7}},
+    "weather": {"icon": "cloudy", "temperature": 43},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=17"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=17"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1980-10-03_v15_032.pdf#page=8"
-      ]
+      "date": ["https://archives.nd.edu/observer/1980-10-03_v15_032.pdf#page=8"]
     },
     "stats": {
       "home": {
@@ -383,88 +209,30 @@
     "isHomeGame": true,
     "date": "Sat Oct 11, 1980 13:30:00 GMT-0500",
     "opponentId": "MIAMI",
-    "score": {
-      "away": 14,
-      "home": 32
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        0,
-        14
-      ],
-      "home": [
-        0,
-        10,
-        6,
-        16
-      ]
-    },
+    "score": {"away": 14, "home": 32},
+    "linescore": {"away": [0, 0, 0, 14], "home": [0, 10, 6, 16]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "home": {
-        "ap": 7
-      },
-      "away": {
-        "ap": 13
-      }
-    },
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 50
-    },
+    "rankings": {"home": {"ap": 7}, "away": {"ap": 13}},
+    "weather": {"icon": "cloudy", "temperature": 50},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=20"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=20"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1980-10-10_v15_037.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/observer/1980-10-10_v15_037.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -506,81 +274,28 @@
     "isHomeGame": true,
     "date": "Sat Oct 18, 1980 13:30:00 GMT-0500",
     "opponentId": "ARMY",
-    "score": {
-      "away": 3,
-      "home": 30
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        3,
-        0
-      ],
-      "home": [
-        0,
-        17,
-        6,
-        7
-      ]
-    },
+    "score": {"away": 3, "home": 30},
+    "linescore": {"away": [0, 0, 3, 0], "home": [0, 17, 6, 7]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "home": {
-        "ap": 5
-      }
-    },
-    "weather": {
-      "icon": "clear-day",
-      "temperature": 60
-    },
+    "rankings": {"home": {"ap": 5}},
+    "weather": {"icon": "clear-day", "temperature": 60},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=23"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=23"]
       },
       "date": [
         "https://archives.nd.edu/observer/1980-10-17_v15_043.pdf#page=20",
@@ -630,87 +345,31 @@
       "city": "Tucson",
       "state": "AZ",
       "stadium": "Arizona Stadium",
-      "coordinates": [
-        32.22873,
-        -110.948812
-      ]
+      "coordinates": [32.22873, -110.948812]
     },
     "opponentId": "ARIZ",
-    "score": {
-      "away": 20,
-      "home": 3
-    },
-    "linescore": {
-      "away": [
-        7,
-        10,
-        0,
-        3
-      ],
-      "home": [
-        0,
-        3,
-        0,
-        0
-      ]
-    },
+    "score": {"away": 20, "home": 3},
+    "linescore": {"away": [7, 10, 0, 3], "home": [0, 3, 0, 0]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "away": {
-        "ap": 4
-      }
-    },
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 62
-    },
+    "rankings": {"away": {"ap": 4}},
+    "weather": {"icon": "cloudy", "temperature": 62},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=26"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=26"]
       },
       "date": [
         "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158",
@@ -757,85 +416,30 @@
     "isHomeGame": true,
     "date": "Sat Nov 01, 1980 13:30:00 GMT-0500",
     "opponentId": "NAVY",
-    "score": {
-      "away": 0,
-      "home": 33
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        0,
-        0
-      ],
-      "home": [
-        12,
-        14,
-        0,
-        7
-      ]
-    },
+    "score": {"away": 0, "home": 33},
+    "linescore": {"away": [0, 0, 0, 0], "home": [12, 14, 0, 7]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "home": {
-        "ap": 3
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 48
-    },
+    "rankings": {"home": {"ap": 3}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 48},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=28"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=28"]
       },
-      "date": [
-        "https://archives.nd.edu/observer/1980-10-31_v15_047.pdf#page=12"
-      ]
+      "date": ["https://archives.nd.edu/observer/1980-10-31_v15_047.pdf#page=12"]
     },
     "stats": {
       "home": {
@@ -880,87 +484,31 @@
       "city": "Atlanta",
       "state": "GA",
       "stadium": "Grant Field",
-      "coordinates": [
-        33.772356,
-        -84.392881
-      ]
+      "coordinates": [33.772356, -84.392881]
     },
     "opponentId": "GT",
-    "score": {
-      "away": 3,
-      "home": 3
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        0,
-        3
-      ],
-      "home": [
-        0,
-        3,
-        0,
-        0
-      ]
-    },
+    "score": {"away": 3, "home": 3},
+    "linescore": {"away": [0, 0, 0, 3], "home": [0, 3, 0, 0]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "away": {
-        "ap": 1
-      }
-    },
-    "weather": {
-      "icon": "partly-cloudy-day",
-      "temperature": 72
-    },
+    "rankings": {"away": {"ap": 1}},
+    "weather": {"icon": "partly-cloudy-day", "temperature": 72},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=30"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=30"]
       },
       "date": [
         "https://archives.nd.edu/observer/v15/1980-10-13_v15_039.pdf#page=6",
@@ -1010,93 +558,32 @@
       "city": "Birmingham",
       "state": "AL",
       "stadium": "Legion Field",
-      "coordinates": [
-        33.5114,
-        -86.842774
-      ]
+      "coordinates": [33.5114, -86.842774]
     },
     "opponentId": "BAMA",
-    "score": {
-      "away": 7,
-      "home": 0
-    },
-    "linescore": {
-      "away": [
-        0,
-        7,
-        0,
-        0
-      ],
-      "home": [
-        0,
-        0,
-        0,
-        0
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 7, "home": 0},
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 0, 0, 0]},
+    "coverage": ["ABC"],
     "headCoach": "Dan Devine",
-    "rankings": {
-      "away": {
-        "ap": 6
-      },
-      "home": {
-        "ap": 5
-      }
-    },
-    "weather": {
-      "temperature": 62,
-      "icon": "unknown"
-    },
+    "rankings": {"away": {"ap": 6}, "home": {"ap": 5}},
+    "weather": {"temperature": 62, "icon": "unknown"},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=33"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=33"]
       },
       "date": [
         "https://archives.nd.edu/observer/1980-11-05_v15_050.pdf#page=12",
@@ -1143,81 +630,28 @@
     "isHomeGame": true,
     "date": "Sat Nov 22, 1980 13:30:00 GMT-0500",
     "opponentId": "AF",
-    "score": {
-      "away": 10,
-      "home": 24
-    },
-    "linescore": {
-      "away": [
-        3,
-        0,
-        0,
-        7
-      ],
-      "home": [
-        0,
-        3,
-        14,
-        7
-      ]
-    },
+    "score": {"away": 10, "home": 24},
+    "linescore": {"away": [3, 0, 0, 7], "home": [0, 3, 14, 7]},
     "headCoach": "Dan Devine",
-    "rankings": {
-      "home": {
-        "ap": 2
-      }
-    },
-    "weather": {
-      "icon": "cloudy",
-      "temperature": 52
-    },
+    "rankings": {"home": {"ap": 2}},
+    "weather": {"icon": "cloudy", "temperature": 52},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=36"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=36"]
       },
       "date": [
         "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
@@ -1266,93 +700,32 @@
       "city": "Los Angeles",
       "state": "CA",
       "stadium": "LA Memorial Coliseum",
-      "coordinates": [
-        34.014167,
-        -118.287778
-      ]
+      "coordinates": [34.014167, -118.287778]
     },
     "opponentId": "USC",
-    "score": {
-      "away": 3,
-      "home": 20
-    },
-    "linescore": {
-      "away": [
-        0,
-        0,
-        3,
-        0
-      ],
-      "home": [
-        0,
-        10,
-        0,
-        10
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 3, "home": 20},
+    "linescore": {"away": [0, 0, 3, 0], "home": [0, 10, 0, 10]},
+    "coverage": ["ABC"],
     "headCoach": "Dan Devine",
-    "rankings": {
-      "away": {
-        "ap": 2
-      },
-      "home": {
-        "ap": 17
-      }
-    },
-    "weather": {
-      "icon": "clear-day",
-      "temperature": 60
-    },
+    "rankings": {"away": {"ap": 2}, "home": {"ap": 17}},
+    "weather": {"icon": "clear-day", "temperature": 60},
     "sources": {
-      "linescore": [
-        "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-      ],
+      "linescore": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
       "stats": {
-        "firstDowns": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=38"
-        ]
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=38"]
       },
       "date": [
         "https://archives.nd.edu/observer/1980-11-05_v15_050.pdf#page=12",
@@ -1404,47 +777,16 @@
       "city": "New Orleans",
       "state": "LA",
       "stadium": "Louisiana Superdome",
-      "coordinates": [
-        29.950833,
-        -90.081111
-      ]
+      "coordinates": [29.950833, -90.081111]
     },
     "opponentId": "UGA",
-    "score": {
-      "away": 17,
-      "home": 10
-    },
-    "linescore": {
-      "away": [
-        10,
-        7,
-        0,
-        0
-      ],
-      "home": [
-        3,
-        0,
-        7,
-        0
-      ]
-    },
-    "coverage": [
-      "ABC"
-    ],
+    "score": {"away": 17, "home": 10},
+    "linescore": {"away": [10, 7, 0, 0], "home": [3, 0, 7, 0]},
+    "coverage": ["ABC"],
     "nickname": "Sugar Bowl",
     "headCoach": "Dan Devine",
-    "rankings": {
-      "home": {
-        "ap": 7
-      },
-      "away": {
-        "ap": 1
-      }
-    },
-    "weather": {
-      "icon": "clear-day",
-      "temperature": 65
-    },
+    "rankings": {"home": {"ap": 7}, "away": {"ap": 1}},
+    "weather": {"icon": "clear-day", "temperature": 65},
     "stats": {
       "home": {
         "firstDowns": 17,
@@ -1486,48 +828,22 @@
         "firstDowns": [
           "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/sugarbowl.sidearmsports.com/documents/2023/2/28/1981_Sugar_Bowl_Stats_-_Georgia-Notre_Dame.pdf#page=2"
         ],
-        "totalYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "passYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "passCompletions": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "passAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "yardsPerPass": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "interceptionsThrown": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "rushYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "rushAttempts": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "yardsPerRush": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "penalties": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "penaltyYards": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
         "possession": [
           "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/sugarbowl.sidearmsports.com/documents/2023/2/28/1981_Sugar_Bowl_Stats_-_Georgia-Notre_Dame.pdf#page=2"
         ],
-        "fumblesLost": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ],
-        "fumbles": [
-          "https://archives.nd.edu/Football/Football-1980.pdf#page=41"
-        ]
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1980.pdf#page=41"]
       },
       "date": [
         "https://allstatesugarbowl.org/sports/2022/4/8/past-sugar-bowl-game-information",
