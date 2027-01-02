@@ -778,6 +778,8 @@
     "isNeutralSiteGame": true,
     "date": "Fri Jan 01 2027 11:00:00 GMT-0600",
     "espnGameId": 401874320,
+    "highlightsYouTubeVideoId": "t6PfH1EZPx8",
+    "headCoach": "Marcus Freeman",
     "nickname": "College Football Playoff Quarterfinal at the Goodyear Cotton Bowl Classic",
     "coverage": ["TNT", "TBS", "truTV", "HBO Max"],
     "location": {
@@ -788,9 +790,56 @@
     },
     "opponentId": "IOWA",
     "records": {
-      "home": {"overall": "11-1", "home": "6-0", "away": "3-1", "neutral": "2-0"},
-      "away": {"overall": "11-2", "home": "6-1", "away": "5-1", "neutral": "0-0"}
+      "home": {"overall": "12-1", "home": "6-0", "away": "3-1", "neutral": "3-0"},
+      "away": {"overall": "11-3", "home": "6-1", "away": "5-1", "neutral": "0-1"}
     },
+    "stats": {
+      "home": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 476,
+        "passYards": 311,
+        "passCompletions": 29,
+        "passAttempts": 37,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 1,
+        "rushYards": 165,
+        "rushAttempts": 43,
+        "yardsPerRush": 3.8,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "possession": "33:59",
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 307,
+        "passYards": 204,
+        "passCompletions": 17,
+        "passAttempts": 30,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 1,
+        "rushYards": 103,
+        "rushAttempts": 29,
+        "yardsPerRush": 3.6,
+        "penalties": 4,
+        "penaltyYards": 20,
+        "possession": "26:01",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "score": {"home": 34, "away": 21},
+    "linescore": {"home": [14, 7, 7, 6], "away": [0, 14, 7, 0]},
+    "result": "W",
     "rankings": {
       "home": {"ap": 3, "coaches": 3, "cfbPlayoff": 3},
       "away": {"ap": 11, "coaches": 11, "cfbPlayoff": 11}
