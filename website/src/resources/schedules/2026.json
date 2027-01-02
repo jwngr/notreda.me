@@ -844,5 +844,21 @@
       "home": {"ap": 3, "coaches": 3, "cfbPlayoff": 3},
       "away": {"ap": 11, "coaches": 11, "cfbPlayoff": 11}
     }
+  },
+  {
+    "isBowlGame": true,
+    "isHomeGame": false,
+    "isNeutralSiteGame": true,
+    "date": "Fri Jan 15 2027 18:30:00 GMT-0600",
+    "nickname": "College Football Playoff Semifinal at the Allstate Sugar Bowl",
+    "coverage": ["ABC", "ESPN"],
+    "location": {
+      "city": "New Orleans",
+      "state": "LA",
+      "stadium": "Caesars Superdome",
+      "coordinates": [29.950833, -90.081111]
+    },
+    "opponentId": "UTAH",
+    "rankings": {"home": {"cfbPlayoff": 2}, "away": {"cfbPlayoff": 3}}
   }
 ]
