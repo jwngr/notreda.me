@@ -41,6 +41,7 @@ export interface Team {
   readonly shortName?: string;
   readonly nickname?: string;
   readonly color?: string;
+  readonly useBlackText?: boolean;
   readonly espnId?: number;
 }
 

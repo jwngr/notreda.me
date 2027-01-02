@@ -94,7 +94,13 @@
   "IND": {"name": "Indiana", "nickname": "Hoosiers", "color": "#741e1c", "espnId": 84},
   "INDAR": {"name": "Indianapolis Artillery", "shortName": "Indy Artillery"},
   "IO-PF": {"name": "Iowa Pre-Flight", "nickname": "Seahawks"},
-  "IOWA": {"name": "Iowa", "nickname": "Hawkeyes", "color": "#f9cb46", "espnId": 2294},
+  "IOWA": {
+    "name": "Iowa",
+    "nickname": "Hawkeyes",
+    "color": "#f9cb46",
+    "useBlackText": true,
+    "espnId": 2294
+  },
   "ISU": {"name": "Iowa State", "nickname": "Cyclones", "color": "#83152e", "espnId": 66},
   "KAL": {"name": "Kalamazoo", "nickname": "Fighting Hornets", "color": "#de6e37"},
   "KENT": {
@@ -142,7 +148,13 @@
     "espnId": 127
   },
   "MTU": {"name": "Mount Union", "nickname": "Purple Raiders", "color": "#652d8a"},
-  "NAVY": {"name": "Navy", "nickname": "Midshipmen", "color": "#b3a580", "espnId": 2426},
+  "NAVY": {
+    "name": "Navy",
+    "nickname": "Midshipmen",
+    "color": "#b3a580",
+    "useBlackText": true,
+    "espnId": 2426
+  },
   "NCST": {"name": "NC State", "nickname": "Wolfpack", "color": "#d14746", "espnId": 152},
   "ND": {"name": "Notre Dame", "nickname": "Fighting Irish", "color": "#2a8c5f", "espnId": 87},
   "NDHS": {
@@ -186,7 +198,13 @@
   "PITT": {"name": "Pittsburgh", "nickname": "Panthers", "color": "#10233d", "espnId": 221},
   "PRIN": {"name": "Princeton", "nickname": "Tigers", "color": "#ef5d2b", "espnId": 163},
   "PSU": {"name": "Penn State", "nickname": "Nittany Lions", "color": "#0a2f5f", "espnId": 213},
-  "PUR": {"name": "Purdue", "nickname": "Boilermakers", "color": "#d2bf9a", "espnId": 2509},
+  "PUR": {
+    "name": "Purdue",
+    "nickname": "Boilermakers",
+    "color": "#d2bf9a",
+    "useBlackText": true,
+    "espnId": 2509
+  },
   "RICE": {"name": "Rice", "nickname": "Owls", "color": "#0f3d73", "espnId": 242},
   "ROSE": {"name": "Rose Poly", "nickname": "Fighting Engineers", "color": "#7e0000"},
   "RUSH": {"name": "Rush Medical", "shortName": "Rush Med", "color": "#006a38"},

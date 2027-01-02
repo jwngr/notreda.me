@@ -2,8 +2,9 @@ import React from 'react';
 import styled from 'styled-components';
 
 import {useMediaQuery} from '../../hooks/useMediaQuery';
-import {getTeamTextColor} from '../../lib/teamTextColor';
+import {DEFAULT_TEAM_COLOR} from '../../lib/constants';
 import {Team} from '../../models/teams.models';
+import theme from '../../resources/theme.json';
 import {FlexRow} from '../common/Flex';
 import {
   STATS_HEADER_COLUMN_STYLES,
@@ -174,12 +175,18 @@ export const GameStatsRow: React.FC<{
 
   let awayStyles = {};
   if (isAwayHighlighted) {
-    awayStyles = {color: getTeamTextColor(awayTeam.color), fontWeight: 'bold'};
+    awayStyles = {
+      color: awayTeam.useBlackText ? theme.colors.black : awayTeam.color || DEFAULT_TEAM_COLOR,
+      fontWeight: 'bold',
+    };
   }
 
   let homeStyles = {};
   if (isHomeHighlighted) {
-    homeStyles = {color: getTeamTextColor(homeTeam.color), fontWeight: 'bold'};
+    homeStyles = {
+      color: homeTeam.useBlackText ? theme.colors.black : homeTeam.color || DEFAULT_TEAM_COLOR,
+      fontWeight: 'bold',
+    };
   }
 
   // TODO: Make stat names more typesafe.
