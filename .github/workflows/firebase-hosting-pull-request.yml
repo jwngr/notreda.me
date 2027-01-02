@@ -23,9 +23,12 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version-file: .node-version
+          cache: 'npm'
+          cache-dependency-path: website/package-lock.json
       - run: npm ci && npm run build
         working-directory: website
-      - uses: FirebaseExtended/action-hosting-deploy@v0
+      - if: github.actor != 'dependabot[bot]'
+        uses: FirebaseExtended/action-hosting-deploy@v0
         with:
           repoToken: ${{ secrets.GITHUB_TOKEN }}
           firebaseServiceAccount: ${{ secrets.FIREBASE_SERVICE_ACCOUNT_NOTREDA_ME }}
