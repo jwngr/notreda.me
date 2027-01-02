@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 15, 1979 18:20:00 GMT-0400",
+    "date": "Sat Sep 15, 1979 15:20:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -11,16 +11,89 @@
     },
     "opponentId": "MICH",
     "score": {"away": 12, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 3, 6, 0], "home": [3, 7, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 9}, "home": {"ap": 6}},
-    "weather": {"icon": "clear-day", "temperature": 67}
+    "weather": {"icon": "clear-day", "temperature": 67},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=7"],
+      "stats": {
+        "firstDowns": ["https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"],
+        "totalYards": ["https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"],
+        "passYards": ["https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"],
+        "passCompletions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "passAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "yardsPerPass": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "interceptionsThrown": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "rushYards": ["https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"],
+        "rushAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "yardsPerRush": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "penalties": ["https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"],
+        "penaltyYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "fumblesLost": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"
+        ],
+        "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1979/1979nd.pdf#page=8"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-09-14_v14_014.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 306,
+        "passYards": 134,
+        "passCompletions": 12,
+        "passAttempts": 24,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 1,
+        "rushYards": 172,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.8,
+        "penalties": 4,
+        "penaltyYards": 28,
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 7,
+        "totalYards": 179,
+        "passYards": 65,
+        "passCompletions": 5,
+        "passAttempts": 12,
+        "yardsPerPass": 5.4,
+        "interceptionsThrown": 2,
+        "rushYards": 114,
+        "rushAttempts": 43,
+        "yardsPerRush": 2.7,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 22, 1979 17:30:00 GMT-0400",
+    "date": "Sat Sep 22, 1979 13:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -29,37 +102,110 @@
     },
     "opponentId": "PUR",
     "score": {"away": 22, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 6, 7, 2], "home": [7, 0, 14, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 5}, "home": {"ap": 17}},
-    "weather": {"temperature": 67, "icon": "unknown"}
+    "weather": {"temperature": 67, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=9"],
+      "stats": {"rushYards": ["https://archives.nd.edu/observer/1979-09-24_v14_020.pdf#page=12"]},
+      "date": [
+        "https://archives.nd.edu/observer/v14/1979-09-21_v14_019.pdf#page=11",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {"home": {"rushYards": 169}, "away": {}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 29, 1979 17:30:00 GMT-0400",
+    "date": "Sat Sep 29, 1979 13:30:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 3, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 0, 0], "home": [7, 6, 14, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 15}, "away": {"ap": 7}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 82}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 82},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=14"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "totalYards": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "passYards": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "passCompletions": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "passAttempts": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "rushYards": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "penalties": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"],
+        "fumbles": ["https://archives.nd.edu/observer/1979-10-01_v14_025.pdf#page=6"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-09-28_v14_024.pdf#page=24",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "totalYards": 434,
+        "passYards": 119,
+        "passCompletions": 9,
+        "passAttempts": 15,
+        "yardsPerPass": 7.9,
+        "interceptionsThrown": 0,
+        "rushYards": 315,
+        "rushAttempts": 61,
+        "yardsPerRush": 5.2,
+        "penalties": 4,
+        "penaltyYards": 41,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 8,
+        "totalYards": 143,
+        "passYards": 9,
+        "passCompletions": 6,
+        "passAttempts": 12,
+        "yardsPerPass": 0.8,
+        "interceptionsThrown": 1,
+        "rushYards": 134,
+        "rushAttempts": 42,
+        "yardsPerRush": 3.2,
+        "penalties": 2,
+        "penaltyYards": 11,
+        "fumblesLost": 0,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 06, 1979 17:30:00 GMT-0400",
+    "date": "Sat Oct 06, 1979 13:30:00 GMT-0500",
     "opponentId": "GT",
     "score": {"away": 13, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 3, 3, 0], "home": [14, 0, 0, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 10}},
-    "weather": {"icon": "cloudy", "temperature": 52}
+    "weather": {"icon": "cloudy", "temperature": 52},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=19"],
+      "date": [
+        "https://archives.nd.edu/observer/1979-10-05_v14_029.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 13, 1979 18:30:00 GMT-0400",
+    "date": "Sat Oct 13, 1979 13:30:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -68,49 +214,169 @@
     },
     "opponentId": "AF",
     "score": {"away": 38, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 21, 0, 7], "home": [0, 7, 6, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 10}},
-    "weather": {"icon": "clear-day", "temperature": 59}
+    "weather": {"icon": "clear-day", "temperature": 59},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=21"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "passYards": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "passCompletions": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "passAttempts": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "rushYards": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "penalties": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "fumbles": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"],
+        "totalYards": ["https://archives.nd.edu/observer/1979-10-14_v14_035.pdf#page=10"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-10-12_v14_034.pdf#page=20",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "passYards": 132,
+        "passCompletions": 15,
+        "passAttempts": 29,
+        "yardsPerPass": 4.6,
+        "rushYards": 86,
+        "rushAttempts": 36,
+        "yardsPerRush": 2.4,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 1,
+        "fumbles": 1,
+        "totalYards": 218
+      },
+      "away": {
+        "firstDowns": 21,
+        "passYards": 259,
+        "passCompletions": 13,
+        "passAttempts": 21,
+        "yardsPerPass": 12.3,
+        "interceptionsThrown": 1,
+        "rushYards": 216,
+        "rushAttempts": 53,
+        "yardsPerRush": 4.1,
+        "penalties": 10,
+        "penaltyYards": 87,
+        "fumblesLost": 0,
+        "fumbles": 1,
+        "totalYards": 475
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 20, 1979 15:50:00 GMT-0400",
+    "date": "Sat Oct 20, 1979 11:50:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 42, "home": 23},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 14, 21], "home": [0, 7, 7, 9]},
     "coverage": ["ABC"],
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 9}, "away": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 76}
+    "weather": {"icon": "cloudy", "temperature": 76},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=24"],
+      "date": [
+        "https://archives.nd.edu/observer/1979-10-19_v14_039.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 27, 1979 17:30:00 GMT-0400",
+    "date": "Sat Oct 27, 1979 13:30:00 GMT-0500",
     "opponentId": "SCAR",
     "score": {"away": 17, "home": 18},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 17, 0], "home": [3, 0, 7, 8]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 14}},
-    "weather": {"icon": "cloudy", "temperature": 63}
+    "weather": {"icon": "cloudy", "temperature": 63},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=29"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/observer/1979-10-30_v14_040.pdf#page=11"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "totalYards": 530,
+        "passYards": 383,
+        "passCompletions": 25,
+        "passAttempts": 44,
+        "yardsPerPass": 8.7,
+        "interceptionsThrown": 1,
+        "rushYards": 147,
+        "penalties": 5,
+        "penaltyYards": 63,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 15,
+        "totalYards": 338,
+        "passYards": 68,
+        "passCompletions": 2,
+        "passAttempts": 9,
+        "yardsPerPass": 7.6,
+        "interceptionsThrown": 0,
+        "rushYards": 270,
+        "penalties": 2,
+        "penaltyYards": 12,
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 03, 1979 16:30:00 GMT-0500",
+    "date": "Sat Nov 03, 1979 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 0, 0, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 13}},
-    "weather": {"temperature": 44, "icon": "unknown"}
+    "weather": {"temperature": 44, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=31"],
+      "date": [
+        "https://archives.nd.edu/observer/1979-11-02_v14_043.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 10, 1979 16:30:00 GMT-0500",
+    "date": "Sat Nov 10, 1979 13:30:00 GMT-0500",
     "location": {
       "city": "Knoxville",
       "state": "TN",
@@ -119,31 +385,234 @@
     },
     "opponentId": "TENN",
     "score": {"away": 18, "home": 40},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [6, 6, 0, 6], "home": [7, 23, 10, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 13}},
-    "weather": {"icon": "cloudy", "temperature": 55}
+    "weather": {"icon": "cloudy", "temperature": 55},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=34"],
+      "stats": {
+        "firstDowns": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "totalYards": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "passYards": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "passCompletions": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "passAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "yardsPerPass": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "interceptionsThrown": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "rushYards": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "rushAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "yardsPerRush": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "penalties": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "penaltyYards": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "possession": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=7"
+        ],
+        "fumblesLost": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ],
+        "fumbles": [
+          "https://utsports.com/documents/download/2022/4/22/111079_NotreDame_FinalBook.pdf#page=8"
+        ]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-11-09_v14_048.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "totalYards": 441,
+        "passYards": 89,
+        "passCompletions": 6,
+        "passAttempts": 13,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 3,
+        "rushYards": 352,
+        "rushAttempts": 69,
+        "yardsPerRush": 5.1,
+        "penalties": 1,
+        "penaltyYards": 18,
+        "possession": "36:04",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 22,
+        "totalYards": 439,
+        "passYards": 321,
+        "passCompletions": 20,
+        "passAttempts": 38,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 2,
+        "rushYards": 118,
+        "rushAttempts": 34,
+        "yardsPerRush": 3.5,
+        "penalties": 3,
+        "penaltyYards": 34,
+        "possession": "23:56",
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 17, 1979 16:30:00 GMT-0500",
+    "date": "Sat Nov 17, 1979 13:30:00 GMT-0500",
     "opponentId": "CLEM",
     "score": {"away": 16, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 13, 3], "home": [3, 7, 0, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 14}},
-    "weather": {"icon": "clear-day", "temperature": 65}
+    "weather": {"icon": "clear-day", "temperature": 65},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=37"],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=19"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=19"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=19"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/clemsontigers-com/2023/05/1979.11.17-Notre-Dame.pdf#page=15"
+        ]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-11-16_v14_053.pdf#page=14",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 3,
+        "totalYards": 387,
+        "passYards": 219,
+        "passCompletions": 10,
+        "passAttempts": 26,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 2,
+        "rushYards": 168,
+        "rushAttempts": 36,
+        "yardsPerRush": 4.7,
+        "penalties": 7,
+        "penaltyYards": 85,
+        "possession": "22:40",
+        "fumblesLost": 3,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 21,
+        "thirdDownConversions": 7,
+        "totalYards": 280,
+        "passYards": 39,
+        "passCompletions": 2,
+        "passAttempts": 8,
+        "yardsPerPass": 4.9,
+        "interceptionsThrown": 0,
+        "rushYards": 241,
+        "rushAttempts": 74,
+        "yardsPerRush": 3.3,
+        "penalties": 6,
+        "penaltyYards": 30,
+        "possession": "37:20",
+        "fumblesLost": 1,
+        "fumbles": 5
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sun Nov 25, 1979 02:00:00 GMT-0500",
+    "date": "Sun Nov 25, 1979 13:00:00 GMT+0900",
     "nickname": "Mirage Bowl",
     "opponentId": "MIAMI",
     "score": {"away": 15, "home": 40},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 8], "home": [14, 5, 7, 14]},
     "headCoach": "Dan Devine",
-    "weather": {"temperature": 51, "icon": "unknown"}
+    "weather": {"temperature": 51, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1979s.pdf#page=40"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1979-11-27_v14_056.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/observer/1979-11-27_v14_056.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/observer/1979-11-27_v14_056.pdf#page=12"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1979-11-20_v14_055.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=158"
+      ]
+    },
+    "stats": {"home": {"totalYards": 250, "passYards": 21, "rushYards": 229}, "away": {}}
   }
 ]

@@ -7,7 +7,35 @@
     "score": {"away": 6, "home": 49},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "weather": {"icon": "partly-cloudy-night", "temperature": 44}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 44},
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1949s.pdf#page=30"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 12,
+        "passYards": 87,
+        "passCompletions": 6,
+        "passAttempts": 13,
+        "yardsPerPass": 6.7,
+        "rushYards": 231
+      },
+      "away": {
+        "firstDowns": 12,
+        "passYards": 89,
+        "passCompletions": 9,
+        "passAttempts": 17,
+        "yardsPerPass": 5.2,
+        "rushYards": 72
+      }
+    }
   },
   {
     "result": "W",
@@ -111,7 +139,59 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 17}},
-    "weather": {"icon": "cloudy", "temperature": 20}
+    "weather": {"icon": "cloudy", "temperature": 20},
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "passYards": 112,
+        "passCompletions": 7,
+        "passAttempts": 22,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 2,
+        "penalties": 8,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 9,
+        "passYards": 148,
+        "passCompletions": 16,
+        "interceptionsThrown": 3,
+        "rushYards": 17,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "fumblesLost": 4,
+        "fumbles": 7
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "passYards": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "penalties": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"
+        ],
+        "fumbles": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"],
+        "rushYards": ["https://oregonnews.uoregon.edu/lccn/sn85042472/1949-11-27/ed-1/seq-14.pdf"]
+      }
+    }
   },
   {
     "result": "W",

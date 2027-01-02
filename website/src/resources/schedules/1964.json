@@ -11,9 +11,17 @@
     },
     "opponentId": "WIS",
     "score": {"away": 31, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 10, 0, 18], "home": [0, 0, 7, 0]},
     "headCoach": "Ara Parseghian",
-    "weather": {"icon": "cloudy", "temperature": 61}
+    "weather": {"icon": "cloudy", "temperature": 61},
+    "stats": {"home": {"rushYards": -51}, "away": {}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=19"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=19"
+      ]
+    }
   },
   {
     "result": "W",
@@ -21,10 +29,16 @@
     "date": "10/03/1964",
     "opponentId": "PUR",
     "score": {"away": 15, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 8], "home": [0, 14, 7, 13]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 9}},
-    "weather": {"icon": "clear-night", "temperature": 44}
+    "weather": {"icon": "clear-night", "temperature": 44},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=20"
+      ]
+    }
   },
   {
     "result": "W",
@@ -38,10 +52,22 @@
     },
     "opponentId": "AF",
     "score": {"away": 34, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 7, 13], "home": [7, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 6}},
-    "weather": {"temperature": 50, "icon": "unknown"}
+    "weather": {"temperature": 50, "icon": "unknown"},
+    "stats": {"home": {"passYards": 123, "rushYards": 38, "totalYards": 161}, "away": {}},
+    "sources": {
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=21"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=21"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=21"]
+      },
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=21"
+      ]
+    }
   },
   {
     "result": "W",
@@ -49,10 +75,16 @@
     "date": "10/17/1964",
     "opponentId": "UCLA",
     "score": {"away": 0, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [6, 6, 12, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 4}},
-    "weather": {"icon": "clear-night", "temperature": 45}
+    "weather": {"icon": "clear-night", "temperature": 45},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=23"
+      ]
+    }
   },
   {
     "result": "W",
@@ -60,10 +92,18 @@
     "date": "10/24/1964",
     "opponentId": "STAN",
     "score": {"away": 6, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 6], "home": [0, 15, 7, 6]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 33}
+    "weather": {"icon": "clear-night", "temperature": 33},
+    "stats": {"home": {"totalYards": 482}, "away": {"totalYards": 56}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=24"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=24"
+      ]
+    }
   },
   {
     "result": "W",
@@ -71,10 +111,18 @@
     "date": "10/31/1964",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 40},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 21, 7, 12]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 46}
+    "weather": {"icon": "clear-night", "temperature": 46},
+    "stats": {"home": {"totalYards": 504}, "away": {}},
+    "sources": {
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=25"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=25"
+      ]
+    }
   },
   {
     "result": "W",
@@ -88,10 +136,16 @@
     },
     "opponentId": "PITT",
     "score": {"away": 17, "home": 15},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 3, 0, 0], "home": [0, 8, 0, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 1}},
-    "weather": {"icon": "clear-night", "temperature": 40}
+    "weather": {"icon": "clear-night", "temperature": 40},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=26"
+      ]
+    }
   },
   {
     "result": "W",
@@ -99,10 +153,16 @@
     "date": "11/14/1964",
     "opponentId": "MSU",
     "score": {"away": 7, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 0], "home": [12, 8, 0, 14]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "clear-night", "temperature": 36}
+    "weather": {"icon": "clear-night", "temperature": 36},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=29"
+      ]
+    }
   },
   {
     "result": "W",
@@ -110,10 +170,18 @@
     "date": "11/21/1964",
     "opponentId": "IOWA",
     "score": {"away": 0, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 14, 0, 14]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "snow", "temperature": 21}
+    "weather": {"icon": "snow", "temperature": 21},
+    "stats": {"home": {"rushYards": 197}, "away": {"rushYards": 34}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1964s.pdf#page=30"]},
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=30"
+      ]
+    }
   },
   {
     "result": "L",
@@ -127,9 +195,15 @@
     },
     "opponentId": "USC",
     "score": {"away": 17, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 14, 0, 0], "home": [0, 0, 7, 13]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 1}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 49}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 49},
+    "sources": {
+      "linescore": [
+        "https://en.wikipedia.org/wiki/1964_Notre_Dame_Fighting_Irish_football_team#Game_summaries",
+        "https://archives.nd.edu/Football/Football-1964s.pdf#page=31"
+      ]
+    }
   }
 ]

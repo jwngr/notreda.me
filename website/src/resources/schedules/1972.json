@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 23, 1972 17:30:00 GMT-0400",
+    "date": "Sat Sep 23, 1972 13:30:00 GMT-0500",
     "location": {
       "city": "Evanston",
       "state": "IL",
@@ -11,26 +11,138 @@
     },
     "opponentId": "NW",
     "score": {"away": 37, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 16, 7, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 13}},
-    "weather": {"icon": "cloudy", "temperature": 59}
+    "weather": {"icon": "cloudy", "temperature": 59},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1972-09-25_v07_012.pdf#page=8"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "passYards": 95,
+        "passCompletions": 7,
+        "passAttempts": 17,
+        "yardsPerPass": 5.6,
+        "rushYards": 89,
+        "rushAttempts": 50,
+        "yardsPerRush": 1.8,
+        "penalties": 3,
+        "penaltyYards": 35,
+        "fumblesLost": 3,
+        "fumbles": 3,
+        "totalYards": 184
+      },
+      "away": {
+        "firstDowns": 24,
+        "passYards": 42,
+        "passCompletions": 4,
+        "passAttempts": 14,
+        "yardsPerPass": 3,
+        "interceptionsThrown": 2,
+        "rushYards": 386,
+        "rushAttempts": 73,
+        "yardsPerRush": 5.3,
+        "penalties": 7,
+        "penaltyYards": 75,
+        "fumblesLost": 0,
+        "fumbles": 1,
+        "totalYards": 428
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 30, 1972 17:30:00 GMT-0400",
+    "date": "Sat Sep 30, 1972 13:30:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 14, "home": 35},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 14], "home": [14, 7, 14, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 10}},
-    "weather": {"icon": "cloudy", "temperature": 51}
+    "weather": {"icon": "cloudy", "temperature": 51},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1972-10-02_v07_017.pdf#page=8"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-09-29_v07_016.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 29,
+        "passYards": 287,
+        "passCompletions": 17,
+        "passAttempts": 24,
+        "yardsPerPass": 12,
+        "interceptionsThrown": 1,
+        "rushYards": 349,
+        "rushAttempts": 55,
+        "yardsPerRush": 6.3,
+        "penalties": 6,
+        "penaltyYards": 68,
+        "fumblesLost": 3,
+        "fumbles": 4,
+        "totalYards": 636
+      },
+      "away": {
+        "firstDowns": 17,
+        "passYards": 61,
+        "passCompletions": 5,
+        "passAttempts": 17,
+        "yardsPerPass": 3.6,
+        "interceptionsThrown": 1,
+        "rushYards": 168,
+        "rushAttempts": 56,
+        "yardsPerRush": 3,
+        "penalties": 3,
+        "penaltyYards": 35,
+        "fumblesLost": 2,
+        "fumbles": 3,
+        "totalYards": 229
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 07, 1972 16:50:00 GMT-0400",
+    "date": "Sat Oct 07, 1972 12:50:00 GMT-0500",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -39,60 +151,308 @@
     },
     "opponentId": "MSU",
     "score": {"away": 16, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 3, 0, 10], "home": [0, 0, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 7}},
-    "weather": {"icon": "clear-day", "temperature": 55}
+    "weather": {"icon": "clear-day", "temperature": 55},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1972-10-09_v07_022.pdf#page=8"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-10-06_v07_021.pdf#page=16",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 6,
+        "passYards": 28,
+        "passCompletions": 3,
+        "passAttempts": 9,
+        "yardsPerPass": 3.1,
+        "interceptionsThrown": 3,
+        "rushYards": 163,
+        "rushAttempts": 39,
+        "yardsPerRush": 4.2,
+        "penalties": 7,
+        "penaltyYards": 66,
+        "fumblesLost": 0,
+        "fumbles": 0,
+        "totalYards": 191
+      },
+      "away": {
+        "firstDowns": 16,
+        "passYards": 82,
+        "passCompletions": 9,
+        "passAttempts": 19,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 1,
+        "rushYards": 256,
+        "rushAttempts": 64,
+        "yardsPerRush": 4,
+        "penalties": 1,
+        "penaltyYards": 15,
+        "fumblesLost": 1,
+        "fumbles": 5,
+        "totalYards": 338
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 14, 1972 17:30:00 GMT-0400",
+    "date": "Sat Oct 14, 1972 13:30:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 16, "home": 42},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 8, 8], "home": [7, 7, 7, 21]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"icon": "clear-day", "temperature": 56}
+    "weather": {"icon": "clear-day", "temperature": 56},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1972-10-16_v07_027.pdf#page=8"]
+      },
+      "date": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7b/1972_Tulane_Green_Wave_football_media_guide.pdf#page=94",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "passYards": 95,
+        "passCompletions": 7,
+        "passAttempts": 18,
+        "yardsPerPass": 5.3,
+        "interceptionsThrown": 1,
+        "rushYards": 292,
+        "rushAttempts": 55,
+        "yardsPerRush": 5.3,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "fumblesLost": 4,
+        "fumbles": 4,
+        "totalYards": 387
+      },
+      "away": {
+        "firstDowns": 9,
+        "passYards": 59,
+        "passCompletions": 7,
+        "passAttempts": 22,
+        "yardsPerPass": 2.7,
+        "interceptionsThrown": 2,
+        "rushYards": 66,
+        "rushAttempts": 51,
+        "yardsPerRush": 1.3,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "fumblesLost": 2,
+        "fumbles": 5,
+        "totalYards": 125
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 21, 1972 17:30:00 GMT-0400",
+    "date": "Sat Oct 21, 1972 13:30:00 GMT-0500",
     "opponentId": "MIZ",
     "score": {"away": 30, "home": 26},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 14, 6, 3], "home": [7, 7, 0, 12]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "rain", "temperature": 48}
+    "weather": {"icon": "rain", "temperature": 48},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "passYards": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "penalties": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "fumbles": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"],
+        "totalYards": ["https://archives.nd.edu/observer/1972-10-23_v07_032.pdf#page=7"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-10-20_v07_031.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "passYards": 108,
+        "passCompletions": 7,
+        "passAttempts": 17,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 2,
+        "rushYards": 248,
+        "rushAttempts": 46,
+        "yardsPerRush": 5.4,
+        "penalties": 3,
+        "penaltyYards": 35,
+        "fumblesLost": 2,
+        "fumbles": 5,
+        "totalYards": 356
+      },
+      "away": {
+        "firstDowns": 18,
+        "passYards": 106,
+        "passCompletions": 4,
+        "passAttempts": 7,
+        "yardsPerPass": 15.1,
+        "interceptionsThrown": 0,
+        "rushYards": 223,
+        "rushAttempts": 72,
+        "yardsPerRush": 3.1,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "fumblesLost": 0,
+        "fumbles": 4,
+        "totalYards": 329
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 28, 1972 17:30:00 GMT-0400",
+    "date": "Sat Oct 28, 1972 13:30:00 GMT-0500",
     "opponentId": "TCU",
     "score": {"away": 0, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 7, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 13}},
-    "weather": {"icon": "cloudy", "temperature": 54}
+    "weather": {"icon": "cloudy", "temperature": 54},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"],
+        "firstDowns": ["https://archives.nd.edu/observer/1972-10-30_v07_037.pdf#page=8"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v07/1972-10-27_v07_036.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {"totalYards": 520, "passYards": 88, "rushYards": 432},
+      "away": {"firstDowns": 8, "totalYards": 132, "passYards": 62, "rushYards": 70}
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 04, 1972 16:30:00 GMT-0500",
+    "date": "Sat Nov 04, 1972 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 23, "home": 42},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 16], "home": [14, 21, 0, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 12}},
-    "weather": {"icon": "cloudy", "temperature": 57}
+    "weather": {"icon": "cloudy", "temperature": 57},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "penalties": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "fumbles": ["https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12"],
+        "totalYards": [
+          "https://archives.nd.edu/observer/1972-11-06_v07_042.pdf#page=12",
+          "https://archives.nd.edu/Football/Football-1972s.pdf#page=21"
+        ]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-11-03_v07_041.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 33,
+        "passYards": 71,
+        "passCompletions": 7,
+        "passAttempts": 10,
+        "yardsPerPass": 7.1,
+        "interceptionsThrown": 1,
+        "rushYards": 526,
+        "rushAttempts": 79,
+        "yardsPerRush": 6.7,
+        "penalties": 6,
+        "penaltyYards": 71,
+        "fumblesLost": 1,
+        "fumbles": 1,
+        "totalYards": 597
+      },
+      "away": {
+        "firstDowns": 25,
+        "passYards": 277,
+        "passCompletions": 17,
+        "passAttempts": 26,
+        "yardsPerPass": 10.7,
+        "interceptionsThrown": 1,
+        "rushYards": 170,
+        "rushAttempts": 58,
+        "yardsPerRush": 2.9,
+        "penalties": 6,
+        "penaltyYards": 60,
+        "fumblesLost": 1,
+        "fumbles": 3,
+        "totalYards": 447
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 11, 1972 18:05:00 GMT-0500",
+    "date": "Sat Nov 11, 1972 13:00:00 GMT-0700",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -101,25 +461,99 @@
     },
     "opponentId": "AF",
     "score": {"away": 21, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 0, 7], "home": [0, 0, 7, 0]},
     "headCoach": "Ara Parseghian",
-    "rankings": {"away": {"ap": 12}}
+    "rankings": {"away": {"ap": 12}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-11-13_v07_047.pdf#page=8"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1972-11-10_v07_046.pdf#page=12",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 300,
+        "passYards": 99,
+        "passCompletions": 8,
+        "passAttempts": 25,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 4,
+        "rushYards": 201,
+        "rushAttempts": 52,
+        "yardsPerRush": 3.9,
+        "penalties": 10,
+        "penaltyYards": 95,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 19,
+        "totalYards": 386,
+        "passYards": 92,
+        "passCompletions": 7,
+        "passAttempts": 14,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 1,
+        "rushYards": 294,
+        "rushAttempts": 52,
+        "yardsPerRush": 5.7,
+        "penalties": 8,
+        "penaltyYards": 82,
+        "fumblesLost": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 18, 1972 16:30:00 GMT-0500",
+    "date": "Sat Nov 18, 1972 13:30:00 GMT-0500",
     "opponentId": "MIAMI",
     "score": {"away": 17, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 0, 14], "home": [13, 0, 7, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 10}},
-    "weather": {"icon": "cloudy", "temperature": 35}
+    "weather": {"icon": "cloudy", "temperature": 35},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1972-11-28_v07_052.pdf#page=8",
+        "https://archives.nd.edu/Football/Football-1972s.pdf#page=23",
+        "https://archives.nd.edu/Football/Football-1972s.pdf#page=26"
+      ],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1972-11-28_v07_052.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-11-28_v07_052.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-11-28_v07_052.pdf#page=8"]
+      },
+      "date": [
+        "https://upload.wikimedia.org/wikipedia/commons/7/7b/1972_Tulane_Green_Wave_football_media_guide.pdf#page=95",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {"totalYards": 240, "interceptionsThrown": 1, "fumblesLost": 3},
+      "away": {"totalYards": 309}
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Dec 02, 1972 19:00:00 GMT-0500",
+    "date": "Sat Dec 02, 1972 13:05:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -128,18 +562,80 @@
     },
     "opponentId": "USC",
     "score": {"away": 23, "home": 45},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 13, 0], "home": [19, 0, 13, 13]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 10}, "home": {"ap": 1}},
-    "weather": {"icon": "clear-day", "temperature": 62}
+    "weather": {"icon": "clear-day", "temperature": 62},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8",
+        "https://archives.nd.edu/Football/Football-1972s.pdf#page=24",
+        "https://archives.nd.edu/Football/Football-1972s.pdf#page=25",
+        "https://archives.nd.edu/Football/Football-1972s.pdf#page=26"
+      ],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "penalties": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/observer/1972-12-04_v07_056.pdf#page=8"]
+      },
+      "date": [
+        "https://hollywoodcollectibles.com/cdn/shop/products/img626_9edad8f8-1a31-4456-89ac-1e28520a3835_600x.jpg?v=1609971634",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "passYards": 150,
+        "passCompletions": 10,
+        "passAttempts": 20,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 2,
+        "rushYards": 170,
+        "rushAttempts": 41,
+        "yardsPerRush": 4.1,
+        "penalties": 10,
+        "penaltyYards": 83,
+        "fumblesLost": 0,
+        "fumbles": 0,
+        "totalYards": 320
+      },
+      "away": {
+        "firstDowns": 19,
+        "passYards": 199,
+        "passCompletions": 14,
+        "passAttempts": 24,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 2,
+        "rushYards": 161,
+        "rushAttempts": 51,
+        "yardsPerRush": 3.2,
+        "penalties": 7,
+        "penaltyYards": 97,
+        "fumblesLost": 2,
+        "fumbles": 3,
+        "totalYards": 360
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 01, 1973 23:00:00 GMT-0500",
+    "date": "Mon Jan 01, 1973 20:00:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -153,6 +649,90 @@
     "nickname": "Orange Bowl",
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 9}, "away": {"ap": 12}},
-    "weather": {"icon": "clear-night", "temperature": 73}
+    "weather": {"icon": "clear-night", "temperature": 73},
+    "stats": {
+      "home": {
+        "firstDowns": 30,
+        "totalYards": 560,
+        "passYards": 260,
+        "passCompletions": 17,
+        "passAttempts": 26,
+        "yardsPerPass": 10,
+        "interceptionsThrown": 1,
+        "rushYards": 300,
+        "rushAttempts": 64,
+        "yardsPerRush": 4.7,
+        "penalties": 5,
+        "penaltyYards": 68,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 207,
+        "passYards": 103,
+        "passCompletions": 9,
+        "passAttempts": 23,
+        "yardsPerPass": 4.5,
+        "interceptionsThrown": 3,
+        "rushYards": 104,
+        "rushAttempts": 44,
+        "yardsPerRush": 2.4,
+        "penalties": 1,
+        "penaltyYards": 15,
+        "fumblesLost": 0,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "totalYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "passYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "passCompletions": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "passAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "yardsPerPass": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "interceptionsThrown": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "rushYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "rushAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "yardsPerRush": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "penalties": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "penaltyYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "fumblesLost": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ],
+        "fumbles": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=75"
+        ]
+      },
+      "date": [
+        "https://www.huskermax.com/game/1972-notre-dame-football/",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=154"
+      ]
+    }
   }
 ]

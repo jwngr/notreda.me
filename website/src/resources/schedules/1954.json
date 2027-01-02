@@ -5,10 +5,93 @@
     "date": "09/25/1954",
     "opponentId": "TEX",
     "score": {"away": 0, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 7, 7]},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 2}, "away": {"ap": 4}},
-    "weather": {"icon": "clear-night", "temperature": 62}
+    "weather": {"icon": "clear-night", "temperature": 62},
+    "sources": {
+      "linescore": [
+        "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "totalYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "passYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "passCompletions": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "passAttempts": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "yardsPerPass": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "interceptionsThrown": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "rushYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "rushAttempts": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "yardsPerRush": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "penalties": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "penaltyYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "fumblesLost": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ],
+        "fumbles": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/54/ut-nd.htm#team-statistics"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 347,
+        "passYards": 146,
+        "passCompletions": 8,
+        "passAttempts": 17,
+        "yardsPerPass": 8.6,
+        "interceptionsThrown": 1,
+        "rushYards": 201,
+        "rushAttempts": 55,
+        "yardsPerRush": 3.7,
+        "penalties": 10,
+        "penaltyYards": 115,
+        "fumblesLost": 1,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 14,
+        "totalYards": 240,
+        "passYards": 62,
+        "passCompletions": 6,
+        "passAttempts": 21,
+        "yardsPerPass": 3,
+        "interceptionsThrown": 4,
+        "rushYards": 178,
+        "rushAttempts": 38,
+        "yardsPerRush": 4.7,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "fumblesLost": 4,
+        "fumbles": 5
+      }
+    }
   },
   {
     "result": "L",
@@ -44,10 +127,11 @@
     "date": "10/16/1954",
     "opponentId": "MSU",
     "score": {"away": 19, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [13, 0, 0, 6], "home": [0, 7, 7, 6]},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "rain", "temperature": 41}
+    "weather": {"icon": "rain", "temperature": 41},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=8"]}
   },
   {
     "result": "W",
@@ -55,10 +139,11 @@
     "date": "10/30/1954",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 6, 0, 0]},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 6}, "away": {"ap": 15}},
-    "weather": {"icon": "rain", "temperature": 48}
+    "weather": {"icon": "rain", "temperature": 48},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=12"]}
   },
   {
     "result": "W",
@@ -72,10 +157,18 @@
     },
     "opponentId": "PENN",
     "score": {"away": 42, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 14, 14], "home": [0, 0, 7, 0]},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 34}
+    "weather": {"icon": "clear-night", "temperature": 34},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=14"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=14"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=14"]
+      }
+    },
+    "stats": {"home": {"passYards": 27, "rushYards": 224}, "away": {}}
   },
   {
     "result": "W",
@@ -86,7 +179,14 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 35}
+    "weather": {"icon": "clear-night", "temperature": 35},
+    "stats": {"home": {"passYards": 213, "rushYards": 185}, "away": {}},
+    "sources": {
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=15"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=15"]
+      }
+    }
   },
   {
     "result": "W",
@@ -102,7 +202,26 @@
     "score": {"away": 34, "home": 18},
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
-    "rankings": {"away": {"ap": 4}, "home": {"ap": 19}}
+    "rankings": {"away": {"ap": 4}, "home": {"ap": 19}},
+    "stats": {
+      "home": {},
+      "away": {
+        "totalYards": 493,
+        "passYards": 233,
+        "passCompletions": 12,
+        "passAttempts": 19,
+        "yardsPerPass": 12.3
+      }
+    },
+    "sources": {
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=16"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=16"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=16"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=16"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=16"]
+      }
+    }
   },
   {
     "result": "W",
@@ -113,7 +232,30 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"home": {"ap": 4}, "away": {"ap": 17}},
-    "weather": {"icon": "cloudy", "temperature": 34}
+    "weather": {"icon": "cloudy", "temperature": 34},
+    "stats": {
+      "home": {
+        "passCompletions": 2,
+        "passAttempts": 9,
+        "interceptionsThrown": 2,
+        "rushYards": 373,
+        "penalties": 8,
+        "fumblesLost": 4,
+        "fumbles": 9
+      },
+      "away": {}
+    },
+    "sources": {
+      "stats": {
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=17"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=17"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=17"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=17"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=17"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=17"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=17"]
+      }
+    }
   },
   {
     "result": "W",
@@ -130,6 +272,23 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Terry Brennan",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "clear-night", "temperature": 48}
+    "weather": {"icon": "clear-night", "temperature": 48},
+    "stats": {
+      "home": {"firstDowns": 7, "rushYards": 54, "passYards": 49},
+      "away": {"firstDowns": 23, "totalYards": 477, "penaltyYards": 175, "rushYards": 321}
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=18"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=18"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1954s.pdf#page=18"],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn97071090/1954-12-05/ed-1/seq-13.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn97071090/1954-12-05/ed-1/seq-13.pdf#page=1"
+        ]
+      }
+    }
   }
 ]

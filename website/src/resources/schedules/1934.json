@@ -5,8 +5,11 @@
     "date": "10/06/1934",
     "opponentId": "TEX",
     "score": {"away": 7, "home": 6},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 6, 0, 0]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0068/VOL_0068_ISSUE_0004.pdf#page=15"]
+    }
   },
   {
     "result": "W",
@@ -23,8 +26,20 @@
     "date": "10/20/1934",
     "opponentId": "CAR",
     "score": {"away": 0, "home": 13},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 0, 0, 0], "home": [6, 0, 7, 0]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/Scholastic/VOL_0068/VOL_0068_ISSUE_0006.pdf#page=12",
+        "https://archives.nd.edu/Scholastic/VOL_0068/VOL_0068_ISSUE_0006.pdf#page=16"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0068/VOL_0068_ISSUE_0006.pdf#page=13"
+        ]
+      }
+    },
+    "stats": {"home": {"firstDowns": 5}, "away": {"firstDowns": 3}}
   },
   {
     "result": "W",
@@ -32,8 +47,18 @@
     "date": "10/27/1934",
     "opponentId": "WIS",
     "score": {"away": 0, "home": 19},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 6, 13, 0]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/Scholastic/VOL_0068/VOL_0068_ISSUE_0007.pdf#page=13",
+        "https://archives.nd.edu/Scholastic/VOL_0068/VOL_0068_ISSUE_0007.pdf#page=16"
+      ],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Alumnus/VOL_0013/VOL_0013_ISSUE_0003.pdf#page=11"]
+      }
+    },
+    "stats": {"home": {"firstDowns": 15}, "away": {"firstDowns": 6}}
   },
   {
     "result": "L",
@@ -56,8 +81,11 @@
     "date": "11/10/1934",
     "opponentId": "NAVY",
     "score": {"away": 10, "home": 6},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Elmer Layden"
+    "linescore": {"away": [0, 3, 0, 7], "home": [0, 0, 0, 6]},
+    "headCoach": "Elmer Layden",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Alumnus/VOL_0013/VOL_0013_ISSUE_0003.pdf#page=12"]
+    }
   },
   {
     "result": "W",
@@ -109,12 +137,42 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1934 game chapter, p. 164, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1934 game chapter, p. 164, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1934 game chapter, p. 164, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1934 game chapter, p. 164, Statistics table"
+        ],
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1934 game chapter, p. 164, Statistics table"
         ]
       }
     },
     "stats": {
-      "home": {"firstDowns": 6, "passYards": 99, "passCompletions": 3, "passAttempts": 9},
-      "away": {"firstDowns": 4, "passYards": 40, "passCompletions": 3, "passAttempts": 6}
+      "home": {
+        "firstDowns": 6,
+        "passYards": 99,
+        "passCompletions": 3,
+        "passAttempts": 9,
+        "fumbles": 2,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "interceptionsThrown": 1
+      },
+      "away": {
+        "firstDowns": 4,
+        "passYards": 40,
+        "passCompletions": 3,
+        "passAttempts": 6,
+        "fumbles": 1,
+        "penalties": 2,
+        "penaltyYards": 10,
+        "interceptionsThrown": 1
+      }
     }
   },
   {

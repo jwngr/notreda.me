@@ -42,7 +42,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Elmer Layden",
     "rankings": {"away": {"ap": 2}},
-    "weather": {"temperature": 54, "icon": "unknown"}
+    "weather": {"temperature": 54, "icon": "unknown"},
+    "sources": {
+      "stats": {"firstDowns": ["https://archives.nd.edu/Football/Football-1940s.pdf#page=2"]}
+    },
+    "stats": {"home": {}, "away": {"firstDowns": 18}}
   },
   {
     "result": "W",
@@ -84,6 +88,21 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "fumblesLost": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
+        ],
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1940 game chapter, p. 218, Statistics table"
         ]
       }
     },
@@ -93,14 +112,24 @@
         "rushYards": 69,
         "passYards": 2,
         "passCompletions": 1,
-        "passAttempts": 8
+        "passAttempts": 8,
+        "fumbles": 3,
+        "penalties": 5,
+        "penaltyYards": 65,
+        "fumblesLost": 2,
+        "interceptionsThrown": 1
       },
       "away": {
         "firstDowns": 15,
         "rushYards": 167,
         "passYards": 78,
         "passCompletions": 6,
-        "passAttempts": 19
+        "passAttempts": 19,
+        "fumbles": 1,
+        "penalties": 1,
+        "penaltyYards": 15,
+        "fumblesLost": 0,
+        "interceptionsThrown": 4
       }
     }
   },
@@ -110,10 +139,58 @@
     "date": "11/09/1940",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [6, 0, 0, 7]},
     "headCoach": "Elmer Layden",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"temperature": 40, "icon": "unknown"}
+    "weather": {"temperature": 40, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042472/1940-11-10/ed-1/seq-7.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 6,
+        "totalYards": 175,
+        "passYards": 120,
+        "passCompletions": 6,
+        "passAttempts": 8,
+        "yardsPerPass": 15,
+        "rushYards": 55
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 223,
+        "passYards": 60,
+        "passCompletions": 5,
+        "passAttempts": 10,
+        "yardsPerPass": 6,
+        "rushYards": 163
+      }
+    }
   },
   {
     "result": "L",
@@ -121,9 +198,10 @@
     "date": "11/16/1940",
     "opponentId": "IOWA",
     "score": {"away": 7, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [0, 0, 0, 0]},
     "headCoach": "Elmer Layden",
-    "rankings": {"home": {"ap": 7}}
+    "rankings": {"home": {"ap": 7}},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1940s.pdf#page=3"]}
   },
   {
     "result": "L",

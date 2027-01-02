@@ -64,9 +64,14 @@
     "date": "10/31/1942",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 9},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 6, 0, 3]},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 4}}
+    "rankings": {"home": {"ap": 4}},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-11-01/ed-1/seq-12.pdf#page=1"
+      ]
+    }
   },
   {
     "result": "W",
@@ -105,12 +110,42 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1942 game chapter, p. 240, Statistics table"
+        ],
+        "interceptionsThrown": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1942 game chapter, p. 240, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1942 game chapter, p. 240, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1942 game chapter, p. 240, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1942 game chapter, p. 240, Statistics table"
         ]
       }
     },
     "stats": {
-      "home": {"firstDowns": 14, "passYards": 22, "passCompletions": 4, "passAttempts": 18},
-      "away": {"firstDowns": 3, "passYards": 58, "passCompletions": 3, "passAttempts": 8}
+      "home": {
+        "firstDowns": 14,
+        "passYards": 22,
+        "passCompletions": 4,
+        "passAttempts": 18,
+        "interceptionsThrown": 2,
+        "fumbles": 0,
+        "penalties": 2,
+        "penaltyYards": 20
+      },
+      "away": {
+        "firstDowns": 3,
+        "passYards": 58,
+        "passCompletions": 3,
+        "passAttempts": 8,
+        "interceptionsThrown": 2,
+        "fumbles": 2,
+        "penalties": 3,
+        "penaltyYards": 35
+      }
     }
   },
   {
@@ -121,7 +156,15 @@
     "score": {"away": 32, "home": 20},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 4}, "away": {"ap": 6}}
+    "rankings": {"home": {"ap": 4}, "away": {"ap": 6}},
+    "sources": {
+      "stats": {
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-11-15/ed-1/seq-13.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {"home": {}, "away": {"rushYards": 319}}
   },
   {
     "result": "W",
@@ -145,9 +188,15 @@
     },
     "opponentId": "USC",
     "score": {"away": 13, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [6, 7, 0, 0], "home": [0, 0, 0, 0]},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 8}, "home": {"ap": 14}}
+    "rankings": {"away": {"ap": 8}, "home": {"ap": 14}},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-11-29/ed-1/seq-6.pdf#page=1",
+        "https://archives.nd.edu/Football/Football-1942s.pdf#page=3"
+      ]
+    }
   },
   {
     "result": "T",
@@ -161,8 +210,15 @@
     },
     "opponentId": "GRTLK",
     "score": {"away": 13, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 13, 0], "home": [6, 7, 0, 0]},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 8}}
+    "rankings": {"away": {"ap": 8}},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-12-06/ed-1/seq-10.pdf#page=1",
+        "https://archives.nd.edu/Football/Football-1942s.pdf#page=4",
+        "https://fightingirish.com/news/2012/10/04/soldier-field-of-fortune"
+      ]
+    }
   }
 ]

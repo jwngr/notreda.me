@@ -11,10 +11,23 @@
     },
     "opponentId": "PENN",
     "score": {"away": 7, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 0, 7, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 10}, "home": {"ap": 12}},
-    "weather": {"icon": "clear-night", "temperature": 57}
+    "weather": {"icon": "clear-night", "temperature": 57},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=12"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=12"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=12"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 15, "passYards": 188, "rushYards": 153},
+      "away": {"firstDowns": 11, "passYards": 97, "passCompletions": 10, "rushYards": 183}
+    }
   },
   {
     "result": "W",
@@ -28,10 +41,93 @@
     },
     "opponentId": "TEX",
     "score": {"away": 14, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 7], "home": [0, 3, 0, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 19}, "home": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 68}
+    "weather": {"icon": "clear-night", "temperature": 68},
+    "sources": {
+      "linescore": [
+        "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "totalYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "passYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "passCompletions": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "passAttempts": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "yardsPerPass": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "interceptionsThrown": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "rushYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "rushAttempts": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "yardsPerRush": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "penalties": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "penaltyYards": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "fumblesLost": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ],
+        "fumbles": [
+          "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/52/ut-nd.htm"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "totalYards": 221,
+        "passYards": 88,
+        "passCompletions": 11,
+        "passAttempts": 22,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 2,
+        "rushYards": 133,
+        "rushAttempts": 43,
+        "yardsPerRush": 3.1,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 288,
+        "passYards": 70,
+        "passCompletions": 7,
+        "passAttempts": 17,
+        "yardsPerPass": 4.1,
+        "interceptionsThrown": 0,
+        "rushYards": 218,
+        "rushAttempts": 49,
+        "yardsPerRush": 4.4,
+        "penalties": 7,
+        "penaltyYards": 71,
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "L",
@@ -56,10 +152,23 @@
     },
     "opponentId": "PUR",
     "score": {"away": 26, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 6, 0, 6], "home": [7, 0, 0, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 9}},
-    "weather": {"temperature": 29, "icon": "unknown"}
+    "weather": {"temperature": 29, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=15"],
+      "stats": {
+        "fumbles": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=15"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=15"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=15"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=15"]
+      }
+    },
+    "stats": {
+      "home": {"rushYards": 63, "rushAttempts": 34, "yardsPerRush": 1.9, "fumbles": 11},
+      "away": {"fumbles": 10}
+    }
   },
   {
     "result": "W",
@@ -67,10 +176,11 @@
     "date": "10/25/1952",
     "opponentId": "UNC",
     "score": {"away": 14, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 7], "home": [7, 7, 13, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 16}},
-    "weather": {"icon": "clear-night", "temperature": 34}
+    "weather": {"icon": "clear-night", "temperature": 34},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=16"]}
   },
   {
     "result": "W",
@@ -89,10 +199,11 @@
     "date": "11/08/1952",
     "opponentId": "OKLA",
     "score": {"away": 21, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 7, 0], "home": [0, 7, 7, 13]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 10}, "away": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 36}
+    "weather": {"icon": "cloudy", "temperature": 36},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=20"]}
   },
   {
     "result": "L",
@@ -106,10 +217,30 @@
     },
     "opponentId": "MSU",
     "score": {"away": 3, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 3, 0], "home": [0, 0, 14, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 6}, "home": {"ap": 1}},
-    "weather": {"icon": "cloudy", "temperature": 50}
+    "weather": {"icon": "cloudy", "temperature": 50},
+    "sources": {
+      "linescore": ["https://oregonnews.uoregon.edu/lccn/sn85042470/1952-11-16/ed-1/seq-16.pdf"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=22"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=22"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=22"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=22"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=22"]
+      }
+    },
+    "stats": {
+      "home": {"passYards": 41, "rushYards": 128},
+      "away": {
+        "passYards": 150,
+        "rushYards": 147,
+        "penaltyYards": 89,
+        "fumblesLost": 7,
+        "fumbles": 7
+      }
+    }
   },
   {
     "result": "W",
@@ -134,9 +265,33 @@
     "date": "11/29/1952",
     "opponentId": "USC",
     "score": {"away": 0, "home": 9},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 6, 3, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 7}, "away": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 11}
+    "weather": {"icon": "clear-night", "temperature": 11},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1952s.pdf#page=24"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 12,
+        "passYards": 10,
+        "passCompletions": 1,
+        "passAttempts": 15,
+        "yardsPerPass": 0.7,
+        "interceptionsThrown": 2,
+        "rushYards": 194
+      },
+      "away": {"firstDowns": 5, "interceptionsThrown": 5, "rushYards": 64}
+    }
   }
 ]

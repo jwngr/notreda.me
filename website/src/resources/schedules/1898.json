@@ -21,21 +21,36 @@
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "10/23/1898",
+    "date": "10/22/1898",
     "location": {"city": "Ann Arbor", "state": "MI", "coordinates": [42.281422, -83.748482]},
     "opponentId": "MICH",
     "score": {"away": 0, "home": 23},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Frank E. Hering"
+    "headCoach": "Frank E. Hering",
+    "sources": {
+      "date": [
+        "https://archives.nd.edu/Scholastic/VOL_0032/VOL_0032_ISSUE_0007.pdf#page=22",
+        "https://archives.nd.edu/Scholastic/VOL_0032/VOL_0032_ISSUE_0008.pdf#page=11",
+        "https://mgoblue.com/game-center/1708",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=122"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "10/29/1898",
+    "date": "10/27/1898",
     "opponentId": "DEP",
     "score": {"away": 0, "home": 32},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Frank E. Hering"
+    "headCoach": "Frank E. Hering",
+    "sources": {
+      "date": [
+        "https://depauwtigers.com/sports/football/opponent-history/university-of-notre-dame/326",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=122",
+        "https://archives.nd.edu/Scholastic/VOL_0032/VOL_0032_ISSUE_0008.pdf#page=11"
+      ]
+    }
   },
   {
     "result": "L",

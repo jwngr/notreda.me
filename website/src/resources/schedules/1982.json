@@ -2,30 +2,174 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sun Sep 19, 1982 00:00:00 GMT-0400",
+    "date": "Sat Sep 18, 1982 20:10:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 17, "home": 23},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 10], "home": [3, 10, 10, 0]},
     "coverage": ["ABC"],
     "headCoach": "Gerry Faust",
     "rankings": {"home": {"ap": 20}, "away": {"ap": 10}},
-    "weather": {"icon": "clear-night", "temperature": 49}
+    "weather": {"icon": "clear-night", "temperature": 49},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=11"],
+        "possession": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=13"
+        ],
+        "thirdDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=13"
+        ],
+        "fourthDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=4",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=5",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=10",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=11"
+        ],
+        "fourthDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=4",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=5",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=10",
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=11"
+        ],
+        "thirdDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=13"
+        ]
+      },
+      "date": [
+        "https://bentley.umich.edu/athdept/football/fbstats/1982/1982nd.pdf#page=2",
+        "https://archives.nd.edu/observer/1982-09-18_v17_016.pdf#page=20"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "totalYards": 419,
+        "passYards": 141,
+        "passCompletions": 15,
+        "passAttempts": 22,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 0,
+        "rushYards": 278,
+        "rushAttempts": 55,
+        "yardsPerRush": 5.1,
+        "penalties": 7,
+        "penaltyYards": 66,
+        "fumblesLost": 1,
+        "fumbles": 2,
+        "possession": "36:18",
+        "thirdDownConversions": 5,
+        "fourthDownConversions": 1,
+        "fourthDownAttempts": 2
+      },
+      "away": {
+        "firstDowns": 14,
+        "totalYards": 227,
+        "passYards": 186,
+        "passCompletions": 12,
+        "passAttempts": 21,
+        "yardsPerPass": 8.9,
+        "interceptionsThrown": 1,
+        "rushYards": 41,
+        "rushAttempts": 36,
+        "yardsPerRush": 1.1,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "fumblesLost": 2,
+        "fumbles": 2,
+        "possession": "23:42",
+        "thirdDownConversions": 0,
+        "thirdDownAttempts": 11,
+        "fourthDownConversions": 1,
+        "fourthDownAttempts": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 25, 1982 17:30:00 GMT-0400",
+    "date": "Sat Sep 25, 1982 13:30:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 14, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 0, 0], "home": [7, 7, 7, 7]},
     "headCoach": "Gerry Faust",
     "rankings": {"home": {"ap": 10}},
-    "weather": {"icon": "cloudy", "temperature": 61}
+    "weather": {"icon": "cloudy", "temperature": 61},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=14"]
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/v17/1982-09-24_v17_021.pdf#page=14",
+        "https://archives.nd.edu/Scholastic/VOL_0124/VOL_0124_ISSUE_0001.pdf#page=19"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "totalYards": 403,
+        "passYards": 115,
+        "passCompletions": 9,
+        "passAttempts": 17,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 0,
+        "rushYards": 288,
+        "rushAttempts": 54,
+        "yardsPerRush": 5.3,
+        "penalties": 5,
+        "penaltyYards": 42,
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "totalYards": 289,
+        "passYards": 278,
+        "passCompletions": 25,
+        "passAttempts": 39,
+        "yardsPerPass": 7.1,
+        "interceptionsThrown": 0,
+        "rushYards": 11,
+        "rushAttempts": 24,
+        "yardsPerRush": 0.5,
+        "penalties": 2,
+        "penaltyYards": 19,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 02, 1982 16:00:00 GMT-0400",
+    "date": "Sat Oct 02, 1982 13:00:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -34,37 +178,202 @@
     },
     "opponentId": "MSU",
     "score": {"away": 11, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [2, 9, 0, 0], "home": [0, 0, 3, 0]},
     "headCoach": "Gerry Faust",
     "rankings": {"away": {"ap": 11}},
-    "weather": {"icon": "cloudy", "temperature": 71}
+    "weather": {"icon": "cloudy", "temperature": 71},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=18"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1982-10-01_v17_027.pdf#page=12",
+        "https://archives.nd.edu/Scholastic/VOL_0124/VOL_0124_ISSUE_0001.pdf#page=19"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 13,
+        "totalYards": 140,
+        "passYards": 121,
+        "passCompletions": 16,
+        "passAttempts": 40,
+        "yardsPerPass": 3,
+        "interceptionsThrown": 4,
+        "rushYards": 19,
+        "rushAttempts": 28,
+        "yardsPerRush": 0.7,
+        "penalties": 5,
+        "penaltyYards": 61,
+        "fumblesLost": 2,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 16,
+        "totalYards": 280,
+        "passYards": 126,
+        "passCompletions": 9,
+        "passAttempts": 20,
+        "yardsPerPass": 6.3,
+        "interceptionsThrown": 3,
+        "rushYards": 154,
+        "rushAttempts": 59,
+        "yardsPerRush": 2.6,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 09, 1982 17:30:00 GMT-0400",
+    "date": "Sat Oct 09, 1982 13:30:00 GMT-0500",
     "opponentId": "MIAMI",
     "score": {"away": 14, "home": 16},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 7], "home": [0, 7, 3, 6]},
     "headCoach": "Gerry Faust",
     "rankings": {"home": {"ap": 10}, "away": {"ap": 17}},
-    "weather": {"icon": "cloudy", "temperature": 63}
+    "weather": {"icon": "cloudy", "temperature": 63},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=22"]
+      },
+      "date": ["https://archives.nd.edu/observer/1982-10-09_v17_033.pdf#page=20"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "totalYards": 364,
+        "passYards": 167,
+        "passCompletions": 21,
+        "passAttempts": 33,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 1,
+        "rushYards": 197,
+        "rushAttempts": 50,
+        "yardsPerRush": 3.9,
+        "penalties": 10,
+        "penaltyYards": 105,
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 10,
+        "totalYards": 218,
+        "passYards": 151,
+        "passCompletions": 12,
+        "passAttempts": 26,
+        "yardsPerPass": 5.8,
+        "interceptionsThrown": 1,
+        "rushYards": 67,
+        "rushAttempts": 31,
+        "yardsPerRush": 2.2,
+        "penalties": 5,
+        "penaltyYards": 46,
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 16, 1982 17:30:00 GMT-0400",
+    "date": "Sat Oct 16, 1982 13:30:00 GMT-0500",
     "opponentId": "ARIZ",
     "score": {"away": 16, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 6, 10], "home": [10, 0, 0, 3]},
     "headCoach": "Gerry Faust",
     "rankings": {"home": {"ap": 9}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 46}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 46},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=25"]
+      },
+      "date": ["https://archives.nd.edu/observer/1982-10-16_v17_039.pdf#page=12"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "totalYards": 228,
+        "passYards": 80,
+        "passCompletions": 13,
+        "passAttempts": 21,
+        "yardsPerPass": 3.8,
+        "interceptionsThrown": 3,
+        "rushYards": 148,
+        "rushAttempts": 42,
+        "yardsPerRush": 3.5,
+        "penalties": 7,
+        "penaltyYards": 30,
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 19,
+        "totalYards": 272,
+        "passYards": 199,
+        "passCompletions": 19,
+        "passAttempts": 38,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 0,
+        "rushYards": 73,
+        "rushAttempts": 34,
+        "yardsPerRush": 2.1,
+        "penalties": 4,
+        "penaltyYards": 20,
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "T",
     "isHomeGame": false,
-    "date": "Sat Oct 23, 1982 19:00:00 GMT-0400",
+    "date": "Sat Oct 23, 1982 13:00:00 GMT-0700",
     "location": {
       "city": "Eugene",
       "state": "OR",
@@ -73,25 +382,136 @@
     },
     "opponentId": "ORE",
     "score": {"away": 13, "home": 13},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 3, 3], "home": [3, 0, 3, 7]},
     "headCoach": "Gerry Faust",
     "rankings": {"away": {"ap": 15}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 69}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=29"]
+      },
+      "date": ["https://archives.nd.edu/Observer/v17/1982-10-22_v17_044.pdf#page=13"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 13,
+        "totalYards": 212,
+        "passYards": 101,
+        "passCompletions": 9,
+        "passAttempts": 22,
+        "yardsPerPass": 4.6,
+        "interceptionsThrown": 1,
+        "rushYards": 111,
+        "rushAttempts": 54,
+        "yardsPerRush": 2.1,
+        "penalties": 2,
+        "penaltyYards": 32,
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 11,
+        "totalYards": 253,
+        "passYards": 173,
+        "passCompletions": 14,
+        "passAttempts": 28,
+        "yardsPerPass": 6.2,
+        "interceptionsThrown": 1,
+        "rushYards": 80,
+        "rushAttempts": 31,
+        "yardsPerRush": 2.6,
+        "penalties": 4,
+        "penaltyYards": 35,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 30, 1982 16:00:00 GMT-0400",
+    "date": "Sat Oct 30, 1982 13:00:00 GMT-0400",
     "opponentId": "NAVY",
     "score": {"away": 10, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 2, 8], "home": [0, 13, 14, 0]},
     "headCoach": "Gerry Faust",
-    "weather": {"icon": "clear-day", "temperature": 69}
+    "weather": {"icon": "clear-day", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=32"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v17/1982-10-22_v17_044.pdf#page=11",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=159"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "totalYards": 328,
+        "passYards": 234,
+        "passCompletions": 19,
+        "passAttempts": 37,
+        "yardsPerPass": 6.3,
+        "interceptionsThrown": 0,
+        "rushYards": 94,
+        "rushAttempts": 48,
+        "yardsPerRush": 2,
+        "penalties": 7,
+        "penaltyYards": 86,
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 17,
+        "totalYards": 272,
+        "passYards": 199,
+        "passCompletions": 18,
+        "passAttempts": 44,
+        "yardsPerPass": 4.5,
+        "interceptionsThrown": 6,
+        "rushYards": 73,
+        "rushAttempts": 25,
+        "yardsPerRush": 2.9,
+        "penalties": 5,
+        "penaltyYards": 54,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 06, 1982 16:30:00 GMT-0500",
+    "date": "Sat Nov 06, 1982 13:30:00 GMT-0500",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -100,27 +520,138 @@
     },
     "opponentId": "PITT",
     "score": {"away": 31, "home": 16},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 0, 21], "home": [3, 3, 7, 3]},
     "headCoach": "Gerry Faust",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "clear-day", "temperature": 43}
+    "weather": {"icon": "clear-day", "temperature": 43},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=35"],
+        "fumblesLost": [
+          "https://archives.nd.edu/Football/Football-1982.pdf#page=35",
+          "https://archives.nd.edu/observer/1982-11-08_v17_049.pdf#page=18"
+        ]
+      },
+      "date": ["https://www.archives.nd.edu/observer/v17/1982-11-05_v17_048.pdf#page=12"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 25,
+        "totalYards": 438,
+        "passYards": 314,
+        "passCompletions": 26,
+        "passAttempts": 42,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 0,
+        "rushYards": 124,
+        "rushAttempts": 46,
+        "yardsPerRush": 2.7,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "fumblesLost": 2,
+        "fumbles": 6
+      },
+      "away": {
+        "firstDowns": 10,
+        "totalYards": 323,
+        "passYards": 126,
+        "passCompletions": 6,
+        "passAttempts": 15,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 0,
+        "rushYards": 197,
+        "rushAttempts": 33,
+        "yardsPerRush": 6,
+        "penalties": 5,
+        "penaltyYards": 36,
+        "fumbles": 0,
+        "fumblesLost": 0
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 13, 1982 18:50:00 GMT-0500",
+    "date": "Sat Nov 13, 1982 15:45:00 GMT-0500",
     "opponentId": "PSU",
     "score": {"away": 24, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 13, 0, 11], "home": [7, 7, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Gerry Faust",
     "rankings": {"home": {"ap": 13}, "away": {"ap": 5}},
-    "weather": {"icon": "cloudy", "temperature": 25}
+    "weather": {"icon": "cloudy", "temperature": 25},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=39"]
+      },
+      "date": ["https://archives.nd.edu/observer/1982-11-12_v17_053.pdf#page=2"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "totalYards": 268,
+        "passYards": 131,
+        "passCompletions": 9,
+        "passAttempts": 28,
+        "yardsPerPass": 4.7,
+        "interceptionsThrown": 0,
+        "rushYards": 137,
+        "rushAttempts": 46,
+        "yardsPerRush": 3,
+        "penalties": 3,
+        "penaltyYards": 13,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 17,
+        "totalYards": 382,
+        "passYards": 189,
+        "passCompletions": 11,
+        "passAttempts": 27,
+        "yardsPerPass": 7,
+        "interceptionsThrown": 1,
+        "rushYards": 193,
+        "rushAttempts": 43,
+        "yardsPerRush": 4.5,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 20, 1982 18:00:00 GMT-0500",
+    "date": "Sat Nov 20, 1982 13:00:00 GMT-0700",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -129,15 +660,72 @@
     },
     "opponentId": "AF",
     "score": {"away": 17, "home": 30},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 3, 14], "home": [7, 10, 7, 6]},
     "headCoach": "Gerry Faust",
     "rankings": {"away": {"ap": 18}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 39}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 39},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=43"],
+        "fumblesLost": [
+          "https://archives.nd.edu/Football/Football-1982.pdf#page=43",
+          "https://archives.nd.edu/observer/1982-11-22_v17_060.pdf#page=16"
+        ]
+      },
+      "date": ["https://archives.nd.edu/Observer/v17/1982-11-17_v17_057.pdf#page=12"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "totalYards": 366,
+        "passYards": 82,
+        "passCompletions": 5,
+        "passAttempts": 10,
+        "yardsPerPass": 8.2,
+        "interceptionsThrown": 2,
+        "rushYards": 284,
+        "rushAttempts": 66,
+        "yardsPerRush": 4.3,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "fumbles": 0,
+        "fumblesLost": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "totalYards": 382,
+        "passYards": 237,
+        "passCompletions": 16,
+        "passAttempts": 27,
+        "yardsPerPass": 8.8,
+        "interceptionsThrown": 1,
+        "rushYards": 145,
+        "rushAttempts": 35,
+        "yardsPerRush": 4.1,
+        "penalties": 7,
+        "penaltyYards": 59,
+        "fumbles": 1,
+        "fumblesLost": 1
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 27, 1982 18:50:00 GMT-0500",
+    "date": "Sat Nov 27, 1982 12:50:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -146,10 +734,67 @@
     },
     "opponentId": "USC",
     "score": {"away": 13, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 3, 3, 0], "home": [0, 3, 7, 7]},
     "coverage": ["CBS"],
     "headCoach": "Gerry Faust",
     "rankings": {"home": {"ap": 17}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 67}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 67},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "rushAttempts": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "yardsPerRush": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "penalties": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1982.pdf#page=47"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v17/1982-11-23_v17_061.pdf#page=13",
+        "https://archives.nd.edu/Scholastic/VOL_0124/VOL_0124_ISSUE_0001.pdf#page=19"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "totalYards": 297,
+        "passYards": 243,
+        "passCompletions": 24,
+        "passAttempts": 37,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 1,
+        "rushYards": 54,
+        "rushAttempts": 27,
+        "yardsPerRush": 2,
+        "penalties": 6,
+        "penaltyYards": 60,
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 24,
+        "totalYards": 392,
+        "passYards": 201,
+        "passCompletions": 18,
+        "passAttempts": 36,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 2,
+        "rushYards": 191,
+        "rushAttempts": 47,
+        "yardsPerRush": 4.1,
+        "penalties": 8,
+        "penaltyYards": 63,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   }
 ]

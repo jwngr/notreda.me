@@ -15,7 +15,41 @@
     "opponentId": "NAVY",
     "score": {"away": 2, "home": 26},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"],
+        "passYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"],
+        "passCompletions": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"
+        ],
+        "penaltyYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 12,
+        "passYards": 66,
+        "passCompletions": 2,
+        "passAttempts": 10,
+        "yardsPerPass": 6.6,
+        "penaltyYards": 75
+      },
+      "away": {
+        "firstDowns": 7,
+        "passYards": 69,
+        "passCompletions": 6,
+        "passAttempts": 19,
+        "yardsPerPass": 3.6,
+        "penaltyYards": 15
+      }
+    }
   },
   {
     "result": "W",
@@ -24,7 +58,41 @@
     "opponentId": "CAR",
     "score": {"away": 6, "home": 21},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"],
+        "passYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"],
+        "passCompletions": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"
+        ],
+        "penaltyYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=15"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "passYards": 87,
+        "passCompletions": 4,
+        "passAttempts": 9,
+        "yardsPerPass": 9.7,
+        "penaltyYards": 15
+      },
+      "away": {
+        "firstDowns": 7,
+        "passYards": 46,
+        "passCompletions": 2,
+        "passAttempts": 8,
+        "yardsPerPass": 5.8,
+        "penaltyYards": 35
+      }
+    }
   },
   {
     "result": "W",
@@ -39,7 +107,34 @@
     "opponentId": "PITT",
     "score": {"away": 35, "home": 19},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"],
+        "passYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"],
+        "passCompletions": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"
+        ],
+        "penaltyYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 8, "penaltyYards": 10},
+      "away": {
+        "firstDowns": 14,
+        "passYards": 0,
+        "passCompletions": 0,
+        "passAttempts": 1,
+        "yardsPerPass": 0,
+        "penaltyYards": 35
+      }
+    }
   },
   {
     "result": "W",
@@ -48,7 +143,41 @@
     "opponentId": "IND",
     "score": {"away": 0, "home": 27},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1930.pdf#page=76"],
+        "passYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"],
+        "passCompletions": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"
+        ],
+        "penaltyYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0003.pdf#page=16"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "passYards": 13,
+        "passCompletions": 1,
+        "passAttempts": 14,
+        "yardsPerPass": 0.9,
+        "penaltyYards": 40
+      },
+      "away": {
+        "firstDowns": 5,
+        "passYards": 4,
+        "passCompletions": 1,
+        "passAttempts": 5,
+        "yardsPerPass": 0.8,
+        "penaltyYards": 35
+      }
+    }
   },
   {
     "result": "W",
@@ -72,7 +201,47 @@
     "opponentId": "DRKE",
     "score": {"away": 7, "home": 28},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=4",
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=4",
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=4",
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=4",
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=4",
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "passYards": 69,
+        "passCompletions": 3,
+        "passAttempts": 8,
+        "yardsPerPass": 8.6
+      },
+      "away": {
+        "firstDowns": 11,
+        "passYards": 114,
+        "passCompletions": 8,
+        "passAttempts": 16,
+        "yardsPerPass": 7.1
+      }
+    }
   },
   {
     "result": "W",
@@ -86,8 +255,32 @@
     },
     "opponentId": "NW",
     "score": {"away": 14, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "linescore": {"away": [0, 0, 0, 14], "home": [0, 0, 0, 0]},
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"],
+        "passYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"],
+        "passCompletions": [
+          "https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"
+        ],
+        "passAttempts": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"],
+        "yardsPerPass": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"],
+        "penaltyYards": ["https://archives.nd.edu/Alumnus/VOL_0009/VOL_0009_ISSUE_0004.pdf#page=5"]
+      }
+    },
+    "stats": {
+      "home": {"firstDowns": 6, "penaltyYards": 30},
+      "away": {
+        "firstDowns": 9,
+        "passYards": 60,
+        "passCompletions": 4,
+        "passAttempts": 12,
+        "yardsPerPass": 5,
+        "penaltyYards": 50
+      }
+    }
   },
   {
     "result": "W",
@@ -123,12 +316,37 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1930 game chapter, p. 134, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1930 game chapter, p. 134, Statistics table"
+        ],
+        "penalties": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1930 game chapter, p. 134, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1930 game chapter, p. 134, Statistics table"
         ]
       }
     },
     "stats": {
-      "home": {"firstDowns": 5, "passYards": 3, "passCompletions": 1, "passAttempts": 8},
-      "away": {"firstDowns": 3, "passYards": 0, "passCompletions": 1, "passAttempts": 3}
+      "home": {
+        "firstDowns": 5,
+        "passYards": 3,
+        "passCompletions": 1,
+        "passAttempts": 8,
+        "fumbles": 3,
+        "penalties": 2,
+        "penaltyYards": 20
+      },
+      "away": {
+        "firstDowns": 3,
+        "passYards": 0,
+        "passCompletions": 1,
+        "passAttempts": 3,
+        "fumbles": 4,
+        "penalties": 5,
+        "penaltyYards": 45
+      }
     }
   },
   {

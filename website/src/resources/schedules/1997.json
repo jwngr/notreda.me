@@ -2,19 +2,130 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 06, 1997 17:30:00 GMT-0400",
+    "date": "Sat Sep 06, 1997 13:45:00 GMT-0500",
     "opponentId": "GT",
     "score": {"away": 13, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 0, 3], "home": [7, 3, 0, 7]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 11}},
-    "weather": {"icon": "clear-day", "temperature": 82}
+    "weather": {"icon": "clear-day", "temperature": 82},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Georgia-Tech-Full-Book.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 371,
+        "passYards": 217,
+        "passCompletions": 18,
+        "passAttempts": 29,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 2,
+        "rushYards": 154,
+        "rushAttempts": 42,
+        "yardsPerRush": 3.7,
+        "penalties": 7,
+        "penaltyYards": 44,
+        "possession": "30:55",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 295,
+        "passYards": 118,
+        "passCompletions": 10,
+        "passAttempts": 21,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 2,
+        "rushYards": 177,
+        "rushAttempts": 44,
+        "yardsPerRush": 4,
+        "penalties": 5,
+        "penaltyYards": 30,
+        "possession": "29:05",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 13, 1997 18:30:00 GMT-0400",
+    "date": "Sat Sep 13, 1997 14:40:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -23,28 +134,250 @@
     },
     "opponentId": "PUR",
     "score": {"away": 17, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 0, 7], "home": [7, 7, 0, 14]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 12}},
-    "weather": {"temperature": 78, "icon": "unknown"}
+    "weather": {"temperature": 78, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1997-NDFB-at-Purdue-Final-Stats.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Purdue-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 485,
+        "passYards": 352,
+        "passCompletions": 26,
+        "passAttempts": 40,
+        "yardsPerPass": 8.8,
+        "interceptionsThrown": 1,
+        "rushYards": 133,
+        "rushAttempts": 34,
+        "yardsPerRush": 3.9,
+        "penalties": 7,
+        "penaltyYards": 60,
+        "possession": "21:09",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 457,
+        "passYards": 293,
+        "passCompletions": 31,
+        "passAttempts": 43,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 0,
+        "rushYards": 164,
+        "rushAttempts": 41,
+        "yardsPerRush": 4,
+        "penalties": 8,
+        "penaltyYards": 67,
+        "possession": "38:51",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 20, 1997 17:30:00 GMT-0400",
+    "date": "Sat Sep 20, 1997 13:41:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 23, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 3, 3, 3], "home": [0, 7, 0, 0]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 17}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 64}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 64},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Michigan-State-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 242,
+        "passYards": 181,
+        "passCompletions": 23,
+        "passAttempts": 38,
+        "yardsPerPass": 4.8,
+        "interceptionsThrown": 1,
+        "rushYards": 61,
+        "rushAttempts": 23,
+        "yardsPerRush": 2.7,
+        "penalties": 4,
+        "penaltyYards": 60,
+        "possession": "26:25",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 353,
+        "passYards": 131,
+        "passCompletions": 13,
+        "passAttempts": 19,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 1,
+        "rushYards": 222,
+        "rushAttempts": 53,
+        "yardsPerRush": 4.2,
+        "penalties": 6,
+        "penaltyYards": 55,
+        "possession": "33:35",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 27, 1997 18:30:00 GMT-0400",
+    "date": "Sat Sep 27, 1997 15:38:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -53,16 +386,109 @@
     },
     "opponentId": "MICH",
     "score": {"away": 14, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 0, 0], "home": [0, 7, 14, 0]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 6}},
-    "weather": {"icon": "clear-day", "temperature": 62}
+    "weather": {"icon": "clear-day", "temperature": 62},
+    "sources": {
+      "linescore": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"],
+      "stats": {
+        "firstDowns": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"],
+        "thirdDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "thirdDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "fourthDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "fourthDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "totalYards": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"],
+        "passYards": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"],
+        "passCompletions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "passAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "yardsPerPass": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "interceptionsThrown": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "rushYards": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"],
+        "rushAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "yardsPerRush": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "penalties": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"],
+        "penaltyYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "possession": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"],
+        "fumblesLost": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"
+        ],
+        "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"]
+      },
+      "date": ["https://bentley.umich.edu/athdept/football/fbstats/1997/1997nd.pdf#page=7"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 345,
+        "passYards": 177,
+        "passCompletions": 16,
+        "passAttempts": 22,
+        "yardsPerPass": 8,
+        "interceptionsThrown": 0,
+        "rushYards": 168,
+        "rushAttempts": 34,
+        "yardsPerRush": 4.9,
+        "penalties": 6,
+        "penaltyYards": 37,
+        "possession": "24:16",
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 354,
+        "passYards": 205,
+        "passCompletions": 20,
+        "passAttempts": 27,
+        "yardsPerPass": 7.6,
+        "interceptionsThrown": 1,
+        "rushYards": 149,
+        "rushAttempts": 44,
+        "yardsPerRush": 3.4,
+        "penalties": 10,
+        "penaltyYards": 92,
+        "possession": "35:44",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 04, 1997 18:30:00 GMT-0400",
+    "date": "Sat Oct 04, 1997 12:40:00 GMT-0700",
     "location": {
       "city": "Stanford",
       "state": "CA",
@@ -71,16 +497,127 @@
     },
     "opponentId": "STAN",
     "score": {"away": 15, "home": 33},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 6, 0, 6], "home": [7, 3, 7, 16]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 19}},
-    "weather": {"icon": "clear-day", "temperature": 75}
+    "weather": {"icon": "clear-day", "temperature": 75},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Stanford-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 34,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 11,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 514,
+        "passYards": 192,
+        "passCompletions": 26,
+        "passAttempts": 38,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 0,
+        "rushYards": 322,
+        "rushAttempts": 53,
+        "yardsPerRush": 6.1,
+        "penalties": 6,
+        "penaltyYards": 64,
+        "possession": "36:32",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 298,
+        "passYards": 177,
+        "passCompletions": 13,
+        "passAttempts": 21,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 0,
+        "rushYards": 121,
+        "rushAttempts": 35,
+        "yardsPerRush": 3.5,
+        "penalties": 6,
+        "penaltyYards": 64,
+        "possession": "23:28",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 11, 1997 18:30:00 GMT-0400",
+    "date": "Sat Oct 11, 1997 15:30:00 GMT-0400",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -89,48 +626,493 @@
     },
     "opponentId": "PITT",
     "score": {"away": 45, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 0, 10, 21], "home": [0, 0, 14, 7]},
     "coverage": ["CBS"],
     "headCoach": "Bob Davie",
-    "weather": {"icon": "partly-cloudy-day", "temperature": 62}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 62},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Pittsburgh-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 349,
+        "passYards": 216,
+        "passCompletions": 16,
+        "passAttempts": 34,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 0,
+        "rushYards": 133,
+        "rushAttempts": 36,
+        "yardsPerRush": 3.7,
+        "penalties": 6,
+        "penaltyYards": 54,
+        "possession": "28:43",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 477,
+        "passYards": 160,
+        "passCompletions": 13,
+        "passAttempts": 20,
+        "yardsPerPass": 8,
+        "interceptionsThrown": 1,
+        "rushYards": 317,
+        "rushAttempts": 52,
+        "yardsPerRush": 6.1,
+        "penalties": 6,
+        "penaltyYards": 47,
+        "possession": "31:17",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 18, 1997 17:30:00 GMT-0400",
+    "date": "Sat Oct 18, 1997 14:42:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 20, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 3, 3], "home": [14, 3, 0, 0]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
-    "weather": {"icon": "clear-day", "temperature": 57}
+    "weather": {"icon": "clear-day", "temperature": 57},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Southern-Cal-Full-Book.pdf#page=2",
+        "https://archives.nd.edu/observer/1997-10-17_v31_040.pdf#page=32"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 315,
+        "passYards": 149,
+        "passCompletions": 17,
+        "passAttempts": 28,
+        "yardsPerPass": 5.3,
+        "interceptionsThrown": 1,
+        "rushYards": 166,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.7,
+        "penalties": 7,
+        "penaltyYards": 75,
+        "possession": "31:32",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 315,
+        "passYards": 136,
+        "passCompletions": 13,
+        "passAttempts": 24,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 0,
+        "rushYards": 179,
+        "rushAttempts": 40,
+        "yardsPerRush": 4.5,
+        "penalties": 15,
+        "penaltyYards": 156,
+        "possession": "28:28",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 25, 1997 17:30:00 GMT-0400",
+    "date": "Sat Oct 25, 1997 13:42:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 20, "home": 52},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 10, 3], "home": [14, 14, 3, 21]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
-    "weather": {"icon": "cloudy", "temperature": 47}
+    "weather": {"icon": "cloudy", "temperature": 47},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Boston-College-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 29,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 526,
+        "passYards": 323,
+        "passCompletions": 21,
+        "passAttempts": 35,
+        "yardsPerPass": 9.2,
+        "interceptionsThrown": 0,
+        "rushYards": 203,
+        "rushAttempts": 48,
+        "yardsPerRush": 4.2,
+        "penalties": 6,
+        "penaltyYards": 61,
+        "possession": "29:36",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 1,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 360,
+        "passYards": 277,
+        "passCompletions": 23,
+        "passAttempts": 33,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 1,
+        "rushYards": 83,
+        "rushAttempts": 32,
+        "yardsPerRush": 2.6,
+        "penalties": 10,
+        "penaltyYards": 95,
+        "possession": "30:24",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 01, 1997 16:30:00 GMT-0500",
+    "date": "Sat Nov 01, 1997 13:40:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 17, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 3, 7, 0], "home": [7, 0, 7, 7]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
-    "weather": {"icon": "cloudy", "temperature": 51}
+    "weather": {"icon": "cloudy", "temperature": 51},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Navy-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 283,
+        "passYards": 123,
+        "passCompletions": 8,
+        "passAttempts": 21,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 2,
+        "rushYards": 160,
+        "rushAttempts": 44,
+        "yardsPerRush": 3.6,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "possession": "26:59",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 399,
+        "passYards": 122,
+        "passCompletions": 6,
+        "passAttempts": 17,
+        "yardsPerPass": 7.2,
+        "interceptionsThrown": 3,
+        "rushYards": 277,
+        "rushAttempts": 52,
+        "yardsPerRush": 5.3,
+        "penalties": 5,
+        "penaltyYards": 40,
+        "possession": "33:01",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 15, 1997 18:30:00 GMT-0500",
+    "date": "Sat Nov 15, 1997 14:40:00 GMT-0600",
     "location": {
       "city": "Baton Rouge",
       "state": "LA",
@@ -139,28 +1121,250 @@
     },
     "opponentId": "LSU",
     "score": {"away": 24, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [17, 0, 7, 0], "home": [0, 0, 0, 6]},
     "coverage": ["CBS"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 11}},
-    "weather": {"icon": "rain", "temperature": 44}
+    "weather": {"icon": "rain", "temperature": 44},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-LSU-Full-Book.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 1,
+        "totalYards": 288,
+        "passYards": 167,
+        "passCompletions": 17,
+        "passAttempts": 30,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 3,
+        "rushYards": 121,
+        "rushAttempts": 38,
+        "yardsPerRush": 3.2,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "possession": "29:26",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 1,
+        "totalYards": 339,
+        "passYards": 79,
+        "passCompletions": 7,
+        "passAttempts": 15,
+        "yardsPerPass": 5.3,
+        "interceptionsThrown": 0,
+        "rushYards": 260,
+        "rushAttempts": 48,
+        "yardsPerRush": 5.4,
+        "penalties": 0,
+        "penaltyYards": 0,
+        "possession": "30:34",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 22, 1997 16:30:00 GMT-0500",
+    "date": "Sat Nov 22, 1997 13:40:00 GMT-0500",
     "opponentId": "WVU",
     "score": {"away": 14, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 0, 0], "home": [0, 14, 0, 7]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 22}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 44}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 44},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-West-Virginia-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 365,
+        "passYards": 217,
+        "passCompletions": 12,
+        "passAttempts": 20,
+        "yardsPerPass": 10.9,
+        "interceptionsThrown": 0,
+        "rushYards": 148,
+        "rushAttempts": 42,
+        "yardsPerRush": 3.5,
+        "penalties": 6,
+        "penaltyYards": 52,
+        "possession": "29:45",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 388,
+        "passYards": 140,
+        "passCompletions": 12,
+        "passAttempts": 28,
+        "yardsPerPass": 5,
+        "interceptionsThrown": 2,
+        "rushYards": 248,
+        "rushAttempts": 41,
+        "yardsPerRush": 6,
+        "penalties": 9,
+        "penaltyYards": 89,
+        "possession": "30:15",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 29, 1997 22:30:00 GMT-0500",
+    "date": "Sat Nov 29, 1997 15:37:00 GMT-1000",
     "location": {
       "city": "Honolulu",
       "state": "HI",
@@ -169,17 +1373,129 @@
     },
     "opponentId": "HAW",
     "score": {"away": 23, "home": 22},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 0, 9], "home": [0, 9, 6, 7]},
     "coverage": ["ESPN"],
     "headCoach": "Bob Davie",
-    "weather": {"icon": "partly-cloudy-day", "temperature": 75}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 75},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1997-NDFB-Hawaii-Full-Book.pdf#page=1",
+        "https://en.wikipedia.org/wiki/1997_Hawaii_Rainbow_Warriors_football_team"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 290,
+        "passYards": 136,
+        "passCompletions": 16,
+        "passAttempts": 32,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 1,
+        "rushYards": 154,
+        "rushAttempts": 37,
+        "yardsPerRush": 4.2,
+        "penalties": 9,
+        "penaltyYards": 81,
+        "possession": "29:48",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 12,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 296,
+        "passYards": 100,
+        "passCompletions": 7,
+        "passAttempts": 20,
+        "yardsPerPass": 5,
+        "interceptionsThrown": 0,
+        "rushYards": 196,
+        "rushAttempts": 43,
+        "yardsPerRush": 4.6,
+        "penalties": 8,
+        "penaltyYards": 56,
+        "possession": "30:12",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Sun Dec 28, 1997 23:00:00 GMT-0500",
+    "date": "Sun Dec 28, 1997 19:00:00 GMT-0600",
     "location": {
       "city": "Shreveport",
       "state": "LA",
@@ -193,6 +1509,116 @@
     "nickname": "Independence Bowl",
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 15}, "home": {"ap": 15}},
-    "weather": {"icon": "rain", "temperature": 41}
+    "weather": {"icon": "rain", "temperature": 41},
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 326,
+        "passYards": 61,
+        "passCompletions": 5,
+        "passAttempts": 12,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 0,
+        "rushYards": 265,
+        "rushAttempts": 52,
+        "yardsPerRush": 5.1,
+        "penalties": 5,
+        "penaltyYards": 55,
+        "possession": "30:04",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 243,
+        "passYards": 115,
+        "passCompletions": 13,
+        "passAttempts": 25,
+        "yardsPerPass": 4.6,
+        "interceptionsThrown": 0,
+        "rushYards": 128,
+        "rushAttempts": 41,
+        "yardsPerRush": 3.1,
+        "penalties": 5,
+        "penaltyYards": 30,
+        "possession": "29:56",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "thirdDownAttempts": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "thirdDownConversions": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "fourthDownAttempts": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "fourthDownConversions": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "totalYards": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "passYards": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "passCompletions": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "passAttempts": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "yardsPerPass": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "interceptionsThrown": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "rushYards": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "rushAttempts": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "yardsPerRush": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "penalties": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "penaltyYards": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "possession": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "fumblesLost": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ],
+        "fumbles": [
+          "https://fightingirish.com/news/2018/08/07/sports-m-footbl-archive-97season-nd-m-footbl-game13sum-html"
+        ]
+      },
+      "date": [
+        "https://lsusports.net/sports/fb/schedule/season/1997",
+        "https://media.bowlseason.com/bowls/independence-bowl/",
+        "https://archives.nd.edu/observer/1997-12-09_v31_067.pdf#page=10"
+      ]
+    }
   }
 ]

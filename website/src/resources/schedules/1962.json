@@ -11,9 +11,73 @@
     },
     "opponentId": "OKLA",
     "score": {"away": 13, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 6, 0], "home": [7, 0, 0, 0]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "clear-night", "temperature": 61}
+    "weather": {"icon": "clear-night", "temperature": 61},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=19"],
+      "stats": {
+        "rushYards": [
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=19",
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1",
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=19"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=19",
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-09-30/ed-1/seq-11.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "rushYards": 186,
+        "passYards": 26,
+        "passCompletions": 4,
+        "passAttempts": 10,
+        "interceptionsThrown": 1,
+        "fumblesLost": 2,
+        "penaltyYards": 30,
+        "totalYards": 212,
+        "yardsPerPass": 2.6
+      },
+      "away": {
+        "rushYards": 202,
+        "firstDowns": 17,
+        "passYards": 78,
+        "passCompletions": 6,
+        "passAttempts": 8,
+        "interceptionsThrown": 2,
+        "fumblesLost": 1,
+        "penaltyYards": 40,
+        "totalYards": 280,
+        "yardsPerPass": 9.8
+      }
+    }
   },
   {
     "result": "L",
@@ -21,9 +85,70 @@
     "date": "10/06/1962",
     "opponentId": "PUR",
     "score": {"away": 24, "home": 6},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 7, 7], "home": [0, 0, 0, 6]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "fog", "temperature": 49}
+    "weather": {"icon": "fog", "temperature": 49},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=20"],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-07/ed-1/seq-12.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 7,
+        "totalYards": 185,
+        "passYards": 87,
+        "passCompletions": 8,
+        "passAttempts": 22,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 1,
+        "rushYards": 98,
+        "penaltyYards": 7,
+        "fumblesLost": 2
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 285,
+        "passYards": 127,
+        "passCompletions": 6,
+        "passAttempts": 14,
+        "yardsPerPass": 9.1,
+        "interceptionsThrown": 1,
+        "rushYards": 158,
+        "penaltyYards": 20,
+        "fumblesLost": 2
+      }
+    }
   },
   {
     "result": "L",
@@ -37,9 +162,10 @@
     },
     "opponentId": "WIS",
     "score": {"away": 8, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 8], "home": [10, 0, 7, 0]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "clear-night", "temperature": 41}
+    "weather": {"icon": "clear-night", "temperature": 41},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=21"]}
   },
   {
     "result": "L",
@@ -47,9 +173,70 @@
     "date": "10/20/1962",
     "opponentId": "MSU",
     "score": {"away": 31, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [12, 0, 19, 0], "home": [7, 0, 0, 0]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "cloudy", "temperature": 59}
+    "weather": {"icon": "cloudy", "temperature": 59},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=22"],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-21/ed-1/seq-16.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 10,
+        "totalYards": 123,
+        "passYards": 92,
+        "passCompletions": 9,
+        "passAttempts": 21,
+        "yardsPerPass": 4.4,
+        "interceptionsThrown": 2,
+        "rushYards": 31,
+        "penaltyYards": 70,
+        "fumblesLost": 0
+      },
+      "away": {
+        "firstDowns": 19,
+        "totalYards": 437,
+        "passYards": 26,
+        "passCompletions": 3,
+        "passAttempts": 9,
+        "yardsPerPass": 2.9,
+        "interceptionsThrown": 0,
+        "rushYards": 411,
+        "penaltyYards": 78,
+        "fumblesLost": 1
+      }
+    }
   },
   {
     "result": "L",
@@ -66,7 +253,65 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Joe Kuharich",
     "rankings": {"home": {"ap": 3}},
-    "weather": {"icon": "cloudy", "temperature": 36}
+    "weather": {"icon": "cloudy", "temperature": 36},
+    "stats": {
+      "home": {
+        "rushYards": 202,
+        "firstDowns": 21,
+        "passYards": 176,
+        "passCompletions": 12,
+        "passAttempts": 21,
+        "interceptionsThrown": 2,
+        "penaltyYards": 35,
+        "yardsPerPass": 8.4
+      },
+      "away": {
+        "passYards": 190,
+        "firstDowns": 12,
+        "rushYards": 101,
+        "passCompletions": 16,
+        "passAttempts": 32,
+        "interceptionsThrown": 1,
+        "penaltyYards": 72,
+        "totalYards": 291,
+        "yardsPerPass": 5.9
+      }
+    },
+    "sources": {
+      "stats": {
+        "passYards": [
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=23",
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=23",
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ],
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1",
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=23"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=23",
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-10-28/ed-1/seq-14.pdf#page=1"
+        ]
+      }
+    }
   },
   {
     "result": "W",
@@ -74,9 +319,70 @@
     "date": "11/03/1962",
     "opponentId": "NAVY",
     "score": {"away": 12, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 6, 6], "home": [0, 7, 0, 13]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "cloudy", "temperature": 46}
+    "weather": {"icon": "cloudy", "temperature": 46},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=25"],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-04/ed-1/seq-15.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 309,
+        "passYards": 76,
+        "passCompletions": 3,
+        "passAttempts": 6,
+        "yardsPerPass": 12.7,
+        "interceptionsThrown": 1,
+        "rushYards": 233,
+        "penaltyYards": 20,
+        "fumblesLost": 2
+      },
+      "away": {
+        "firstDowns": 5,
+        "totalYards": 168,
+        "passYards": 57,
+        "passCompletions": 5,
+        "passAttempts": 10,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 0,
+        "rushYards": 111,
+        "penaltyYards": 35,
+        "fumblesLost": 2
+      }
+    }
   },
   {
     "result": "W",
@@ -84,9 +390,14 @@
     "date": "11/10/1962",
     "opponentId": "PITT",
     "score": {"away": 22, "home": 43},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 0, 8], "home": [22, 7, 7, 7]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "partly-cloudy-night", "temperature": 41}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 41},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-11-11/ed-1/seq-14.pdf#page=1"
+      ]
+    }
   },
   {
     "result": "W",
@@ -94,9 +405,74 @@
     "date": "11/17/1962",
     "opponentId": "UNC",
     "score": {"away": 7, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [0, 0, 14, 7]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "rain", "temperature": 37}
+    "weather": {"icon": "rain", "temperature": 37},
+    "sources": {
+      "linescore": [
+        "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1",
+        "https://archives.nd.edu/Football/Football-1962s.pdf#page=33"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "passYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1",
+          "https://archives.nd.edu/Football/Football-1962s.pdf#page=33"
+        ],
+        "rushYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://newspapers.digitalnc.org/lccn/sn92073228/1962-11-18/ed-1/seq-1.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "totalYards": 253,
+        "passYards": 56,
+        "passCompletions": 3,
+        "passAttempts": 13,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 1,
+        "rushYards": 197,
+        "penaltyYards": 36,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 178,
+        "passYards": 104,
+        "passCompletions": 12,
+        "passAttempts": 24,
+        "yardsPerPass": 4.3,
+        "interceptionsThrown": 4,
+        "rushYards": 74,
+        "penaltyYards": 5,
+        "fumblesLost": 0
+      }
+    }
   },
   {
     "result": "W",
@@ -104,9 +480,14 @@
     "date": "11/24/1962",
     "opponentId": "IOWA",
     "score": {"away": 12, "home": 35},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 6, 6], "home": [7, 0, 6, 22]},
     "headCoach": "Joe Kuharich",
-    "weather": {"icon": "cloudy", "temperature": 38}
+    "weather": {"icon": "cloudy", "temperature": 38},
+    "stats": {"home": {"rushYards": 283}, "away": {"rushYards": 110}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=34"]},
+      "linescore": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=34"]
+    }
   },
   {
     "result": "L",
@@ -120,9 +501,74 @@
     },
     "opponentId": "USC",
     "score": {"away": 0, "home": 25},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 6, 0, 12]},
     "headCoach": "Joe Kuharich",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "clear-night", "temperature": 52}
+    "weather": {"icon": "clear-night", "temperature": 52},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-16.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "passYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "penalties": ["https://archives.nd.edu/Football/Football-1962s.pdf#page=35"],
+        "penaltyYards": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://oregonnews.uoregon.edu/lccn/sn85042470/1962-12-02/ed-1/seq-15.pdf#page=1"
+        ]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 288,
+        "passYards": 90,
+        "passCompletions": 7,
+        "passAttempts": 13,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 0,
+        "rushYards": 198,
+        "penaltyYards": 25,
+        "fumblesLost": 1
+      },
+      "away": {
+        "firstDowns": 10,
+        "totalYards": 152,
+        "passYards": 74,
+        "passCompletions": 8,
+        "passAttempts": 21,
+        "yardsPerPass": 3.5,
+        "interceptionsThrown": 0,
+        "rushYards": 78,
+        "penalties": 7,
+        "penaltyYards": 63,
+        "fumblesLost": 2
+      }
+    }
   }
 ]

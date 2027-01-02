@@ -69,8 +69,10 @@
     "sources": {
       "linescore": [
         "University of Notre Dame Archives, 1924 Princeton game, “Notre Dame Conquers Tigers, 12 to 0, Before 40,000 Crowd,” score by periods"
-      ]
-    }
+      ],
+      "stats": {"firstDowns": ["https://archives.nd.edu/Football/Football-1924.pdf#page=32"]}
+    },
+    "stats": {"home": {"firstDowns": 4}, "away": {"firstDowns": 23}}
   },
   {
     "result": "W",
@@ -113,7 +115,30 @@
     "opponentId": "NEB",
     "score": {"away": 6, "home": 34},
     "linescore": {"away": [], "home": []},
-    "headCoach": "Knute Rockne"
+    "headCoach": "Knute Rockne",
+    "sources": {
+      "stats": {
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1924.pdf#page=41"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1924.pdf#page=41"],
+        "penalties": [
+          "https://archives.nd.edu/Scholastic/VOL_0058/VOL_0058_ISSUE_0007.pdf#page=22"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0058/VOL_0058_ISSUE_0007.pdf#page=22"
+        ],
+        "fumbles": ["https://archives.nd.edu/Scholastic/VOL_0058/VOL_0058_ISSUE_0007.pdf#page=22"]
+      }
+    },
+    "stats": {
+      "home": {"penalties": 3, "penaltyYards": 20, "fumbles": 1},
+      "away": {
+        "passCompletions": 1,
+        "passAttempts": 7,
+        "penalties": 4,
+        "penaltyYards": 20,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",

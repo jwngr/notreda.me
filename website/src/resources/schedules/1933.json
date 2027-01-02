@@ -5,8 +5,11 @@
     "date": "10/07/1933",
     "opponentId": "KU",
     "score": {"away": 0, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0004.pdf#page=14"]
+    }
   },
   {
     "result": "W",
@@ -20,8 +23,62 @@
     },
     "opponentId": "IND",
     "score": {"away": 12, "home": 2},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 6, 0, 6], "home": [2, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "interceptionsThrown": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "fumblesLost": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"
+        ],
+        "fumbles": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0005.pdf#page=14"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 5,
+        "passYards": 47,
+        "passCompletions": 2,
+        "passAttempts": 7,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 2,
+        "penaltyYards": 20,
+        "fumblesLost": 0,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 8,
+        "passYards": 0,
+        "passCompletions": 0,
+        "passAttempts": 4,
+        "yardsPerPass": 0,
+        "interceptionsThrown": 1,
+        "penaltyYards": 70,
+        "fumblesLost": 4,
+        "fumbles": 9
+      }
+    }
   },
   {
     "result": "L",
@@ -35,8 +92,62 @@
     },
     "opponentId": "CAR",
     "score": {"away": 0, "home": 7},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "interceptionsThrown": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "fumblesLost": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"
+        ],
+        "fumbles": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0006.pdf#page=17"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 4,
+        "passYards": 27,
+        "passCompletions": 1,
+        "passAttempts": 3,
+        "yardsPerPass": 9,
+        "interceptionsThrown": 1,
+        "penaltyYards": 30,
+        "fumblesLost": 0,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 7,
+        "passYards": 12,
+        "passCompletions": 1,
+        "passAttempts": 10,
+        "yardsPerPass": 1.2,
+        "interceptionsThrown": 0,
+        "penaltyYards": 35,
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "L",
@@ -44,8 +155,62 @@
     "date": "10/28/1933",
     "opponentId": "PITT",
     "score": {"away": 14, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 14, 0, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "passYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "passCompletions": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "passAttempts": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "penalties": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "penaltyYards": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "fumblesLost": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"
+        ],
+        "fumbles": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0007.pdf#page=14"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 7,
+        "passYards": 96,
+        "passCompletions": 6,
+        "passAttempts": 16,
+        "yardsPerPass": 6,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 13,
+        "passYards": 23,
+        "passCompletions": 2,
+        "passAttempts": 9,
+        "yardsPerPass": 2.6,
+        "penalties": 5,
+        "penaltyYards": 55,
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "L",
@@ -53,8 +218,11 @@
     "date": "11/04/1933",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 0, 7, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0008.pdf#page=16"]
+    }
   },
   {
     "result": "L",
@@ -62,8 +230,17 @@
     "date": "11/11/1933",
     "opponentId": "PUR",
     "score": {"away": 19, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 7, 6, 6], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0009.pdf#page=15"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0009.pdf#page=15"
+        ]
+      }
+    },
+    "stats": {"home": {"firstDowns": 10}, "away": {"firstDowns": 7}}
   },
   {
     "result": "W",
@@ -77,8 +254,17 @@
     },
     "opponentId": "NW",
     "score": {"away": 7, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 7, 0, 0], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0009.pdf#page=18"],
+      "stats": {
+        "firstDowns": [
+          "https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0009.pdf#page=18"
+        ]
+      }
+    },
+    "stats": {"home": {"firstDowns": 1}, "away": {"firstDowns": 12}}
   },
   {
     "result": "L",
@@ -86,8 +272,11 @@
     "date": "11/25/1933",
     "opponentId": "USC",
     "score": {"away": 19, "home": 0},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Heartley Anderson"
+    "linescore": {"away": [0, 7, 6, 6], "home": [0, 0, 0, 0]},
+    "headCoach": "Heartley Anderson",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0067/VOL_0067_ISSUE_0010.pdf#page=18"]
+    }
   },
   {
     "result": "W",
@@ -127,6 +316,12 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1933 game chapter, p. 156, Statistics table"
+        ],
+        "fumbles": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1933 game chapter, p. 156, Statistics table"
+        ],
+        "penaltyYards": [
+          "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1933 game chapter, p. 156, Statistics table"
         ]
       }
     },
@@ -136,14 +331,18 @@
         "rushYards": 157,
         "passYards": 51,
         "passCompletions": 3,
-        "passAttempts": 14
+        "passAttempts": 14,
+        "fumbles": 1,
+        "penaltyYards": 45
       },
       "away": {
         "firstDowns": 5,
         "rushYards": 62,
         "passYards": 18,
         "passCompletions": 2,
-        "passAttempts": 8
+        "passAttempts": 8,
+        "fumbles": 0,
+        "penaltyYards": 10
       }
     }
   }

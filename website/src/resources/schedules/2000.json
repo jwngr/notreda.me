@@ -2,10 +2,10 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 02, 2000 16:00:00 GMT-0400",
+    "date": "Sat Sep 02, 2000 12:06:00 GMT-0500",
     "opponentId": "TA&M",
     "score": {"away": 10, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 3, 0], "home": [0, 7, 7, 10]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 25}},
@@ -13,17 +13,128 @@
     "records": {
       "home": {"overall": "1-0", "home": "1-0", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "0-1", "home": "0-0", "away": "0-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Texas-AM-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 327,
+        "passYards": 133,
+        "passCompletions": 10,
+        "passAttempts": 16,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 0,
+        "rushYards": 194,
+        "rushAttempts": 49,
+        "yardsPerRush": 4,
+        "penalties": 5,
+        "penaltyYards": 59,
+        "possession": "29:56",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 255,
+        "passYards": 165,
+        "passCompletions": 16,
+        "passAttempts": 28,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 1,
+        "rushYards": 90,
+        "rushAttempts": 37,
+        "yardsPerRush": 2.4,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "possession": "30:04",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
     }
   },
   {
     "result": "L",
     "isHomeGame": true,
     "isCollegeGameDay": true,
-    "date": "Sat Sep 09, 2000 17:30:00 GMT-0400",
+    "date": "Sat Sep 09, 2000 13:38:00 GMT-0500",
     "opponentId": "NEB",
     "highlightsYouTubeVideoId": "qfvFIXsuSUk",
     "score": {"away": 27, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 7, 0, 6], "home": [0, 7, 7, 7, 3]},
     "numOvertimes": 1,
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
@@ -32,15 +143,126 @@
     "records": {
       "home": {"overall": "1-1", "home": "1-1", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "2-0", "home": "0-0", "away": "2-0", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Nebraska-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 224,
+        "passYards": 40,
+        "passCompletions": 3,
+        "passAttempts": 15,
+        "yardsPerPass": 2.7,
+        "interceptionsThrown": 1,
+        "rushYards": 184,
+        "rushAttempts": 40,
+        "yardsPerRush": 4.6,
+        "penalties": 8,
+        "penaltyYards": 67,
+        "possession": "23:54",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 377,
+        "passYards": 103,
+        "passCompletions": 7,
+        "passAttempts": 15,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 1,
+        "rushYards": 274,
+        "rushAttempts": 59,
+        "yardsPerRush": 4.6,
+        "penalties": 6,
+        "penaltyYards": 44,
+        "possession": "36:06",
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 16, 2000 16:00:00 GMT-0400",
+    "date": "Sat Sep 16, 2000 12:06:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 21, "home": 23},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 0, 7], "home": [14, 3, 3, 3]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 21}, "away": {"ap": 13}},
@@ -48,12 +270,123 @@
     "records": {
       "home": {"overall": "2-1", "home": "2-1", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "3-1", "home": "3-0", "away": "0-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Purdue-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 236,
+        "passYards": 158,
+        "passCompletions": 14,
+        "passAttempts": 25,
+        "yardsPerPass": 6.3,
+        "interceptionsThrown": 1,
+        "rushYards": 78,
+        "rushAttempts": 34,
+        "yardsPerRush": 2.3,
+        "penalties": 5,
+        "penaltyYards": 23,
+        "possession": "27:55",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 398,
+        "passYards": 221,
+        "passCompletions": 13,
+        "passAttempts": 24,
+        "yardsPerPass": 9.2,
+        "interceptionsThrown": 1,
+        "rushYards": 177,
+        "rushAttempts": 43,
+        "yardsPerRush": 4.1,
+        "penalties": 10,
+        "penaltyYards": 78,
+        "possession": "32:05",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
     }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 23, 2000 18:30:00 GMT-0400",
+    "date": "Sat Sep 23, 2000 15:30:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -62,7 +395,7 @@
     },
     "opponentId": "MSU",
     "score": {"away": 21, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 14], "home": [0, 10, 10, 7]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 16}, "home": {"ap": 23}},
@@ -70,15 +403,126 @@
     "records": {
       "home": {"overall": "3-0", "home": "2-0", "away": "1-0", "neutral": "0-0"},
       "away": {"overall": "2-2", "home": "2-1", "away": "0-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Michigan-State-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 348,
+        "passYards": 181,
+        "passCompletions": 12,
+        "passAttempts": 24,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 1,
+        "rushYards": 167,
+        "rushAttempts": 50,
+        "yardsPerRush": 3.3,
+        "penalties": 8,
+        "penaltyYards": 72,
+        "possession": "34:17",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 8,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 1,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 212,
+        "passYards": 63,
+        "passCompletions": 5,
+        "passAttempts": 16,
+        "yardsPerPass": 3.9,
+        "interceptionsThrown": 1,
+        "rushYards": 149,
+        "rushAttempts": 37,
+        "yardsPerRush": 4,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "possession": "25:43",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 07, 2000 17:30:00 GMT-0400",
+    "date": "Sat Oct 07, 2000 13:39:00 GMT-0500",
     "opponentId": "STAN",
     "score": {"away": 14, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 7], "home": [7, 6, 7, 0]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 25}},
@@ -86,15 +530,126 @@
     "records": {
       "home": {"overall": "3-2", "home": "3-1", "away": "0-1", "neutral": "0-0"},
       "away": {"overall": "2-3", "home": "1-1", "away": "1-2", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Stanford-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 266,
+        "passYards": 100,
+        "passCompletions": 10,
+        "passAttempts": 18,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 0,
+        "rushYards": 166,
+        "rushAttempts": 50,
+        "yardsPerRush": 3.3,
+        "penalties": 3,
+        "penaltyYards": 21,
+        "possession": "33:31",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 384,
+        "passYards": 242,
+        "passCompletions": 19,
+        "passAttempts": 43,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 1,
+        "rushYards": 142,
+        "rushAttempts": 29,
+        "yardsPerRush": 4.9,
+        "penalties": 1,
+        "penaltyYards": 10,
+        "possession": "26:29",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 14, 2000 15:00:00 GMT-0400",
+    "date": "Sat Oct 14, 2000 12:10:00 GMT-0400",
     "opponentId": "NAVY",
     "score": {"away": 14, "home": 45},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 14], "home": [21, 3, 7, 14]},
     "coverage": ["CBS"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 20}},
@@ -102,12 +657,123 @@
     "records": {
       "home": {"overall": "4-2", "home": "4-1", "away": "0-1", "neutral": "0-0"},
       "away": {"overall": "0-6", "home": "0-2", "away": "0-4", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-vs-Navy-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 447,
+        "passYards": 229,
+        "passCompletions": 14,
+        "passAttempts": 21,
+        "yardsPerPass": 10.9,
+        "interceptionsThrown": 1,
+        "rushYards": 218,
+        "rushAttempts": 55,
+        "yardsPerRush": 4,
+        "penalties": 5,
+        "penaltyYards": 30,
+        "possession": "36:53",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 12,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 246,
+        "passYards": 188,
+        "passCompletions": 11,
+        "passAttempts": 20,
+        "yardsPerPass": 9.4,
+        "interceptionsThrown": 0,
+        "rushYards": 58,
+        "rushAttempts": 32,
+        "yardsPerRush": 1.8,
+        "penalties": 9,
+        "penaltyYards": 57,
+        "possession": "23:07",
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 21, 2000 15:00:00 GMT-0400",
+    "date": "Sat Oct 21, 2000 12:06:00 GMT-0400",
     "location": {
       "city": "Morgantown",
       "state": "WV",
@@ -116,7 +782,7 @@
     },
     "opponentId": "WVU",
     "score": {"away": 42, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 21, 14, 0], "home": [14, 0, 7, 7]},
     "coverage": ["CBS"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 20}},
@@ -124,15 +790,126 @@
     "records": {
       "home": {"overall": "5-3", "home": "4-2", "away": "1-1", "neutral": "0-0"},
       "away": {"overall": "5-2", "home": "4-1", "away": "1-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-West-Virginia-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 0,
+        "totalYards": 439,
+        "passYards": 305,
+        "passCompletions": 16,
+        "passAttempts": 35,
+        "yardsPerPass": 8.7,
+        "interceptionsThrown": 1,
+        "rushYards": 134,
+        "rushAttempts": 46,
+        "yardsPerRush": 2.9,
+        "penalties": 7,
+        "penaltyYards": 55,
+        "possession": "33:11",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 12,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 373,
+        "passYards": 146,
+        "passCompletions": 9,
+        "passAttempts": 17,
+        "yardsPerPass": 8.6,
+        "interceptionsThrown": 0,
+        "rushYards": 227,
+        "rushAttempts": 43,
+        "yardsPerRush": 5.3,
+        "penalties": 6,
+        "penaltyYards": 66,
+        "possession": "26:49",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 28, 2000 17:30:00 GMT-0400",
+    "date": "Sat Oct 28, 2000 13:39:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 31, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 0, 18, 3], "home": [0, 7, 21, 0, 6]},
     "numOvertimes": 1,
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
@@ -141,15 +918,126 @@
     "records": {
       "home": {"overall": "6-2", "home": "5-1", "away": "1-1", "neutral": "0-0"},
       "away": {"overall": "4-4", "home": "2-3", "away": "2-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-AIr-Force-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 383,
+        "passYards": 171,
+        "passCompletions": 10,
+        "passAttempts": 25,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 0,
+        "rushYards": 212,
+        "rushAttempts": 47,
+        "yardsPerRush": 4.5,
+        "penalties": 6,
+        "penaltyYards": 52,
+        "possession": "29:08",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 471,
+        "passYards": 265,
+        "passCompletions": 17,
+        "passAttempts": 29,
+        "yardsPerPass": 9.1,
+        "interceptionsThrown": 0,
+        "rushYards": 206,
+        "rushAttempts": 53,
+        "yardsPerRush": 3.9,
+        "penalties": 3,
+        "penaltyYards": 14,
+        "possession": "30:52",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 11, 2000 17:30:00 GMT-0500",
+    "date": "Sat Nov 11, 2000 15:46:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 16, "home": 28},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 7, 6], "home": [7, 7, 14, 0]},
     "coverage": ["NBC"],
     "headCoach": "Bob Davie",
     "rankings": {"home": {"ap": 11, "bcs": 11}},
@@ -157,12 +1045,124 @@
     "records": {
       "home": {"overall": "7-2", "home": "6-1", "away": "1-1", "neutral": "0-0"},
       "away": {"overall": "6-4", "home": "5-1", "away": "1-3", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Boston-College-Final-Stats.pdf#page=1",
+        "https://bceagles.com/news/2000/11/6/Football_Returns_To_The_Road_To_Play_No_11_Notre_Dame"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 466,
+        "passYards": 86,
+        "passCompletions": 9,
+        "passAttempts": 12,
+        "yardsPerPass": 7.2,
+        "interceptionsThrown": 0,
+        "rushYards": 380,
+        "rushAttempts": 61,
+        "yardsPerRush": 6.2,
+        "penalties": 7,
+        "penaltyYards": 77,
+        "possession": "34:29",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 296,
+        "passYards": 172,
+        "passCompletions": 15,
+        "passAttempts": 29,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 2,
+        "rushYards": 124,
+        "rushAttempts": 30,
+        "yardsPerRush": 4.1,
+        "penalties": 7,
+        "penaltyYards": 58,
+        "possession": "25:31",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 18, 2000 18:30:00 GMT-0500",
+    "date": "Sat Nov 18, 2000 15:37:00 GMT-0500",
     "location": {
       "city": "Piscataway",
       "state": "NJ",
@@ -171,7 +1171,7 @@
     },
     "opponentId": "RUTG",
     "score": {"away": 45, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 10, 14, 7], "home": [3, 7, 7, 0]},
     "coverage": ["CBS"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 11, "bcs": 11}},
@@ -179,12 +1179,123 @@
     "records": {
       "home": {"overall": "3-7", "home": "2-4", "away": "1-3", "neutral": "0-0"},
       "away": {"overall": "8-2", "home": "6-1", "away": "2-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Rutgers-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 349,
+        "passYards": 175,
+        "passCompletions": 13,
+        "passAttempts": 28,
+        "yardsPerPass": 6.3,
+        "interceptionsThrown": 3,
+        "rushYards": 174,
+        "rushAttempts": 30,
+        "yardsPerRush": 5.8,
+        "penalties": 5,
+        "penaltyYards": 50,
+        "possession": "21:30",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 481,
+        "passYards": 186,
+        "passCompletions": 14,
+        "passAttempts": 20,
+        "yardsPerPass": 9.3,
+        "interceptionsThrown": 0,
+        "rushYards": 295,
+        "rushAttempts": 60,
+        "yardsPerRush": 4.9,
+        "penalties": 12,
+        "penaltyYards": 120,
+        "possession": "38:30",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 25, 2000 18:30:00 GMT-0500",
+    "date": "Sat Nov 25, 2000 12:37:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -193,7 +1304,7 @@
     },
     "opponentId": "USC",
     "score": {"away": 38, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 14, 7, 10], "home": [7, 7, 0, 7]},
     "coverage": ["ABC"],
     "headCoach": "Bob Davie",
     "rankings": {"away": {"ap": 11, "bcs": 11}},
@@ -201,6 +1312,117 @@
     "records": {
       "home": {"overall": "5-7", "home": "1-5", "away": "4-2", "neutral": "0-0"},
       "away": {"overall": "9-2", "home": "6-1", "away": "3-1", "neutral": "0-0"}
+    },
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-at-Southern-Cal-Final-Stats.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 329,
+        "passYards": 251,
+        "passCompletions": 17,
+        "passAttempts": 35,
+        "yardsPerPass": 7.2,
+        "interceptionsThrown": 2,
+        "rushYards": 78,
+        "rushAttempts": 30,
+        "yardsPerRush": 2.6,
+        "penalties": 7,
+        "penaltyYards": 37,
+        "possession": "24:01",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 388,
+        "passYards": 142,
+        "passCompletions": 9,
+        "passAttempts": 15,
+        "yardsPerPass": 9.5,
+        "interceptionsThrown": 0,
+        "rushYards": 246,
+        "rushAttempts": 62,
+        "yardsPerRush": 4,
+        "penalties": 7,
+        "penaltyYards": 60,
+        "possession": "35:59",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
     }
   },
   {
@@ -208,7 +1430,7 @@
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 01, 2001 23:00:00 GMT-0500",
+    "date": "Mon Jan 01, 2001 18:00:00 GMT-0700",
     "location": {
       "city": "Tempe",
       "state": "AZ",
@@ -226,6 +1448,115 @@
     "records": {
       "home": {"overall": "10-2", "home": "6-1", "away": "4-1", "neutral": "0-0"},
       "away": {"overall": "9-3", "home": "5-1", "away": "4-2", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 155,
+        "passYards": 138,
+        "passCompletions": 13,
+        "passAttempts": 33,
+        "yardsPerPass": 4.2,
+        "interceptionsThrown": 2,
+        "rushYards": 17,
+        "rushAttempts": 37,
+        "yardsPerRush": 0.5,
+        "penalties": 7,
+        "penaltyYards": 42,
+        "possession": "30:13",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 446,
+        "passYards": 319,
+        "passCompletions": 17,
+        "passAttempts": 25,
+        "yardsPerPass": 12.8,
+        "interceptionsThrown": 0,
+        "rushYards": 127,
+        "rushAttempts": 39,
+        "yardsPerRush": 3.3,
+        "penalties": 18,
+        "penaltyYards": 174,
+        "possession": "29:47",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2000/09/2000-NDFB-Oregon-State-Fiesta-Bowl-Final-Stats.pdf#page=1"
+        ]
+      },
+      "date": [
+        "https://www.latimes.com/archives/la-xpm-2000-dec-10-sp-63865-story.html",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=169"
+      ]
     }
   }
 ]

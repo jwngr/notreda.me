@@ -2,19 +2,130 @@
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 07, 1991 16:30:00 GMT-0400",
+    "date": "Sat Sep 07, 1991 12:37:00 GMT-0500",
     "opponentId": "IND",
     "score": {"away": 27, "home": 49},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 14, 3, 7], "home": [7, 21, 14, 7]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 7}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 87}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 87},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=14"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=14"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Indiana-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 10,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 578,
+        "passYards": 251,
+        "passCompletions": 12,
+        "passAttempts": 18,
+        "yardsPerPass": 13.9,
+        "interceptionsThrown": 1,
+        "rushYards": 327,
+        "rushAttempts": 55,
+        "yardsPerRush": 5.9,
+        "penalties": 8,
+        "penaltyYards": 62,
+        "possession": "30:48",
+        "fumblesLost": 0,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 418,
+        "passYards": 221,
+        "passCompletions": 18,
+        "passAttempts": 31,
+        "yardsPerPass": 7.1,
+        "interceptionsThrown": 4,
+        "rushYards": 197,
+        "rushAttempts": 41,
+        "yardsPerRush": 4.8,
+        "penalties": 6,
+        "penaltyYards": 46,
+        "possession": "29:12",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Sep 14, 1991 18:30:00 GMT-0400",
+    "date": "Sat Sep 14, 1991 15:30:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -23,28 +134,257 @@
     },
     "opponentId": "MICH",
     "score": {"away": 14, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 0], "home": [3, 14, 0, 7]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 7}, "home": {"ap": 3}},
-    "weather": {"icon": "cloudy", "temperature": 74}
+    "weather": {"icon": "cloudy", "temperature": 74},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=1",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=5"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=1",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=5"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-Full-Book.pdf#page=9"
+        ]
+      },
+      "date": [
+        "https://www.latimes.com/archives/la-xpm-1991-09-13-sp-2064-story.html",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=164"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 10,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 428,
+        "passYards": 195,
+        "passCompletions": 20,
+        "passAttempts": 22,
+        "yardsPerPass": 8.9,
+        "interceptionsThrown": 0,
+        "rushYards": 233,
+        "rushAttempts": 55,
+        "yardsPerRush": 4.2,
+        "penalties": 3,
+        "penaltyYards": 21,
+        "possession": "40:40",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 312,
+        "passYards": 234,
+        "passCompletions": 13,
+        "passAttempts": 25,
+        "yardsPerPass": 9.4,
+        "interceptionsThrown": 1,
+        "rushYards": 78,
+        "rushAttempts": 28,
+        "yardsPerRush": 2.8,
+        "penalties": 4,
+        "penaltyYards": 35,
+        "possession": "19:20",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 21, 1991 16:30:00 GMT-0400",
+    "date": "Sat Sep 21, 1991 12:32:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 10, "home": 49},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 0, 0], "home": [7, 14, 21, 7]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 11}},
-    "weather": {"icon": "clear-day", "temperature": 65}
+    "weather": {"icon": "clear-day", "temperature": 65},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=8"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=5"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=5"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=1"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Michigan-State-Full-Book.pdf#page=8"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 34,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 650,
+        "passYards": 217,
+        "passCompletions": 12,
+        "passAttempts": 18,
+        "yardsPerPass": 12.1,
+        "interceptionsThrown": 1,
+        "rushYards": 433,
+        "rushAttempts": 76,
+        "yardsPerRush": 5.7,
+        "penalties": 8,
+        "penaltyYards": 81,
+        "possession": "38:55",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 10,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 0,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 0,
+        "totalYards": 273,
+        "passYards": 139,
+        "passCompletions": 8,
+        "passAttempts": 19,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 2,
+        "rushYards": 134,
+        "rushAttempts": 31,
+        "yardsPerRush": 4.3,
+        "penalties": 6,
+        "penaltyYards": 65,
+        "possession": "21:05",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 28, 1991 15:00:00 GMT-0400",
+    "date": "Sat Sep 28, 1991 13:00:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -53,16 +393,134 @@
     },
     "opponentId": "PUR",
     "score": {"away": 45, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 21, 14, 10], "home": [0, 7, 7, 6]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"temperature": 64, "icon": "unknown"}
+    "weather": {"temperature": 64, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=6"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=6"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=7"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Purdue-Full-Book.pdf#page=2",
+        "https://archives.nd.edu/observer/v24/1991-09-27_v24_025.pdf"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 324,
+        "passYards": 218,
+        "passCompletions": 18,
+        "passAttempts": 27,
+        "yardsPerPass": 8.1,
+        "interceptionsThrown": 1,
+        "rushYards": 106,
+        "rushAttempts": 44,
+        "yardsPerRush": 2.4,
+        "penalties": 4,
+        "penaltyYards": 23,
+        "possession": "33:06",
+        "fumblesLost": 3,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 6,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 433,
+        "passYards": 166,
+        "passCompletions": 14,
+        "passAttempts": 16,
+        "yardsPerPass": 10.4,
+        "interceptionsThrown": 1,
+        "rushYards": 267,
+        "rushAttempts": 41,
+        "yardsPerRush": 6.5,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "possession": "26:54",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sun Oct 06, 1991 02:00:00 GMT-0400",
+    "date": "Sat Oct 05, 1991 20:04:00 GMT-0700",
     "location": {
       "city": "Stanford",
       "state": "CA",
@@ -71,28 +529,261 @@
     },
     "opponentId": "STAN",
     "score": {"away": 42, "home": 26},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 14, 7, 7], "home": [0, 7, 7, 12]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 59}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 59},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=10",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=12",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=13"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=10",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=12",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=13"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=16"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Stanford-Full-Book.pdf#page=2",
+        "https://archives.nd.edu/Football/Football-1991s.pdf#page=20"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 468,
+        "passYards": 277,
+        "passCompletions": 26,
+        "passAttempts": 37,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 1,
+        "rushYards": 191,
+        "rushAttempts": 40,
+        "yardsPerRush": 4.8,
+        "penalties": 3,
+        "penaltyYards": 32,
+        "possession": "29:25",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 26,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 487,
+        "passYards": 124,
+        "passCompletions": 10,
+        "passAttempts": 17,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 0,
+        "rushYards": 363,
+        "rushAttempts": 57,
+        "yardsPerRush": 6.4,
+        "penalties": 2,
+        "penaltyYards": 11,
+        "possession": "30:35",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 12, 1991 16:30:00 GMT-0400",
+    "date": "Sat Oct 12, 1991 12:35:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 7, "home": 42},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [0, 14, 14, 14]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 7}, "away": {"ap": 12}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 56}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 56},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=13"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=13"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=12"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Pittsburgh-Full-Book.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 376,
+        "passYards": 49,
+        "passCompletions": 5,
+        "passAttempts": 17,
+        "yardsPerPass": 2.9,
+        "interceptionsThrown": 2,
+        "rushYards": 327,
+        "rushAttempts": 60,
+        "yardsPerRush": 5.5,
+        "penalties": 5,
+        "penaltyYards": 34,
+        "possession": "33:53",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 272,
+        "passYards": 213,
+        "passCompletions": 23,
+        "passAttempts": 38,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 1,
+        "rushYards": 59,
+        "rushAttempts": 24,
+        "yardsPerRush": 2.5,
+        "penalties": 4,
+        "penaltyYards": 35,
+        "possession": "26:07",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 19, 1991 23:30:00 GMT-0400",
+    "date": "Sat Oct 19, 1991 17:36:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -101,52 +792,497 @@
     },
     "opponentId": "AF",
     "score": {"away": 28, "home": 15},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 14, 7, 0], "home": [3, 6, 0, 6]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 5}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 49}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 49},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=12"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=12"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=12"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Air-Force-Full-Book.pdf#page=1",
+        "https://archives.nd.edu/Observer/v24/1991-10-18_v24_040.pdf"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 29,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 6,
+        "fourthDownConversions": 4,
+        "totalYards": 380,
+        "passYards": 26,
+        "passCompletions": 3,
+        "passAttempts": 12,
+        "yardsPerPass": 2.2,
+        "interceptionsThrown": 0,
+        "rushYards": 354,
+        "rushAttempts": 75,
+        "yardsPerRush": 4.7,
+        "penalties": 4,
+        "penaltyYards": 32,
+        "possession": "35:10",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 420,
+        "passYards": 151,
+        "passCompletions": 6,
+        "passAttempts": 12,
+        "yardsPerPass": 12.6,
+        "interceptionsThrown": 0,
+        "rushYards": 269,
+        "rushAttempts": 47,
+        "yardsPerRush": 5.7,
+        "penalties": 7,
+        "penaltyYards": 48,
+        "possession": "24:50",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 26, 1991 16:30:00 GMT-0400",
+    "date": "Sat Oct 26, 1991 12:35:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 20, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 13], "home": [7, 7, 0, 10]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "cloudy", "temperature": 66}
+    "weather": {"icon": "cloudy", "temperature": 66},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=14"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=14"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=12"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Southern-Cal-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 465,
+        "passYards": 166,
+        "passCompletions": 10,
+        "passAttempts": 19,
+        "yardsPerPass": 8.7,
+        "interceptionsThrown": 1,
+        "rushYards": 299,
+        "rushAttempts": 49,
+        "yardsPerRush": 6.1,
+        "penalties": 8,
+        "penaltyYards": 48,
+        "possession": "28:50",
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 462,
+        "passYards": 222,
+        "passCompletions": 20,
+        "passAttempts": 35,
+        "yardsPerPass": 6.3,
+        "interceptionsThrown": 2,
+        "rushYards": 240,
+        "rushAttempts": 48,
+        "yardsPerRush": 5,
+        "penalties": 6,
+        "penaltyYards": 66,
+        "possession": "31:10",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 02, 1991 19:00:00 GMT-0500",
+    "date": "Sat Nov 02, 1991 16:03:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [7, 10, 7, 14]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "cloudy", "temperature": 24}
+    "weather": {"icon": "cloudy", "temperature": 24},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=11"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=11"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Navy-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 483,
+        "passYards": 303,
+        "passCompletions": 17,
+        "passAttempts": 23,
+        "yardsPerPass": 13.2,
+        "interceptionsThrown": 1,
+        "rushYards": 180,
+        "rushAttempts": 37,
+        "yardsPerRush": 4.9,
+        "penalties": 5,
+        "penaltyYards": 49,
+        "possession": "24:23",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 0,
+        "totalYards": 296,
+        "passYards": 62,
+        "passCompletions": 8,
+        "passAttempts": 15,
+        "yardsPerPass": 4.1,
+        "interceptionsThrown": 1,
+        "rushYards": 234,
+        "rushAttempts": 56,
+        "yardsPerRush": 4.2,
+        "penalties": 3,
+        "penaltyYards": 24,
+        "possession": "35:37",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 09, 1991 16:30:00 GMT-0500",
+    "date": "Sat Nov 09, 1991 13:35:00 GMT-0500",
     "opponentId": "TENN",
     "score": {"away": 35, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 7, 14], "home": [21, 10, 3, 0]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 5}, "away": {"ap": 13}},
-    "weather": {"icon": "clear-day", "temperature": 38}
+    "weather": {"icon": "clear-day", "temperature": 38},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=14"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=14"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=13"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Tennessee-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 457,
+        "passYards": 142,
+        "passCompletions": 11,
+        "passAttempts": 21,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 1,
+        "rushYards": 315,
+        "rushAttempts": 56,
+        "yardsPerRush": 5.6,
+        "penalties": 6,
+        "penaltyYards": 51,
+        "possession": "34:13",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 5,
+        "fourthDownConversions": 3,
+        "totalYards": 403,
+        "passYards": 259,
+        "passCompletions": 24,
+        "passAttempts": 38,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 1,
+        "rushYards": 144,
+        "rushAttempts": 29,
+        "yardsPerRush": 5,
+        "penalties": 6,
+        "penaltyYards": 40,
+        "possession": "25:47",
+        "fumblesLost": 3,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 16, 1991 18:30:00 GMT-0500",
+    "date": "Sat Nov 16, 1991 15:30:00 GMT-0500",
     "location": {
       "city": "University Park",
       "state": "PA",
@@ -155,16 +1291,131 @@
     },
     "opponentId": "PSU",
     "score": {"away": 13, "home": 35},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 6], "home": [21, 0, 7, 7]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 12}, "home": {"ap": 8}},
-    "weather": {"temperature": 40, "icon": "unknown"}
+    "weather": {"temperature": 40, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=3"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=10",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=11"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=10",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=11"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=11"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Penn-State-Full-Book.pdf#page=2"
+        ]
+      },
+      "date": ["https://archives.nd.edu/observer/v24/1991-11-15_v24_055.pdf#page=25"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 390,
+        "passYards": 151,
+        "passCompletions": 14,
+        "passAttempts": 20,
+        "yardsPerPass": 7.6,
+        "interceptionsThrown": 0,
+        "rushYards": 239,
+        "rushAttempts": 47,
+        "yardsPerRush": 5.1,
+        "penalties": 4,
+        "penaltyYards": 20,
+        "possession": "36:48",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 306,
+        "passYards": 216,
+        "passCompletions": 19,
+        "passAttempts": 42,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 1,
+        "rushYards": 90,
+        "rushAttempts": 31,
+        "yardsPerRush": 2.9,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "possession": "23:12",
+        "fumblesLost": 0,
+        "fumbles": 5
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sun Dec 01, 1991 02:00:00 GMT-0500",
+    "date": "Sat Nov 30, 1991 18:00:00 GMT-1000",
     "location": {
       "city": "Honolulu",
       "state": "HI",
@@ -173,18 +1424,133 @@
     },
     "opponentId": "HAW",
     "score": {"away": 48, "home": 42},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 14, 14, 6], "home": [0, 10, 10, 22]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 18}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 75}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 75},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=5",
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=10",
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=11"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Hawaii-Full-Book.pdf#page=12"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=164",
+        "https://archives.nd.edu/Football/Football-1991s.pdf#page=44"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 473,
+        "passYards": 147,
+        "passCompletions": 12,
+        "passAttempts": 22,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 2,
+        "rushYards": 326,
+        "rushAttempts": 57,
+        "yardsPerRush": 5.7,
+        "penalties": 3,
+        "penaltyYards": 25,
+        "possession": "32:58",
+        "fumblesLost": 1,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 25,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 499,
+        "passYards": 218,
+        "passCompletions": 12,
+        "passAttempts": 19,
+        "yardsPerPass": 11.5,
+        "interceptionsThrown": 0,
+        "rushYards": 281,
+        "rushAttempts": 47,
+        "yardsPerRush": 6,
+        "penalties": 10,
+        "penaltyYards": 75,
+        "possession": "27:02",
+        "fumblesLost": 2,
+        "fumbles": 6
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Wed Jan 01, 1992 23:00:00 GMT-0500",
+    "date": "Wed Jan 01, 1992 19:48:00 GMT-0600",
     "location": {
       "city": "New Orleans",
       "state": "LA",
@@ -198,6 +1564,123 @@
     "nickname": "Sugar Bowl",
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 3}, "away": {"ap": 18}},
-    "weather": {"icon": "clear-night", "temperature": 52}
+    "weather": {"icon": "clear-night", "temperature": 52},
+    "stats": {
+      "home": {
+        "firstDowns": 29,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 11,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 511,
+        "passYards": 370,
+        "passCompletions": 28,
+        "passAttempts": 58,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 2,
+        "rushYards": 141,
+        "rushAttempts": 33,
+        "yardsPerRush": 4.3,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "possession": "31:00",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 433,
+        "passYards": 154,
+        "passCompletions": 14,
+        "passAttempts": 19,
+        "yardsPerPass": 8.1,
+        "interceptionsThrown": 1,
+        "rushYards": 279,
+        "rushAttempts": 49,
+        "yardsPerRush": 5.7,
+        "penalties": 3,
+        "penaltyYards": 15,
+        "possession": "29:00",
+        "fumblesLost": 3,
+        "fumbles": 4
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=8",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=9"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=8",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=9"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=10"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1991-NDFB-Florida-Sugar-Bowl-Full-Book.pdf#page=1",
+        "https://allstatesugarbowl.org/sports/2022/4/8/past-sugar-bowl-game-information"
+      ]
+    }
   }
 ]

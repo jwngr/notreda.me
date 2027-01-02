@@ -39,7 +39,28 @@
     "score": {"away": 0, "home": 31},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 2}}
+    "rankings": {"home": {"ap": 2}},
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=31"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=31"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=31"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=31"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=31"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=31"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "passYards": 135,
+        "passCompletions": 10,
+        "passAttempts": 17,
+        "yardsPerPass": 7.9,
+        "rushYards": 255
+      },
+      "away": {"firstDowns": 9, "rushYards": 149}
+    }
   },
   {
     "result": "W",
@@ -107,7 +128,8 @@
         ],
         "passAttempts": [
           "Jim Beach and Daniel Moore, Army vs. Notre Dame: The Big Game, 1913–1947 (1948), University of Notre Dame Archives copy, 1947 game chapter, p. 293, Statistics table"
-        ]
+        ],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=34"]
       }
     },
     "stats": {
@@ -119,7 +141,8 @@
         "firstDowns": 22,
         "passYards": 28,
         "passCompletions": 4,
-        "passAttempts": 10
+        "passAttempts": 10,
+        "rushYards": 361
       },
       "away": {
         "interceptionsThrown": 3,
@@ -158,7 +181,14 @@
     "score": {"away": 6, "home": 59},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "rankings": {"home": {"ap": 2}}
+    "rankings": {"home": {"ap": 2}},
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=37"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1947s.pdf#page=37"]
+      }
+    },
+    "stats": {"home": {"firstDowns": 24, "totalYards": 559}, "away": {"firstDowns": 7}}
   },
   {
     "result": "W",

@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 19, 1970 17:30:00 GMT-0400",
+    "date": "Sat Sep 19, 1970 13:30:00 GMT-0500",
     "location": {
       "city": "Evanston",
       "state": "IL",
@@ -11,26 +11,144 @@
     },
     "opponentId": "NW",
     "score": {"away": 35, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 14, 7, 0], "home": [0, 14, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 6}},
-    "weather": {"icon": "clear-day", "temperature": 80}
+    "weather": {"icon": "clear-day", "temperature": 80},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1970-09-21_v05_009.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-09-21_v05_009.pdf#page=8"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=7",
+          "https://archives.nd.edu/observer/1970-09-21_v05_009.pdf#page=8"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-09-21_v05_009.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=7"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-09-21_v05_009.pdf#page=8"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "totalYards": 269,
+        "passYards": 135,
+        "passCompletions": 11,
+        "passAttempts": 33,
+        "yardsPerPass": 4.1,
+        "interceptionsThrown": 1,
+        "rushYards": 134,
+        "rushAttempts": 35,
+        "yardsPerRush": 3.8,
+        "penalties": 4,
+        "penaltyYards": 28,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 30,
+        "totalYards": 458,
+        "passYards": 128,
+        "passCompletions": 8,
+        "passAttempts": 19,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 0,
+        "rushYards": 330,
+        "rushAttempts": 79,
+        "yardsPerRush": 4.2,
+        "penalties": 5,
+        "penaltyYards": 33,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 26, 1970 16:30:00 GMT-0400",
+    "date": "Sat Sep 26, 1970 13:30:00 GMT-0400",
     "opponentId": "PUR",
     "score": {"away": 0, "home": 48},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [10, 14, 7, 17]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 6}},
-    "weather": {"icon": "cloudy", "temperature": 56}
+    "weather": {"icon": "cloudy", "temperature": 56},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-09-28_v05_014.pdf#page=8"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=8",
+          "https://archives.nd.edu/observer/1970-09-28_v05_014.pdf#page=8"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-09-28_v05_014.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=8"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-09-28_v05_014.pdf#page=8"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 29,
+        "totalYards": 633,
+        "passYards": 304,
+        "passCompletions": 17,
+        "passAttempts": 25,
+        "yardsPerPass": 12.2,
+        "interceptionsThrown": 1,
+        "rushYards": 329,
+        "rushAttempts": 72,
+        "yardsPerRush": 4.6,
+        "penalties": 10,
+        "penaltyYards": 115,
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 11,
+        "totalYards": 144,
+        "passYards": 48,
+        "passCompletions": 7,
+        "passAttempts": 32,
+        "yardsPerPass": 1.5,
+        "interceptionsThrown": 3,
+        "rushYards": 96,
+        "rushAttempts": 28,
+        "yardsPerRush": 3.4,
+        "penalties": 3,
+        "penaltyYards": 45,
+        "fumblesLost": 2,
+        "fumbles": 6
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 03, 1970 17:30:00 GMT-0400",
+    "date": "Sat Oct 03, 1970 13:30:00 GMT-0500",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -39,26 +157,145 @@
     },
     "opponentId": "MSU",
     "score": {"away": 29, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 15, 0, 7], "home": [0, 0, 0, 0]},
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "cloudy", "temperature": 47}
+    "weather": {"icon": "cloudy", "temperature": 47},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-10-05_v05_018.pdf#page=4"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=13",
+          "https://archives.nd.edu/observer/1970-10-05_v05_018.pdf#page=4"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-10-05_v05_018.pdf#page=4"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=13"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-10-05_v05_018.pdf#page=4"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1970-10-02_v05_017.pdf#page=8",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 12,
+        "totalYards": 174,
+        "passYards": 30,
+        "passCompletions": 4,
+        "passAttempts": 19,
+        "yardsPerPass": 1.6,
+        "interceptionsThrown": 1,
+        "rushYards": 144,
+        "rushAttempts": 43,
+        "yardsPerRush": 3.3,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 24,
+        "totalYards": 513,
+        "passYards": 147,
+        "passCompletions": 12,
+        "passAttempts": 17,
+        "yardsPerPass": 8.6,
+        "interceptionsThrown": 1,
+        "rushYards": 366,
+        "rushAttempts": 73,
+        "yardsPerRush": 5,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 10, 1970 16:30:00 GMT-0400",
+    "date": "Sat Oct 10, 1970 13:30:00 GMT-0400",
     "opponentId": "ARMY",
     "score": {"away": 10, "home": 51},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 3, 7, 0], "home": [21, 9, 14, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 3}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 55}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 55},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-10-12_v05_023.pdf#page=8"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=16",
+          "https://archives.nd.edu/observer/1970-10-12_v05_023.pdf#page=8"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-10-12_v05_023.pdf#page=8"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=16"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-10-12_v05_023.pdf#page=8"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 31,
+        "totalYards": 574,
+        "passYards": 316,
+        "passCompletions": 22,
+        "passAttempts": 36,
+        "yardsPerPass": 8.8,
+        "interceptionsThrown": 1,
+        "rushYards": 258,
+        "rushAttempts": 66,
+        "yardsPerRush": 3.9,
+        "penalties": 7,
+        "penaltyYards": 55,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 251,
+        "passYards": 235,
+        "passCompletions": 21,
+        "passAttempts": 46,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 4,
+        "rushYards": 16,
+        "rushAttempts": 19,
+        "yardsPerRush": 0.8,
+        "penalties": 3,
+        "penaltyYards": 29,
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 17, 1970 18:50:00 GMT-0400",
+    "date": "Sat Oct 17, 1970 14:50:00 GMT-0500",
     "location": {
       "city": "Columbia",
       "state": "MO",
@@ -67,59 +304,340 @@
     },
     "opponentId": "MIZ",
     "score": {"away": 24, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 14, 7], "home": [0, 0, 7, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
-    "rankings": {"away": {"ap": 3}, "home": {"ap": 18}}
+    "rankings": {"away": {"ap": 3}, "home": {"ap": 18}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-10-19_v05_028.pdf#page=4"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=19",
+          "https://archives.nd.edu/observer/1970-10-19_v05_028.pdf#page=4"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-10-19_v05_028.pdf#page=4"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=19"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-10-19_v05_028.pdf#page=4"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 12,
+        "totalYards": 208,
+        "passYards": 80,
+        "passCompletions": 8,
+        "passAttempts": 27,
+        "yardsPerPass": 3,
+        "interceptionsThrown": 2,
+        "rushYards": 128,
+        "rushAttempts": 31,
+        "yardsPerRush": 4.1,
+        "penalties": 3,
+        "penaltyYards": 55,
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 27,
+        "totalYards": 489,
+        "passYards": 209,
+        "passCompletions": 15,
+        "passAttempts": 24,
+        "yardsPerPass": 8.7,
+        "interceptionsThrown": 2,
+        "rushYards": 280,
+        "rushAttempts": 73,
+        "yardsPerRush": 3.8,
+        "penalties": 5,
+        "penaltyYards": 49,
+        "fumblesLost": 3,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 31, 1970 16:30:00 GMT-0500",
+    "date": "Sat Oct 31, 1970 13:30:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 56},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 0], "home": [7, 28, 7, 14]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 3}},
-    "weather": {"icon": "cloudy", "temperature": 57}
+    "weather": {"icon": "cloudy", "temperature": 57},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-11-02_v05_038.pdf#page=3"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=21",
+          "https://archives.nd.edu/observer/1970-11-02_v05_038.pdf#page=3"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-11-02_v05_038.pdf#page=3"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=21"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-11-02_v05_038.pdf#page=3"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1970-10-30_v05_037.pdf#page=7",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 33,
+        "totalYards": 600,
+        "passYards": 192,
+        "passCompletions": 13,
+        "passAttempts": 17,
+        "yardsPerPass": 11.3,
+        "interceptionsThrown": 1,
+        "rushYards": 408,
+        "rushAttempts": 79,
+        "yardsPerRush": 5.2,
+        "penalties": 1,
+        "penaltyYards": 8,
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 228,
+        "passYards": 151,
+        "passCompletions": 12,
+        "passAttempts": 31,
+        "yardsPerPass": 4.9,
+        "interceptionsThrown": 3,
+        "rushYards": 77,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 07, 1970 16:30:00 GMT-0500",
+    "date": "Sat Nov 07, 1970 13:30:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 14, "home": 46},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 14, 0, 0], "home": [7, 18, 6, 15]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-day", "temperature": 51}
+    "weather": {"icon": "clear-day", "temperature": 51},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-11-09_v05_043.pdf#page=7"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=24",
+          "https://archives.nd.edu/observer/1970-11-09_v05_043.pdf#page=7"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-11-09_v05_043.pdf#page=7"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=24"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-11-09_v05_043.pdf#page=7"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "totalYards": 606,
+        "passYards": 284,
+        "passCompletions": 13,
+        "passAttempts": 27,
+        "yardsPerPass": 10.5,
+        "interceptionsThrown": 2,
+        "rushYards": 322,
+        "rushAttempts": 61,
+        "yardsPerRush": 5.3,
+        "penalties": 4,
+        "penaltyYards": 33,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 256,
+        "passYards": 149,
+        "passCompletions": 17,
+        "passAttempts": 36,
+        "yardsPerPass": 4.1,
+        "interceptionsThrown": 2,
+        "rushYards": 107,
+        "rushAttempts": 39,
+        "yardsPerRush": 2.7,
+        "penalties": 6,
+        "penaltyYards": 56,
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 14, 1970 16:30:00 GMT-0500",
+    "date": "Sat Nov 14, 1970 13:30:00 GMT-0500",
     "opponentId": "GT",
     "score": {"away": 7, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 0], "home": [0, 0, 3, 7]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}},
-    "weather": {"icon": "cloudy", "temperature": 36}
+    "weather": {"icon": "cloudy", "temperature": 36},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1970-11-16_v05_048.pdf#page=7"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1970s.pdf#page=28",
+          "https://archives.nd.edu/observer/1970-11-16_v05_048.pdf#page=7"
+        ],
+        "penalties": ["https://archives.nd.edu/observer/1970-11-16_v05_048.pdf#page=7"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=28"],
+        "fumbles": ["https://archives.nd.edu/observer/1970-11-16_v05_048.pdf#page=7"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1970-11-09_v05_043.pdf#page=8",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "totalYards": 448,
+        "passYards": 272,
+        "passCompletions": 15,
+        "passAttempts": 30,
+        "yardsPerPass": 9.1,
+        "interceptionsThrown": 2,
+        "rushYards": 176,
+        "rushAttempts": 60,
+        "yardsPerRush": 2.9,
+        "penalties": 2,
+        "penaltyYards": 30,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 6,
+        "totalYards": 141,
+        "passYards": 109,
+        "passCompletions": 6,
+        "passAttempts": 18,
+        "yardsPerPass": 6.1,
+        "interceptionsThrown": 2,
+        "rushYards": 32,
+        "rushAttempts": 37,
+        "yardsPerRush": 0.9,
+        "penalties": 3,
+        "penaltyYards": 35,
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 21, 1970 16:30:00 GMT-0500",
+    "date": "Sat Nov 21, 1970 13:30:00 GMT-0500",
     "opponentId": "LSU",
     "score": {"away": 0, "home": 3},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 0, 3]},
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 2}, "away": {"ap": 7}},
-    "weather": {"icon": "cloudy", "temperature": 47}
+    "weather": {"icon": "cloudy", "temperature": 47},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=31"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1970-11-16_v05_048.pdf#page=6",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "totalYards": 227,
+        "passYards": 149,
+        "passCompletions": 14,
+        "passAttempts": 30,
+        "yardsPerPass": 5,
+        "interceptionsThrown": 1,
+        "rushYards": 78,
+        "penaltyYards": 20,
+        "fumblesLost": 2
+      },
+      "away": {
+        "firstDowns": 12,
+        "totalYards": 165,
+        "passYards": 82,
+        "passCompletions": 6,
+        "passAttempts": 16,
+        "yardsPerPass": 5.1,
+        "interceptionsThrown": 2,
+        "rushYards": 83,
+        "penaltyYards": 50,
+        "fumblesLost": 0
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 28, 1970 19:15:00 GMT-0500",
+    "date": "Sat Nov 28, 1970 13:15:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -128,18 +646,66 @@
     },
     "opponentId": "USC",
     "score": {"away": 28, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 7, 7, 7], "home": [21, 3, 14, 0]},
     "coverage": ["ABC"],
     "headCoach": "Ara Parseghian",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "rain", "temperature": 54}
+    "weather": {"icon": "rain", "temperature": 54},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/Football/Football-1970s.pdf#page=32",
+        "https://archives.nd.edu/Football/Football-1970s.pdf#page=33"
+      ],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1970s.pdf#page=32"]
+      },
+      "date": [
+        "https://jbc.bj.uj.edu.pl/Content/690929/0112_NDIGCZAS044622_112102294.pdf#page=7",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "totalYards": 359,
+        "passYards": 226,
+        "passCompletions": 15,
+        "passAttempts": 24,
+        "yardsPerPass": 9.4,
+        "interceptionsThrown": 0,
+        "rushYards": 133,
+        "penaltyYards": 20,
+        "fumblesLost": 0
+      },
+      "away": {
+        "firstDowns": 28,
+        "totalYards": 557,
+        "passYards": 526,
+        "passCompletions": 33,
+        "passAttempts": 58,
+        "yardsPerPass": 9.1,
+        "interceptionsThrown": 4,
+        "rushYards": 31,
+        "penaltyYards": 23,
+        "fumblesLost": 4
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Fri Jan 01, 1971 17:00:00 GMT-0500",
+    "date": "Fri Jan 01, 1971 13:00:00 GMT-0600",
     "location": {
       "city": "Dallas",
       "state": "TX",
@@ -153,6 +719,90 @@
     "nickname": "Cotton Bowl",
     "headCoach": "Ara Parseghian",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 6}},
-    "weather": {"temperature": 62, "icon": "unknown"}
+    "weather": {"temperature": 62, "icon": "unknown"},
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "totalYards": 426,
+        "passYards": 210,
+        "passCompletions": 10,
+        "passAttempts": 27,
+        "yardsPerPass": 7.8,
+        "interceptionsThrown": 1,
+        "rushYards": 216,
+        "rushAttempts": 55,
+        "yardsPerRush": 3.9,
+        "penalties": 3,
+        "penaltyYards": 33,
+        "fumblesLost": 5,
+        "fumbles": 9
+      },
+      "away": {
+        "firstDowns": 16,
+        "totalYards": 359,
+        "passYards": 213,
+        "passCompletions": 10,
+        "passAttempts": 19,
+        "yardsPerPass": 11.2,
+        "interceptionsThrown": 1,
+        "rushYards": 146,
+        "rushAttempts": 53,
+        "yardsPerRush": 2.8,
+        "penalties": 5,
+        "penaltyYards": 52,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "totalYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "passYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "passCompletions": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "passAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "yardsPerPass": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "interceptionsThrown": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "rushYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "rushAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "yardsPerRush": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "penalties": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "penaltyYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "fumblesLost": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ],
+        "fumbles": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=48"
+        ]
+      },
+      "date": [
+        "https://stats.texassports.com/custompages/sports/m-footbl/archive/stats/70/ut-nd.htm",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=153"
+      ]
+    }
   }
 ]

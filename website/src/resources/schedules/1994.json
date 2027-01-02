@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 03, 1994 23:00:00 GMT-0400",
+    "date": "Sat Sep 03, 1994 19:04:00 GMT-0500",
     "location": {
       "city": "Chicago",
       "state": "IL",
@@ -11,29 +11,253 @@
     },
     "opponentId": "NW",
     "score": {"away": 42, "home": 15},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 21, 14, 7], "home": [0, 3, 0, 12]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 3}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 59}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 59},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=10",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=11"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=10",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=11"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=8"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Northwestern-Full-Book.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 350,
+        "passYards": 184,
+        "passCompletions": 19,
+        "passAttempts": 33,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 3,
+        "rushYards": 166,
+        "rushAttempts": 36,
+        "yardsPerRush": 4.6,
+        "penalties": 5,
+        "penaltyYards": 35,
+        "possession": "31:18",
+        "fumblesLost": 1,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 459,
+        "passYards": 298,
+        "passCompletions": 19,
+        "passAttempts": 25,
+        "yardsPerPass": 11.9,
+        "interceptionsThrown": 0,
+        "rushYards": 161,
+        "rushAttempts": 40,
+        "yardsPerRush": 4,
+        "penalties": 12,
+        "penaltyYards": 63,
+        "possession": "28:42",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
     "isCollegeGameDay": true,
-    "date": "Sat Sep 10, 1994 17:30:00 GMT-0400",
+    "date": "Sat Sep 10, 1994 13:47:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 26, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 3, 10, 6], "home": [10, 0, 7, 7]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 3}, "away": {"ap": 6}},
-    "weather": {"icon": "cloudy", "temperature": 79}
+    "weather": {"icon": "cloudy", "temperature": 79},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 352,
+        "passYards": 187,
+        "passCompletions": 15,
+        "passAttempts": 27,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 0,
+        "rushYards": 165,
+        "rushAttempts": 44,
+        "yardsPerRush": 3.8,
+        "penalties": 6,
+        "penaltyYards": 46,
+        "possession": "30:15",
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 340,
+        "passYards": 224,
+        "passCompletions": 21,
+        "passAttempts": 29,
+        "yardsPerPass": 7.7,
+        "interceptionsThrown": 0,
+        "rushYards": 116,
+        "rushAttempts": 40,
+        "yardsPerRush": 2.9,
+        "penalties": 6,
+        "penaltyYards": 62,
+        "possession": "29:45",
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 17, 1994 18:30:00 GMT-0400",
+    "date": "Sat Sep 17, 1994 15:35:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -42,40 +266,367 @@
     },
     "opponentId": "MSU",
     "score": {"away": 21, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 7], "home": [3, 17, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 68}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 68},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=7",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=9",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=10"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=6",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=7",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=9",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=10"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Michigan-State-Full-Book.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 270,
+        "passYards": 190,
+        "passCompletions": 15,
+        "passAttempts": 27,
+        "yardsPerPass": 7,
+        "interceptionsThrown": 0,
+        "rushYards": 80,
+        "rushAttempts": 45,
+        "yardsPerRush": 1.8,
+        "penalties": 4,
+        "penaltyYards": 50,
+        "possession": "30:51",
+        "fumblesLost": 1,
+        "fumbles": 4
+      },
+      "away": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 430,
+        "passYards": 161,
+        "passCompletions": 10,
+        "passAttempts": 30,
+        "yardsPerPass": 5.4,
+        "interceptionsThrown": 4,
+        "rushYards": 269,
+        "rushAttempts": 47,
+        "yardsPerRush": 5.7,
+        "penalties": 5,
+        "penaltyYards": 50,
+        "possession": "29:09",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 24, 1994 17:30:00 GMT-0400",
+    "date": "Sat Sep 24, 1994 13:36:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 21, "home": 39},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 0, 14], "home": [3, 16, 13, 7]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 9}},
-    "weather": {"icon": "rain", "temperature": 65}
+    "weather": {"icon": "rain", "temperature": 65},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=15"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=15"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=14"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Purdue-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 547,
+        "passYards": 119,
+        "passCompletions": 10,
+        "passAttempts": 15,
+        "yardsPerPass": 7.9,
+        "interceptionsThrown": 0,
+        "rushYards": 428,
+        "rushAttempts": 62,
+        "yardsPerRush": 6.9,
+        "penalties": 6,
+        "penaltyYards": 59,
+        "possession": "38:10",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 8,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 266,
+        "passYards": 120,
+        "passCompletions": 12,
+        "passAttempts": 18,
+        "yardsPerPass": 6.7,
+        "interceptionsThrown": 1,
+        "rushYards": 146,
+        "rushAttempts": 32,
+        "yardsPerRush": 4.6,
+        "penalties": 7,
+        "penaltyYards": 54,
+        "possession": "21:50",
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 01, 1994 17:30:00 GMT-0400",
+    "date": "Sat Oct 01, 1994 13:41:00 GMT-0500",
     "opponentId": "STAN",
     "score": {"away": 15, "home": 34},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 0, 12], "home": [7, 3, 17, 7]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 8}},
-    "weather": {"icon": "cloudy", "temperature": 61}
+    "weather": {"icon": "cloudy", "temperature": 61},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Stanford-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Football/Football-1994s.pdf#page=21",
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1994s.pdf#page=21",
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-Stanford-Final-Stats.pdf#page=1"
+        ],
+        "penalties": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "possession": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=21"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Stanford-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 1,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 384,
+        "passYards": 166,
+        "passCompletions": 11,
+        "passAttempts": 14,
+        "yardsPerPass": 11.9,
+        "interceptionsThrown": 0,
+        "rushYards": 218,
+        "rushAttempts": 37,
+        "yardsPerRush": 5.9,
+        "penalties": 2,
+        "penaltyYards": 16,
+        "possession": "24:53",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 29,
+        "thirdDownAttempts": 21,
+        "thirdDownConversions": 11,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 421,
+        "passYards": 360,
+        "passCompletions": 37,
+        "passAttempts": 59,
+        "yardsPerPass": 6.1,
+        "interceptionsThrown": 0,
+        "rushYards": 61,
+        "rushAttempts": 36,
+        "yardsPerRush": 1.7,
+        "penalties": 5,
+        "penaltyYards": 59,
+        "possession": "35:07",
+        "fumblesLost": 2,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 08, 1994 15:00:00 GMT-0400",
+    "date": "Sat Oct 08, 1994 12:00:00 GMT-0400",
     "location": {
       "city": "Chestnut Hill",
       "state": "MA",
@@ -84,62 +635,593 @@
     },
     "opponentId": "BC",
     "score": {"away": 11, "home": 30},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 0, 8], "home": [0, 7, 14, 9]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"icon": "clear-day", "temperature": 73}
+    "weather": {"icon": "clear-day", "temperature": 73},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "thirdDownAttempts": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "thirdDownConversions": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-at-Boston-College-Final-Stats.pdf#page=1"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-at-Boston-College-Final-Stats.pdf#page=1"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Football/Football-1994s.pdf#page=25",
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-at-Boston-College-Final-Stats.pdf#page=1"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-at-Boston-College-Final-Stats.pdf#page=1"
+        ],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-at-Boston-College-Final-Stats.pdf#page=1"
+        ],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1994s.pdf#page=25",
+          "https://storage.googleapis.com/fightingirish-com/2022/05/1994-NDFB-at-Boston-College-Final-Stats.pdf#page=1"
+        ],
+        "penalties": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=25"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1994-10-07_v26_031.pdf#page=15",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=166"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 2,
+        "totalYards": 350,
+        "passYards": 106,
+        "passCompletions": 12,
+        "passAttempts": 20,
+        "yardsPerPass": 5.3,
+        "interceptionsThrown": 0,
+        "rushYards": 244,
+        "rushAttempts": 61,
+        "yardsPerRush": 4,
+        "penalties": 6,
+        "penaltyYards": 67,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 8,
+        "thirdDownConversions": 2,
+        "totalYards": 210,
+        "passYards": 50,
+        "passCompletions": 5,
+        "passAttempts": 21,
+        "yardsPerPass": 2.4,
+        "interceptionsThrown": 2,
+        "rushYards": 160,
+        "rushAttempts": 35,
+        "yardsPerRush": 4.6,
+        "penalties": 3,
+        "penaltyYards": 41,
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Oct 15, 1994 17:30:00 GMT-0400",
+    "date": "Sat Oct 15, 1994 12:40:00 GMT-0500",
     "opponentId": "BYU",
     "score": {"away": 21, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 10, 0, 8], "home": [7, 7, 0, 0]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 17}},
-    "weather": {"icon": "cloudy", "temperature": 69}
+    "weather": {"icon": "cloudy", "temperature": 69},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-BYU-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 357,
+        "passYards": 242,
+        "passCompletions": 14,
+        "passAttempts": 28,
+        "yardsPerPass": 8.6,
+        "interceptionsThrown": 1,
+        "rushYards": 115,
+        "rushAttempts": 46,
+        "yardsPerRush": 2.5,
+        "penalties": 6,
+        "penaltyYards": 51,
+        "possession": "30:46",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 320,
+        "passYards": 216,
+        "passCompletions": 17,
+        "passAttempts": 31,
+        "yardsPerPass": 7,
+        "interceptionsThrown": 1,
+        "rushYards": 104,
+        "rushAttempts": 37,
+        "yardsPerRush": 2.8,
+        "penalties": 4,
+        "penaltyYards": 25,
+        "possession": "29:14",
+        "fumblesLost": 3,
+        "fumbles": 5
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 29, 1994 17:30:00 GMT-0400",
+    "date": "Sat Oct 29, 1994 12:40:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 21, "home": 58},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 14], "home": [10, 28, 7, 13]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
-    "weather": {"icon": "cloudy", "temperature": 64}
+    "weather": {"icon": "cloudy", "temperature": 64},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4",
+          "https://archives.nd.edu/Football/Football-1994s.pdf#page=32",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=4"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Navy-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 477,
+        "passYards": 210,
+        "passCompletions": 10,
+        "passAttempts": 22,
+        "yardsPerPass": 9.5,
+        "interceptionsThrown": 2,
+        "rushYards": 267,
+        "rushAttempts": 59,
+        "yardsPerRush": 4.5,
+        "penalties": 9,
+        "penaltyYards": 62,
+        "possession": "35:11",
+        "fumblesLost": 1,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 186,
+        "passYards": 158,
+        "passCompletions": 19,
+        "passAttempts": 40,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 1,
+        "rushYards": 28,
+        "rushAttempts": 24,
+        "yardsPerRush": 1.2,
+        "penalties": 4,
+        "penaltyYards": 53,
+        "possession": "24:49",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 12, 1994 15:00:00 GMT-0500",
+    "date": "Sat Nov 12, 1994 12:09:00 GMT-0500",
     "opponentId": "FSU",
     "score": {"away": 23, "home": 16},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 9, 7, 7], "home": [0, 7, 3, 6]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"icon": "clear-day", "temperature": 81}
+    "weather": {"icon": "clear-day", "temperature": 81},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=13",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=9",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=10"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=13",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=9",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=10"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Florida-State-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 221,
+        "passYards": 83,
+        "passCompletions": 9,
+        "passAttempts": 22,
+        "yardsPerPass": 3.8,
+        "interceptionsThrown": 2,
+        "rushYards": 138,
+        "rushAttempts": 33,
+        "yardsPerRush": 4.2,
+        "penalties": 1,
+        "penaltyYards": 5,
+        "possession": "25:23",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 27,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 517,
+        "passYards": 185,
+        "passCompletions": 14,
+        "passAttempts": 27,
+        "yardsPerPass": 6.9,
+        "interceptionsThrown": 0,
+        "rushYards": 332,
+        "rushAttempts": 56,
+        "yardsPerRush": 5.9,
+        "penalties": 1,
+        "penaltyYards": 10,
+        "possession": "34:37",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 19, 1994 16:30:00 GMT-0500",
+    "date": "Sat Nov 19, 1994 13:38:00 GMT-0500",
     "opponentId": "AF",
     "score": {"away": 30, "home": 42},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 13, 14], "home": [7, 21, 7, 7]},
     "coverage": ["NBC"],
     "headCoach": "Lou Holtz",
-    "weather": {"icon": "cloudy", "temperature": 49}
+    "weather": {"icon": "cloudy", "temperature": 49},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=2"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=3"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Air-Force-Full-Book.pdf#page=2"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 3,
+        "totalYards": 452,
+        "passYards": 227,
+        "passCompletions": 13,
+        "passAttempts": 18,
+        "yardsPerPass": 12.6,
+        "interceptionsThrown": 0,
+        "rushYards": 225,
+        "rushAttempts": 56,
+        "yardsPerRush": 4,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "possession": "33:06",
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 2,
+        "totalYards": 367,
+        "passYards": 193,
+        "passCompletions": 9,
+        "passAttempts": 22,
+        "yardsPerPass": 8.8,
+        "interceptionsThrown": 0,
+        "rushYards": 174,
+        "rushAttempts": 50,
+        "yardsPerRush": 3.5,
+        "penalties": 6,
+        "penaltyYards": 44,
+        "possession": "26:54",
+        "fumblesLost": 1,
+        "fumbles": 3
+      }
+    }
   },
   {
     "result": "T",
     "isHomeGame": false,
-    "date": "Sat Nov 26, 1994 23:00:00 GMT-0500",
+    "date": "Sat Nov 26, 1994 17:07:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -148,18 +1230,135 @@
     },
     "opponentId": "USC",
     "score": {"away": 17, "home": 17},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 7, 7, 0], "home": [0, 7, 3, 7]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 17}},
-    "weather": {"icon": "clear-night", "temperature": 51}
+    "weather": {"icon": "clear-night", "temperature": 51},
+    "sources": {
+      "linescore": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=1"
+      ],
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=6"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=2",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=3",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=5",
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=6"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=7"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Southern-Cal-Full-Book.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 10,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 274,
+        "passYards": 187,
+        "passCompletions": 15,
+        "passAttempts": 29,
+        "yardsPerPass": 6.4,
+        "interceptionsThrown": 1,
+        "rushYards": 87,
+        "rushAttempts": 26,
+        "yardsPerRush": 3.3,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "possession": "21:30",
+        "fumblesLost": 0,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 9,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 341,
+        "passYards": 115,
+        "passCompletions": 13,
+        "passAttempts": 22,
+        "yardsPerPass": 5.2,
+        "interceptionsThrown": 0,
+        "rushYards": 226,
+        "rushAttempts": 53,
+        "yardsPerRush": 4.3,
+        "penalties": 1,
+        "penaltyYards": 4,
+        "possession": "38:30",
+        "fumblesLost": 0,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 02, 1995 19:30:00 GMT-0500",
+    "date": "Mon Jan 02, 1995 14:47:00 GMT-0700",
     "location": {
       "city": "Tempe",
       "state": "AZ",
@@ -173,6 +1372,100 @@
     "nickname": "Fiesta Bowl",
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 2}, "away": {"ap": 4}},
-    "weather": {"icon": "clear-night", "temperature": 60}
+    "weather": {"icon": "clear-night", "temperature": 60},
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 10,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 1,
+        "totalYards": 408,
+        "passYards": 259,
+        "passCompletions": 18,
+        "passAttempts": 35,
+        "yardsPerPass": 7.4,
+        "interceptionsThrown": 1,
+        "rushYards": 149,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.3,
+        "penalties": 3,
+        "penaltyYards": 25,
+        "possession": "36:17",
+        "fumblesLost": 0,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 18,
+        "thirdDownAttempts": 11,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 472,
+        "passYards": 226,
+        "passCompletions": 12,
+        "passAttempts": 21,
+        "yardsPerPass": 10.8,
+        "interceptionsThrown": 0,
+        "rushYards": 246,
+        "rushAttempts": 39,
+        "yardsPerRush": 6.3,
+        "penalties": 4,
+        "penaltyYards": 35,
+        "possession": "23:43",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"],
+        "thirdDownAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "thirdDownConversions": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "fourthDownAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "fourthDownConversions": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "totalYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"],
+        "passCompletions": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "passAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "yardsPerPass": [
+          "https://archives.nd.edu/Football/Football-1994s.pdf#page=53",
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "interceptionsThrown": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"],
+        "rushAttempts": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1994s.pdf#page=53",
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "penalties": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"],
+        "penaltyYards": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"],
+        "possession": [
+          "https://static.cubuffs.com/custompages/football/2016_Info_Guide/482-502_bowl_history.pdf#page=11"
+        ],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1994s.pdf#page=53"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2025/03/1994-NDFB-Colorado-Fiesta-Bowl-Full-Book.pdf#page=1"
+      ]
+    }
   }
 ]

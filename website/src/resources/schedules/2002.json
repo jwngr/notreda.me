@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Aug 31, 2002 23:00:00 GMT-0400",
+    "date": "Sat Aug 31, 2002 20:08:00 GMT-0400",
     "location": {
       "city": "East Rutherford",
       "state": "NJ",
@@ -20,12 +20,94 @@
     "records": {
       "home": {"overall": "0-1", "home": "0-1", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "1-0", "home": "0-0", "away": "1-0", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 8,
+        "thirdDownAttempts": 12,
+        "thirdDownConversions": 2,
+        "fourthDownAttempts": 3,
+        "fourthDownConversions": 0,
+        "totalYards": 133,
+        "passYards": 117,
+        "passCompletions": 12,
+        "passAttempts": 32,
+        "yardsPerPass": 3.7,
+        "interceptionsThrown": 3,
+        "rushYards": 16,
+        "rushAttempts": 21,
+        "yardsPerRush": 0.8,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "possession": "18:56",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 356,
+        "passYards": 226,
+        "passCompletions": 17,
+        "passAttempts": 27,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 0,
+        "rushYards": 130,
+        "rushAttempts": 45,
+        "yardsPerRush": 2.9,
+        "penalties": 11,
+        "penaltyYards": 80,
+        "possession": "41:04",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "thirdDownAttempts": [
+          "https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"
+        ],
+        "thirdDownConversions": [
+          "https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"
+        ],
+        "fourthDownAttempts": [
+          "https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"
+        ],
+        "fourthDownConversions": [
+          "https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"
+        ],
+        "totalYards": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "passYards": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "passCompletions": [
+          "https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"
+        ],
+        "passAttempts": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "yardsPerPass": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "interceptionsThrown": [
+          "https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"
+        ],
+        "rushYards": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "rushAttempts": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "yardsPerRush": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "penalties": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "penaltyYards": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "possession": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "fumblesLost": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"],
+        "fumbles": ["https://umterps.com/documents/download/2013/6/26/113002Wake.pdf#page=27"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Maryland-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 07, 2002 15:00:00 GMT-0400",
+    "date": "Sat Sep 07, 2002 12:08:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 17, "home": 24},
     "espnGameId": 222500087,
@@ -37,12 +119,121 @@
     "records": {
       "home": {"overall": "2-0", "home": "1-0", "away": "1-0", "neutral": "0-0"},
       "away": {"overall": "1-1", "home": "1-0", "away": "0-1", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 11,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 203,
+        "passYards": 50,
+        "passCompletions": 7,
+        "passAttempts": 22,
+        "yardsPerPass": 2.3,
+        "interceptionsThrown": 0,
+        "rushYards": 153,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.4,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "possession": "31:43",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 1,
+        "totalYards": 318,
+        "passYards": 171,
+        "passCompletions": 14,
+        "passAttempts": 30,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 1,
+        "rushYards": 147,
+        "rushAttempts": 38,
+        "yardsPerRush": 3.9,
+        "penalties": 1,
+        "penaltyYards": 4,
+        "possession": "28:17",
+        "fumblesLost": 3,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Purdue-Final-Stats.pdf#page=1",
+        "https://fightingirish.com/news/2002/01/14/football-kickoff-times-announced"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 14, 2002 16:30:00 GMT-0400",
+    "date": "Sat Sep 14, 2002 13:36:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 23, "home": 25},
     "espnGameId": 222570087,
@@ -158,13 +349,17 @@
         "penaltyYards": [
           "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=2"
         ]
-      }
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Michigan-Final-Stats.pdf#page=1",
+        "https://fightingirish.com/news/2002/01/14/football-kickoff-times-announced"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 21, 2002 18:30:00 GMT-0400",
+    "date": "Sat Sep 21, 2002 15:30:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -182,12 +377,120 @@
     "records": {
       "home": {"overall": "2-2", "home": "2-2", "away": "0-0", "neutral": "0-0"},
       "away": {"overall": "4-0", "home": "2-0", "away": "2-0", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 334,
+        "passYards": 281,
+        "passCompletions": 19,
+        "passAttempts": 34,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 2,
+        "rushYards": 53,
+        "rushAttempts": 34,
+        "yardsPerRush": 1.6,
+        "penalties": 9,
+        "penaltyYards": 86,
+        "possession": "29:58",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 325,
+        "passYards": 198,
+        "passCompletions": 9,
+        "passAttempts": 24,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 1,
+        "rushYards": 127,
+        "rushAttempts": 39,
+        "yardsPerRush": 3.3,
+        "penalties": 6,
+        "penaltyYards": 45,
+        "possession": "30:02",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Michigan-State-FInal-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 05, 2002 16:30:00 GMT-0400",
+    "date": "Sat Oct 05, 2002 13:36:00 GMT-0500",
     "opponentId": "STAN",
     "score": {"away": 7, "home": 31},
     "espnGameId": 222780087,
@@ -199,12 +502,121 @@
     "records": {
       "home": {"overall": "5-0", "home": "3-0", "away": "2-0", "neutral": "0-0"},
       "away": {"overall": "1-3", "home": "1-0", "away": "0-3", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 378,
+        "passYards": 129,
+        "passCompletions": 14,
+        "passAttempts": 27,
+        "yardsPerPass": 4.8,
+        "interceptionsThrown": 1,
+        "rushYards": 249,
+        "rushAttempts": 43,
+        "yardsPerRush": 5.8,
+        "penalties": 10,
+        "penaltyYards": 109,
+        "possession": "30:32",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 262,
+        "passYards": 201,
+        "passCompletions": 21,
+        "passAttempts": 43,
+        "yardsPerPass": 4.7,
+        "interceptionsThrown": 3,
+        "rushYards": 61,
+        "rushAttempts": 30,
+        "yardsPerRush": 2,
+        "penalties": 9,
+        "penaltyYards": 72,
+        "possession": "29:28",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Stanford-Final-Stats.pdf#page=1",
+        "https://fightingirish.com/news/2002/01/14/football-kickoff-times-announced"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 12, 2002 16:30:00 GMT-0400",
+    "date": "Sat Oct 12, 2002 13:37:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 6, "home": 14},
     "espnGameId": 222850087,
@@ -216,13 +628,122 @@
     "records": {
       "home": {"overall": "6-0", "home": "4-0", "away": "2-0", "neutral": "0-0"},
       "away": {"overall": "5-2", "home": "3-1", "away": "2-1", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 10,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 185,
+        "passYards": 145,
+        "passCompletions": 16,
+        "passAttempts": 26,
+        "yardsPerPass": 5.6,
+        "interceptionsThrown": 2,
+        "rushYards": 40,
+        "rushAttempts": 32,
+        "yardsPerRush": 1.3,
+        "penalties": 3,
+        "penaltyYards": 25,
+        "possession": "27:34",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 402,
+        "passYards": 313,
+        "passCompletions": 19,
+        "passAttempts": 44,
+        "yardsPerPass": 7.1,
+        "interceptionsThrown": 1,
+        "rushYards": 89,
+        "rushAttempts": 39,
+        "yardsPerRush": 2.3,
+        "penalties": 8,
+        "penaltyYards": 59,
+        "possession": "32:26",
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Pittsburgh-Final-Stats.pdf#page=1",
+        "https://fightingirish.com/news/2002/01/14/football-kickoff-times-announced"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
     "isCollegeGameDay": true,
-    "date": "Sun Oct 20, 2002 01:00:00 GMT-0400",
+    "date": "Sat Oct 19, 2002 20:11:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -240,13 +761,122 @@
     "records": {
       "home": {"overall": "6-1", "home": "4-1", "away": "2-0", "neutral": "0-0"},
       "away": {"overall": "7-0", "home": "4-0", "away": "3-0", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 10,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 161,
+        "passYards": 57,
+        "passCompletions": 6,
+        "passAttempts": 14,
+        "yardsPerPass": 4.1,
+        "interceptionsThrown": 1,
+        "rushYards": 104,
+        "rushAttempts": 38,
+        "yardsPerRush": 2.7,
+        "penalties": 4,
+        "penaltyYards": 41,
+        "possession": "24:27",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 447,
+        "passYards": 112,
+        "passCompletions": 8,
+        "passAttempts": 15,
+        "yardsPerPass": 7.5,
+        "interceptionsThrown": 0,
+        "rushYards": 335,
+        "rushAttempts": 56,
+        "yardsPerRush": 6,
+        "penalties": 3,
+        "penaltyYards": 20,
+        "possession": "35:33",
+        "fumblesLost": 3,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Air-Force-Final-Stats.pdf#page=1",
+        "https://goairforcefalcons.com/news/2002/10/7/Air_Force_Notre_Dame_Game_to_be_Nationally_Televised_by_ESPN_at_8_p_m_Mtn"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
     "isCollegeGameDay": true,
-    "date": "Sat Oct 26, 2002 15:00:00 GMT-0400",
+    "date": "Sat Oct 26, 2002 12:07:00 GMT-0400",
     "location": {
       "city": "Tallahassee",
       "state": "FL",
@@ -264,12 +894,120 @@
     "records": {
       "home": {"overall": "5-3", "home": "3-1", "away": "2-2", "neutral": "0-0"},
       "away": {"overall": "8-0", "home": "4-0", "away": "4-0", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 17,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 1,
+        "totalYards": 418,
+        "passYards": 325,
+        "passCompletions": 21,
+        "passAttempts": 43,
+        "yardsPerPass": 7.6,
+        "interceptionsThrown": 2,
+        "rushYards": 93,
+        "rushAttempts": 32,
+        "yardsPerRush": 2.9,
+        "penalties": 11,
+        "penaltyYards": 98,
+        "possession": "30:53",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 301,
+        "passYards": 185,
+        "passCompletions": 13,
+        "passAttempts": 21,
+        "yardsPerPass": 8.8,
+        "interceptionsThrown": 0,
+        "rushYards": 116,
+        "rushAttempts": 32,
+        "yardsPerRush": 3.6,
+        "penalties": 4,
+        "penaltyYards": 40,
+        "possession": "29:07",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Florida-State-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Nov 02, 2002 17:30:00 GMT-0500",
+    "date": "Sat Nov 02, 2002 14:37:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 14, "home": 7},
     "espnGameId": 223060087,
@@ -281,12 +1019,120 @@
     "records": {
       "home": {"overall": "8-1", "home": "4-1", "away": "4-0", "neutral": "0-0"},
       "away": {"overall": "5-3", "home": "4-1", "away": "1-2", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "thirdDownAttempts": 18,
+        "thirdDownConversions": 8,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 1,
+        "totalYards": 357,
+        "passYards": 235,
+        "passCompletions": 20,
+        "passAttempts": 40,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 2,
+        "rushYards": 122,
+        "rushAttempts": 44,
+        "yardsPerRush": 2.8,
+        "penalties": 7,
+        "penaltyYards": 58,
+        "possession": "33:58",
+        "fumblesLost": 3,
+        "fumbles": 7
+      },
+      "away": {
+        "firstDowns": 9,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 184,
+        "passYards": 77,
+        "passCompletions": 9,
+        "passAttempts": 20,
+        "yardsPerPass": 3.9,
+        "interceptionsThrown": 1,
+        "rushYards": 107,
+        "rushAttempts": 33,
+        "yardsPerRush": 3.2,
+        "penalties": 6,
+        "penaltyYards": 61,
+        "possession": "26:02",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Boston-College-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 09, 2002 15:00:00 GMT-0500",
+    "date": "Sat Nov 09, 2002 12:10:00 GMT-0500",
     "location": {
       "city": "Baltimore",
       "state": "MD",
@@ -304,12 +1150,120 @@
     "records": {
       "home": {"overall": "1-8", "home": "0-5", "away": "1-3", "neutral": "0-0"},
       "away": {"overall": "9-1", "home": "4-1", "away": "5-0", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 3,
+        "fourthDownAttempts": 4,
+        "fourthDownConversions": 2,
+        "totalYards": 268,
+        "passYards": 52,
+        "passCompletions": 6,
+        "passAttempts": 15,
+        "yardsPerPass": 3.5,
+        "interceptionsThrown": 2,
+        "rushYards": 216,
+        "rushAttempts": 56,
+        "yardsPerRush": 3.9,
+        "penalties": 2,
+        "penaltyYards": 25,
+        "possession": "32:49",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 13,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 2,
+        "totalYards": 340,
+        "passYards": 272,
+        "passCompletions": 13,
+        "passAttempts": 21,
+        "yardsPerPass": 13,
+        "interceptionsThrown": 0,
+        "rushYards": 68,
+        "rushAttempts": 41,
+        "yardsPerRush": 1.7,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "possession": "27:11",
+        "fumblesLost": 3,
+        "fumbles": 4
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-vs.-Navy-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 23, 2002 16:00:00 GMT-0500",
+    "date": "Sat Nov 23, 2002 13:06:00 GMT-0500",
     "opponentId": "RUTG",
     "score": {"away": 0, "home": 42},
     "espnGameId": 223270087,
@@ -321,12 +1275,120 @@
     "records": {
       "home": {"overall": "10-1", "home": "5-1", "away": "5-0", "neutral": "0-0"},
       "away": {"overall": "1-10", "home": "1-5", "away": "0-5", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 20,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 6,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 478,
+        "passYards": 288,
+        "passCompletions": 14,
+        "passAttempts": 28,
+        "yardsPerPass": 10.3,
+        "interceptionsThrown": 0,
+        "rushYards": 190,
+        "rushAttempts": 41,
+        "yardsPerRush": 4.6,
+        "penalties": 8,
+        "penaltyYards": 72,
+        "possession": "27:42",
+        "fumblesLost": 2,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 15,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 2,
+        "fourthDownConversions": 0,
+        "totalYards": 172,
+        "passYards": 158,
+        "passCompletions": 20,
+        "passAttempts": 48,
+        "yardsPerPass": 3.3,
+        "interceptionsThrown": 2,
+        "rushYards": 14,
+        "rushAttempts": 28,
+        "yardsPerRush": 0.5,
+        "penalties": 12,
+        "penaltyYards": 64,
+        "possession": "32:18",
+        "fumblesLost": 1,
+        "fumbles": 4
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-Rutgers-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 30, 2002 23:00:00 GMT-0500",
+    "date": "Sat Nov 30, 2002 17:10:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -344,6 +1406,114 @@
     "records": {
       "home": {"overall": "10-2", "home": "6-0", "away": "4-2", "neutral": "0-0"},
       "away": {"overall": "10-2", "home": "5-1", "away": "5-1", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 31,
+        "thirdDownAttempts": 14,
+        "thirdDownConversions": 5,
+        "fourthDownAttempts": 0,
+        "fourthDownConversions": 0,
+        "totalYards": 610,
+        "passYards": 425,
+        "passCompletions": 32,
+        "passAttempts": 46,
+        "yardsPerPass": 9.2,
+        "interceptionsThrown": 2,
+        "rushYards": 185,
+        "rushAttempts": 38,
+        "yardsPerRush": 4.9,
+        "penalties": 9,
+        "penaltyYards": 51,
+        "possession": "38:05",
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 4,
+        "thirdDownAttempts": 13,
+        "thirdDownConversions": 0,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 109,
+        "passYards": 70,
+        "passCompletions": 10,
+        "passAttempts": 29,
+        "yardsPerPass": 2.4,
+        "interceptionsThrown": 3,
+        "rushYards": 39,
+        "rushAttempts": 22,
+        "yardsPerRush": 1.8,
+        "penalties": 5,
+        "penaltyYards": 50,
+        "possession": "21:55",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-at-Southern-Cal-Final-Stats.pdf#page=1"
+      ]
     }
   },
   {
@@ -351,7 +1521,7 @@
     "isHomeGame": true,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Wed Jan 01, 2003 15:30:00 GMT-0500",
+    "date": "Wed Jan 01, 2003 12:40:00 GMT-0500",
     "location": {
       "city": "Jacksonville",
       "state": "FL",
@@ -370,6 +1540,114 @@
     "records": {
       "home": {"overall": "10-3", "home": "5-2", "away": "5-1", "neutral": "0-0"},
       "away": {"overall": "11-3", "home": "6-1", "away": "5-2", "neutral": "0-0"}
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 23,
+        "thirdDownAttempts": 19,
+        "thirdDownConversions": 4,
+        "fourthDownAttempts": 7,
+        "fourthDownConversions": 4,
+        "totalYards": 286,
+        "passYards": 200,
+        "passCompletions": 23,
+        "passAttempts": 44,
+        "yardsPerPass": 4.5,
+        "interceptionsThrown": 3,
+        "rushYards": 86,
+        "rushAttempts": 38,
+        "yardsPerRush": 2.3,
+        "penalties": 9,
+        "penaltyYards": 90,
+        "possession": "33:03",
+        "fumblesLost": 0,
+        "fumbles": 0
+      },
+      "away": {
+        "firstDowns": 21,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 7,
+        "fourthDownAttempts": 1,
+        "fourthDownConversions": 0,
+        "totalYards": 317,
+        "passYards": 255,
+        "passCompletions": 25,
+        "passAttempts": 41,
+        "yardsPerPass": 6.2,
+        "interceptionsThrown": 0,
+        "rushYards": 62,
+        "rushAttempts": 26,
+        "yardsPerRush": 2.4,
+        "penalties": 10,
+        "penaltyYards": 87,
+        "possession": "26:57",
+        "fumblesLost": 0,
+        "fumbles": 1
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "thirdDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "fourthDownConversions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "totalYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "fumblesLost": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2002/08/2002-NDFB-NC-State-Gator-Bowl-Final-Stats.pdf#page=1"
+      ]
     }
   }
 ]

@@ -8,7 +8,11 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 14}},
-    "weather": {"icon": "clear-night", "temperature": 34}
+    "weather": {"icon": "clear-night", "temperature": 34},
+    "stats": {"home": {"rushYards": 214}, "away": {"rushYards": 93}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=10"]}
+    }
   },
   {
     "result": "W",
@@ -25,7 +29,26 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 68}
+    "weather": {"icon": "clear-night", "temperature": 68},
+    "stats": {
+      "home": {"fumblesLost": 4, "fumbles": 4},
+      "away": {
+        "totalYards": 402,
+        "passYards": 118,
+        "rushYards": 284,
+        "fumblesLost": 5,
+        "fumbles": 5
+      }
+    },
+    "sources": {
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=11"]
+      }
+    }
   },
   {
     "result": "L",
@@ -33,10 +56,11 @@
     "date": "10/13/1951",
     "opponentId": "SMU",
     "score": {"away": 27, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [13, 7, 7, 0], "home": [6, 7, 0, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 43}
+    "weather": {"icon": "clear-night", "temperature": 43},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=12"]}
   },
   {
     "result": "W",
@@ -52,7 +76,14 @@
     "score": {"away": 33, "home": 0},
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
-    "weather": {"icon": "clear-night", "temperature": 41}
+    "weather": {"icon": "clear-night", "temperature": 41},
+    "stats": {"home": {"interceptionsThrown": 4, "fumblesLost": 3}, "away": {}},
+    "sources": {
+      "stats": {
+        "interceptionsThrown": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=13"],
+        "fumblesLost": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=13"]
+      }
+    }
   },
   {
     "result": "W",
@@ -71,10 +102,15 @@
     "date": "11/03/1951",
     "opponentId": "NAVY",
     "score": {"away": 0, "home": 19},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 13, 0, 6]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 13}},
-    "weather": {"icon": "rain", "temperature": 40}
+    "weather": {"icon": "rain", "temperature": 40},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=15"],
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=15"]}
+    },
+    "stats": {"home": {"totalYards": 177}, "away": {"totalYards": 128}}
   },
   {
     "result": "L",
@@ -88,10 +124,32 @@
     },
     "opponentId": "MSU",
     "score": {"away": 0, "home": 35},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [14, 7, 7, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 11}, "home": {"ap": 5}},
-    "weather": {"icon": "clear-night", "temperature": 30}
+    "weather": {"icon": "clear-night", "temperature": 30},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=16"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=16"],
+        "passYards": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=16"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=16"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=16"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=16"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=16"]
+      }
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 21,
+        "passYards": 112,
+        "passCompletions": 11,
+        "passAttempts": 19,
+        "yardsPerPass": 5.9,
+        "rushYards": 353
+      },
+      "away": {}
+    }
   },
   {
     "result": "W",
@@ -131,9 +189,10 @@
     },
     "opponentId": "USC",
     "score": {"away": 19, "home": 12},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 6, 7], "home": [0, 6, 6, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 20}},
-    "weather": {"icon": "fog", "temperature": 53}
+    "weather": {"icon": "fog", "temperature": 53},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1951s.pdf#page=19"]}
   }
 ]

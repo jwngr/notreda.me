@@ -29,8 +29,11 @@
     },
     "opponentId": "YALE",
     "score": {"away": 0, "home": 28},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 14, 7]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0048/VOL_0048_ISSUE_0006.pdf#page=14"]
+    }
   },
   {
     "result": "W",
@@ -38,8 +41,11 @@
     "date": "10/24/1914",
     "opponentId": "SD",
     "score": {"away": 0, "home": 33},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 0, 14, 19]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0048/VOL_0048_ISSUE_0007.pdf#page=14"]
+    }
   },
   {
     "result": "W",
@@ -47,8 +53,11 @@
     "date": "10/31/1914",
     "opponentId": "HASK",
     "score": {"away": 7, "home": 21},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 0, 7, 0], "home": [0, 7, 14, 0]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0048/VOL_0048_ISSUE_0008.pdf#page=13"]
+    }
   },
   {
     "result": "L",
@@ -76,8 +85,11 @@
     "date": "11/14/1914",
     "opponentId": "CARL",
     "score": {"away": 6, "home": 48},
-    "linescore": {"away": [], "home": []},
-    "headCoach": "Jesse Harper"
+    "linescore": {"away": [0, 6, 0, 0], "home": [3, 14, 7, 24]},
+    "headCoach": "Jesse Harper",
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Scholastic/VOL_0048/VOL_0048_ISSUE_0010.pdf#page=14"]
+    }
   },
   {
     "result": "W",

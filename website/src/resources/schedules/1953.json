@@ -28,9 +28,14 @@
     },
     "opponentId": "PUR",
     "score": {"away": 37, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 13, 14, 0], "home": [0, 7, 0, 0]},
     "headCoach": "Frank Leahy",
-    "rankings": {"away": {"ap": 1}}
+    "rankings": {"away": {"ap": 1}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=15"],
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=15"]}
+    },
+    "stats": {"home": {}, "away": {"rushYards": 302}}
   },
   {
     "result": "W",
@@ -49,10 +54,11 @@
     "date": "10/24/1953",
     "opponentId": "GT",
     "score": {"away": 14, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 7], "home": [7, 0, 14, 6]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 4}},
-    "weather": {"icon": "rain", "temperature": 49}
+    "weather": {"icon": "rain", "temperature": 49},
+    "sources": {"linescore": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=17"]}
   },
   {
     "result": "W",
@@ -60,10 +66,30 @@
     "date": "10/31/1953",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 38},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [0, 26, 6, 6]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 20}},
-    "weather": {"icon": "clear-night", "temperature": 44}
+    "weather": {"icon": "clear-night", "temperature": 44},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "passCompletions": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=20"]
+      }
+    },
+    "stats": {
+      "home": {
+        "passYards": 81,
+        "passCompletions": 2,
+        "passAttempts": 8,
+        "yardsPerPass": 10.1,
+        "rushYards": 316
+      },
+      "away": {"passYards": 143, "rushYards": 35}
+    }
   },
   {
     "result": "W",
@@ -77,10 +103,16 @@
     },
     "opponentId": "PENN",
     "score": {"away": 28, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 7, 7, 0], "home": [7, 0, 13, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 1}},
-    "weather": {"icon": "snow", "temperature": 31}
+    "weather": {"icon": "snow", "temperature": 31},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/Football/Football-1953s.pdf#page=21",
+        "https://www.letsgoquakers.com/Overview2.html"
+      ]
+    }
   },
   {
     "result": "W",
@@ -105,10 +137,15 @@
     "date": "11/21/1953",
     "opponentId": "IOWA",
     "score": {"away": 14, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 7], "home": [0, 7, 0, 7]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 1}, "away": {"ap": 20}},
-    "weather": {"icon": "clear-night", "temperature": 39}
+    "weather": {"icon": "clear-night", "temperature": 39},
+    "sources": {
+      "linescore": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1953-11-22/ed-1/seq-10.pdf#page=1"
+      ]
+    }
   },
   {
     "result": "W",
@@ -125,7 +162,19 @@
     "linescore": {"away": [], "home": []},
     "headCoach": "Frank Leahy",
     "rankings": {"away": {"ap": 2}, "home": {"ap": 20}},
-    "weather": {"icon": "clear-night", "temperature": 55}
+    "weather": {"icon": "clear-night", "temperature": 55},
+    "stats": {
+      "home": {},
+      "away": {"passYards": 41, "passAttempts": 7, "yardsPerPass": 5.9, "rushYards": 336}
+    },
+    "sources": {
+      "stats": {
+        "passYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"],
+        "passAttempts": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"],
+        "yardsPerPass": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"],
+        "rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=24"]
+      }
+    }
   },
   {
     "result": "W",
@@ -133,9 +182,14 @@
     "date": "12/05/1953",
     "opponentId": "SMU",
     "score": {"away": 14, "home": 40},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 7], "home": [7, 13, 20, 0]},
     "headCoach": "Frank Leahy",
     "rankings": {"home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 31}
+    "weather": {"icon": "clear-night", "temperature": 31},
+    "stats": {"home": {"rushYards": 302}, "away": {}},
+    "sources": {
+      "stats": {"rushYards": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=25"]},
+      "linescore": ["https://archives.nd.edu/Football/Football-1953s.pdf#page=25"]
+    }
   }
 ]

@@ -2,7 +2,7 @@
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 12, 1987 18:30:00 GMT-0400",
+    "date": "Sat Sep 12, 1987 15:30:00 GMT-0400",
     "location": {
       "city": "Ann Arbor",
       "state": "MI",
@@ -11,28 +11,174 @@
     },
     "opponentId": "MICH",
     "score": {"away": 26, "home": 7},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 0, 7, 9], "home": [0, 0, 7, 0]},
     "coverage": ["ABC"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 16}, "home": {"ap": 9}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 70}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 70},
+    "sources": {
+      "linescore": ["https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"],
+      "stats": {
+        "firstDowns": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "thirdDownAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "thirdDownConversions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "totalYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "passYards": ["https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"],
+        "passCompletions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "passAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "yardsPerPass": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "interceptionsThrown": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "rushYards": ["https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"],
+        "rushAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "yardsPerRush": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "penalties": ["https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"],
+        "penaltyYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "possession": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "fumblesLost": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"
+        ],
+        "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1987/1987nd.pdf#page=10"]
+      },
+      "date": ["https://archives.nd.edu/observer/1987-09-11_v21_014.pdf#page=9"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "thirdDownAttempts": 9,
+        "thirdDownConversions": 3,
+        "totalYards": 315,
+        "passYards": 126,
+        "passCompletions": 8,
+        "passAttempts": 23,
+        "yardsPerPass": 5.5,
+        "interceptionsThrown": 4,
+        "rushYards": 189,
+        "rushAttempts": 31,
+        "yardsPerRush": 6.1,
+        "penalties": 3,
+        "penaltyYards": 25,
+        "possession": "20:18",
+        "fumblesLost": 3,
+        "fumbles": 3
+      },
+      "away": {
+        "firstDowns": 19,
+        "thirdDownAttempts": 16,
+        "thirdDownConversions": 7,
+        "totalYards": 336,
+        "passYards": 137,
+        "passCompletions": 11,
+        "passAttempts": 15,
+        "yardsPerPass": 9.1,
+        "interceptionsThrown": 1,
+        "rushYards": 199,
+        "rushAttempts": 59,
+        "yardsPerRush": 3.4,
+        "penalties": 8,
+        "penaltyYards": 56,
+        "possession": "39:42",
+        "fumblesLost": 0,
+        "fumbles": 0
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 19, 1987 22:45:00 GMT-0400",
+    "date": "Sat Sep 19, 1987 18:45:00 GMT-0500",
     "opponentId": "MSU",
     "score": {"away": 8, "home": 31},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 8], "home": [19, 5, 7, 0]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 9}, "away": {"ap": 17}},
-    "weather": {"icon": "cloudy", "temperature": 63}
+    "weather": {"icon": "cloudy", "temperature": 63},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/observer/1987-09-21_v21_020.pdf#page=11"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162",
+        "https://archives.nd.edu/observer/1987-09-18_v21_019.pdf#page=1"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 15,
+        "totalYards": 252,
+        "passYards": 112,
+        "passCompletions": 10,
+        "passAttempts": 19,
+        "yardsPerPass": 5.9,
+        "interceptionsThrown": 0,
+        "rushYards": 140,
+        "rushAttempts": 50,
+        "yardsPerRush": 2.8,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 229,
+        "passYards": 208,
+        "passCompletions": 10,
+        "passAttempts": 18,
+        "yardsPerPass": 11.6,
+        "interceptionsThrown": 2,
+        "rushYards": 21,
+        "rushAttempts": 36,
+        "yardsPerRush": 0.6,
+        "penalties": 4,
+        "penaltyYards": 24,
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Sep 26, 1987 15:00:00 GMT-0400",
+    "date": "Sat Sep 26, 1987 11:30:00 GMT-0500",
     "location": {
       "city": "West Lafayette",
       "state": "IN",
@@ -41,15 +187,76 @@
     },
     "opponentId": "PUR",
     "score": {"away": 44, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 7, 14, 13], "home": [0, 17, 3, 0]},
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 8}},
-    "weather": {"temperature": 81, "icon": "unknown"}
+    "weather": {"temperature": 81, "icon": "unknown"},
+    "sources": {
+      "linescore": [
+        "https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11",
+        "https://archives.nd.edu/Football/Football-1987s.pdf#page=15"
+      ],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/observer/1987-09-28_v21_025.pdf#page=11"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v21/1987-09-25_v21_024.pdf#page=3",
+        "https://crkennedyfootball.com/PDF/1987-09-25-CRWash.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 263,
+        "passYards": 176,
+        "passCompletions": 17,
+        "passAttempts": 36,
+        "yardsPerPass": 4.9,
+        "interceptionsThrown": 2,
+        "rushYards": 87,
+        "rushAttempts": 25,
+        "yardsPerRush": 3.5,
+        "penalties": 3,
+        "penaltyYards": 27,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 25,
+        "totalYards": 476,
+        "passYards": 208,
+        "passCompletions": 7,
+        "passAttempts": 14,
+        "yardsPerPass": 14.9,
+        "interceptionsThrown": 1,
+        "rushYards": 268,
+        "rushAttempts": 67,
+        "yardsPerRush": 4,
+        "penalties": 8,
+        "penaltyYards": 80,
+        "fumblesLost": 2,
+        "fumbles": 5
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Oct 10, 1987 22:00:00 GMT-0400",
+    "date": "Sat Oct 10, 1987 19:15:00 GMT-0400",
     "location": {
       "city": "Pittsburgh",
       "state": "PA",
@@ -58,16 +265,73 @@
     },
     "opponentId": "PITT",
     "score": {"away": 22, "home": 30},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 7, 15], "home": [14, 13, 0, 3]},
     "coverage": ["ESPN"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 4}},
-    "weather": {"icon": "rain", "temperature": 49}
+    "weather": {"icon": "rain", "temperature": 49},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "passYards": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "penalties": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"],
+        "fumbles": ["https://archives.nd.edu/observer/1987-10-12_v21_035.pdf#page=13"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1987-10-09_v21_034.pdf#page=9",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 19,
+        "totalYards": 313,
+        "passYards": 109,
+        "passCompletions": 8,
+        "passAttempts": 13,
+        "yardsPerPass": 8.4,
+        "interceptionsThrown": 0,
+        "rushYards": 204,
+        "rushAttempts": 60,
+        "yardsPerRush": 3.4,
+        "penalties": 7,
+        "penaltyYards": 53,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 15,
+        "totalYards": 296,
+        "passYards": 193,
+        "passCompletions": 9,
+        "passAttempts": 25,
+        "yardsPerPass": 7.7,
+        "interceptionsThrown": 1,
+        "rushYards": 103,
+        "rushAttempts": 38,
+        "yardsPerRush": 2.7,
+        "penalties": 6,
+        "penaltyYards": 59,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 17, 1987 18:30:00 GMT-0400",
+    "date": "Sat Oct 17, 1987 13:30:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -76,61 +340,299 @@
     },
     "opponentId": "AF",
     "score": {"away": 35, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [14, 0, 14, 7], "home": [0, 7, 0, 7]},
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 11}},
-    "weather": {"icon": "clear-day", "temperature": 69}
+    "weather": {"icon": "clear-day", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=23"],
+      "stats": {
+        "rushYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=23"],
+        "rushAttempts": ["https://www.latimes.com/archives/la-xpm-1987-10-18-sp-15075-story.html"],
+        "yardsPerRush": [
+          "https://archives.nd.edu/Football/Football-1987s.pdf#page=23",
+          "https://www.latimes.com/archives/la-xpm-1987-10-18-sp-15075-story.html"
+        ]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
+    },
+    "stats": {
+      "home": {"rushYards": 269},
+      "away": {"rushYards": 354, "rushAttempts": 69, "yardsPerRush": 5.1}
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 24, 1987 17:30:00 GMT-0400",
+    "date": "Sat Oct 24, 1987 12:45:00 GMT-0500",
     "opponentId": "USC",
     "score": {"away": 15, "home": 26},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 8], "home": [3, 17, 6, 0]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 10}},
-    "weather": {"icon": "cloudy", "temperature": 44}
+    "weather": {"icon": "cloudy", "temperature": 44},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "passYards": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "penalties": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"],
+        "fumbles": ["https://archives.nd.edu/observer/1987-10-27_v21_039.pdf#page=15"]
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/1987-10-15_v21_038.pdf#page=14",
+        "https://crkennedyfootball.com/PDF/1987-10-23-CRJeff.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 28,
+        "totalYards": 439,
+        "passYards": 88,
+        "passCompletions": 7,
+        "passAttempts": 12,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 1,
+        "rushYards": 351,
+        "rushAttempts": 68,
+        "yardsPerRush": 5.2,
+        "penalties": 3,
+        "penaltyYards": 20,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 22,
+        "totalYards": 366,
+        "passYards": 275,
+        "passCompletions": 23,
+        "passAttempts": 45,
+        "yardsPerPass": 6.1,
+        "interceptionsThrown": 1,
+        "rushYards": 91,
+        "rushAttempts": 30,
+        "yardsPerRush": 3,
+        "penalties": 4,
+        "penaltyYards": 30,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 31, 1987 15:00:00 GMT-0500",
+    "date": "Sat Oct 31, 1987 12:00:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 13, "home": 56},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 6, 0, 7], "home": [14, 21, 14, 7]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 9}},
-    "weather": {"icon": "cloudy", "temperature": 60}
+    "weather": {"icon": "cloudy", "temperature": 60},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "passYards": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "penalties": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-11-02_v21_043.pdf#page=14"]
+      },
+      "date": ["https://archives.nd.edu/observer/v21/1987-10-30_v21_042.pdf#page=9"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 32,
+        "totalYards": 630,
+        "passYards": 224,
+        "passCompletions": 9,
+        "passAttempts": 13,
+        "yardsPerPass": 17.2,
+        "interceptionsThrown": 1,
+        "rushYards": 406,
+        "rushAttempts": 65,
+        "yardsPerRush": 6.2,
+        "penalties": 7,
+        "penaltyYards": 76,
+        "fumblesLost": 0
+      },
+      "away": {
+        "firstDowns": 16,
+        "totalYards": 233,
+        "passYards": 103,
+        "passCompletions": 7,
+        "passAttempts": 18,
+        "yardsPerPass": 5.7,
+        "interceptionsThrown": 1,
+        "rushYards": 130,
+        "rushAttempts": 49,
+        "yardsPerRush": 2.7,
+        "penalties": 2,
+        "penaltyYards": 20,
+        "fumblesLost": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 07, 1987 15:00:00 GMT-0500",
+    "date": "Sat Nov 07, 1987 12:00:00 GMT-0500",
     "opponentId": "BC",
     "score": {"away": 25, "home": 32},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 10, 8, 0], "home": [6, 0, 12, 14]},
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 9}},
-    "weather": {"icon": "cloudy", "temperature": 53}
+    "weather": {"icon": "cloudy", "temperature": 53},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "passYards": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "penalties": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"],
+        "fumbles": ["https://archives.nd.edu/observer/1987-11-09_v21_048.pdf#page=13"]
+      },
+      "date": ["https://archives.nd.edu/observer/1987-11-06_v21_047.pdf#page=1"]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 26,
+        "totalYards": 454,
+        "passYards": 150,
+        "passCompletions": 10,
+        "passAttempts": 18,
+        "yardsPerPass": 8.3,
+        "interceptionsThrown": 2,
+        "rushYards": 304,
+        "rushAttempts": 66,
+        "yardsPerRush": 4.6,
+        "penalties": 5,
+        "penaltyYards": 36,
+        "fumblesLost": 1,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 17,
+        "totalYards": 297,
+        "passYards": 203,
+        "passCompletions": 15,
+        "passAttempts": 25,
+        "yardsPerPass": 8.1,
+        "interceptionsThrown": 0,
+        "rushYards": 94,
+        "rushAttempts": 33,
+        "yardsPerRush": 2.8,
+        "penalties": 3,
+        "penaltyYards": 20,
+        "fumblesLost": 2,
+        "fumbles": 4
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 14, 1987 17:30:00 GMT-0500",
+    "date": "Sat Nov 14, 1987 14:45:00 GMT-0500",
     "opponentId": "BAMA",
     "score": {"away": 6, "home": 37},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 3, 0, 0], "home": [3, 17, 3, 14]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 7}, "away": {"ap": 11}},
-    "weather": {"icon": "partly-cloudy-night", "temperature": 55}
+    "weather": {"icon": "partly-cloudy-night", "temperature": 55},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/observer/1987-11-16_v21_053.pdf#page=11"]
+      },
+      "date": [
+        "https://archives.nd.edu/Observer/1987-11-13_v21_052.pdf#page=13",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 17,
+        "totalYards": 465,
+        "passYards": 117,
+        "passCompletions": 5,
+        "passAttempts": 9,
+        "yardsPerPass": 13,
+        "interceptionsThrown": 0,
+        "rushYards": 348,
+        "rushAttempts": 52,
+        "yardsPerRush": 6.7,
+        "penalties": 7,
+        "penaltyYards": 70,
+        "fumblesLost": 2,
+        "fumbles": 2
+      },
+      "away": {
+        "firstDowns": 10,
+        "totalYards": 185,
+        "passYards": 50,
+        "passCompletions": 9,
+        "passAttempts": 29,
+        "yardsPerPass": 1.7,
+        "interceptionsThrown": 1,
+        "rushYards": 135,
+        "rushAttempts": 34,
+        "yardsPerRush": 4,
+        "penalties": 8,
+        "penaltyYards": 70,
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 21, 1987 15:00:00 GMT-0500",
+    "date": "Sat Nov 21, 1987 12:00:00 GMT-0500",
     "location": {
       "city": "University Park",
       "state": "PA",
@@ -139,16 +641,25 @@
     },
     "opponentId": "PSU",
     "score": {"away": 20, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 7, 6], "home": [7, 7, 0, 7]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 7}},
-    "weather": {"temperature": 21, "icon": "unknown"}
+    "weather": {"temperature": 21, "icon": "unknown"},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=43"],
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1987s.pdf#page=41"]},
+      "date": [
+        "https://archives.nd.edu/observer/1987-11-20_v21_057.pdf#page=11",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
+    },
+    "stats": {"home": {"totalYards": 312}, "away": {}}
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 28, 1987 18:30:00 GMT-0500",
+    "date": "Sat Nov 28, 1987 15:30:00 GMT-0500",
     "location": {
       "city": "Miami",
       "state": "FL",
@@ -157,18 +668,75 @@
     },
     "opponentId": "MIAMI",
     "score": {"away": 0, "home": 24},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 10, 7, 7]},
     "coverage": ["CBS"],
     "headCoach": "Lou Holtz",
     "rankings": {"away": {"ap": 10}, "home": {"ap": 2}},
-    "weather": {"icon": "clear-night", "temperature": 77}
+    "weather": {"icon": "clear-night", "temperature": 77},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "totalYards": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "passYards": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "passCompletions": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "passAttempts": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "yardsPerPass": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "interceptionsThrown": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "rushYards": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "penalties": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "penaltyYards": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "fumblesLost": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"],
+        "fumbles": ["https://archives.nd.edu/observer/1987-12-01_v21_059.pdf#page=11"]
+      },
+      "date": [
+        "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/b20091be-b914-4eed-a0f8-882389f66c03/content#page=20",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=162"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 22,
+        "totalYards": 417,
+        "passYards": 213,
+        "passCompletions": 14,
+        "passAttempts": 23,
+        "yardsPerPass": 9.3,
+        "interceptionsThrown": 1,
+        "rushYards": 204,
+        "rushAttempts": 50,
+        "yardsPerRush": 4.1,
+        "penalties": 8,
+        "penaltyYards": 50,
+        "fumblesLost": 3,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 169,
+        "passYards": 87,
+        "passCompletions": 8,
+        "passAttempts": 22,
+        "yardsPerPass": 4,
+        "interceptionsThrown": 1,
+        "rushYards": 82,
+        "rushAttempts": 37,
+        "yardsPerRush": 2.2,
+        "penalties": 6,
+        "penaltyYards": 50,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Fri Jan 01, 1988 16:30:00 GMT-0500",
+    "date": "Fri Jan 01, 1988 12:30:00 GMT-0600",
     "location": {
       "city": "Dallas",
       "state": "TX",
@@ -182,6 +750,89 @@
     "nickname": "Cotton Bowl",
     "headCoach": "Lou Holtz",
     "rankings": {"home": {"ap": 13}, "away": {"ap": 12}},
-    "weather": {"icon": "cloudy", "temperature": 43}
+    "weather": {"icon": "cloudy", "temperature": 43},
+    "stats": {
+      "home": {
+        "firstDowns": 24,
+        "totalYards": 410,
+        "passYards": 116,
+        "passCompletions": 8,
+        "passAttempts": 17,
+        "yardsPerPass": 6.8,
+        "interceptionsThrown": 0,
+        "rushYards": 294,
+        "rushAttempts": 59,
+        "yardsPerRush": 5,
+        "penalties": 6,
+        "penaltyYards": 55,
+        "fumblesLost": 1,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 16,
+        "totalYards": 277,
+        "passYards": 203,
+        "passCompletions": 15,
+        "passAttempts": 28,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 2,
+        "rushYards": 74,
+        "rushAttempts": 36,
+        "yardsPerRush": 2.1,
+        "penalties": 6,
+        "penaltyYards": 64,
+        "fumblesLost": 2,
+        "fumbles": 2
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "totalYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "passYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "passCompletions": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "passAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "yardsPerPass": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "interceptionsThrown": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "rushYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "rushAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "yardsPerRush": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "penalties": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "penaltyYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "fumblesLost": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ],
+        "fumbles": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/fiestabowl.sidearmsports.com/documents/2021/12/27/2022_Notre_Dame_Fiesta_Bowl_Guide.pdf#page=84"
+        ]
+      },
+      "date": [
+        "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/30964fe3-4641-41d2-93f9-ac1bd221ac89/content#page=14"
+      ]
+    }
   }
 ]

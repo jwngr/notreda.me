@@ -2,40 +2,148 @@
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 09, 1978 17:30:00 GMT-0400",
+    "date": "Sat Sep 09, 1978 13:30:00 GMT-0500",
     "opponentId": "MIZ",
     "score": {"away": 3, "home": 0},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 3], "home": [0, 0, 0, 0]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 5}},
-    "weather": {"icon": "clear-day", "temperature": 90}
+    "weather": {"icon": "clear-day", "temperature": 90},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=6"],
+      "stats": {
+        "firstDowns": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"],
+        "rushYards": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"],
+        "totalYards": ["https://archives.nd.edu/observer/1978-09-11_v13_010.pdf#page=12"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/v13/1978-09-08_v13_009.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    },
+    "stats": {
+      "home": {"firstDowns": 18, "passYards": 151, "rushYards": 173, "totalYards": 324},
+      "away": {"firstDowns": 12, "passYards": 110, "rushYards": 151, "totalYards": 261}
+    }
   },
   {
     "result": "L",
     "isHomeGame": true,
-    "date": "Sat Sep 23, 1978 15:50:00 GMT-0400",
+    "date": "Sat Sep 23, 1978 11:50:00 GMT-0500",
     "opponentId": "MICH",
     "score": {"away": 28, "home": 14},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 7, 7, 14], "home": [7, 7, 0, 0]},
     "coverage": ["ABC"],
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 14}, "away": {"ap": 5}},
-    "weather": {"icon": "clear-day", "temperature": 69}
+    "weather": {"icon": "clear-day", "temperature": 69},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=9"],
+      "stats": {
+        "firstDowns": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "passYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13",
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=14"
+        ],
+        "passCompletions": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "passAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "yardsPerPass": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13",
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=14"
+        ],
+        "interceptionsThrown": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "rushYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "rushAttempts": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "yardsPerRush": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "penalties": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "penaltyYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "fumblesLost": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ],
+        "fumbles": ["https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"],
+        "totalYards": [
+          "https://bentley.umich.edu/athdept/football/fbstats/1978/1978ndB.pdf#page=13"
+        ]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1978-09-22_v13_019.pdf#page=3",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 18,
+        "passYards": 192,
+        "passCompletions": 16,
+        "passAttempts": 29,
+        "yardsPerPass": 6.6,
+        "interceptionsThrown": 2,
+        "rushYards": 143,
+        "rushAttempts": 45,
+        "yardsPerRush": 3.2,
+        "penalties": 8,
+        "penaltyYards": 80,
+        "fumblesLost": 3,
+        "fumbles": 5
+      },
+      "away": {
+        "firstDowns": 18,
+        "totalYards": 295,
+        "passYards": 110,
+        "passCompletions": 8,
+        "passAttempts": 20,
+        "yardsPerPass": 5.5,
+        "interceptionsThrown": 0,
+        "rushYards": 185,
+        "rushAttempts": 57,
+        "yardsPerRush": 3.2,
+        "penalties": 3,
+        "penaltyYards": 18,
+        "fumblesLost": 1,
+        "fumbles": 2
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Sep 30, 1978 17:30:00 GMT-0400",
+    "date": "Sat Sep 30, 1978 13:30:00 GMT-0500",
     "opponentId": "PUR",
     "score": {"away": 6, "home": 10},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 3, 0, 0], "home": [0, 0, 10, 0]},
     "headCoach": "Dan Devine",
-    "weather": {"icon": "partly-cloudy-day", "temperature": 67}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 67},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=11"],
+      "date": [
+        "https://archives.nd.edu/observer/v13/1978-09-29_v13_024.pdf#page=20",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 07, 1978 16:30:00 GMT-0400",
+    "date": "Sat Oct 07, 1978 13:30:00 GMT-0400",
     "location": {
       "city": "East Lansing",
       "state": "MI",
@@ -44,25 +152,59 @@
     },
     "opponentId": "MSU",
     "score": {"away": 29, "home": 25},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 15, 0, 7], "home": [3, 3, 7, 12]},
     "headCoach": "Dan Devine",
-    "weather": {"icon": "partly-cloudy-day", "temperature": 51}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 51},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=15"],
+      "stats": {
+        "totalYards": [
+          "https://archives.nd.edu/observer/1978-10-09_v13_030.pdf#page=8",
+          "https://archives.nd.edu/Football/Football-1978s.pdf#page=14"
+        ],
+        "passYards": ["https://archives.nd.edu/observer/1978-10-09_v13_030.pdf#page=8"],
+        "rushYards": ["https://archives.nd.edu/observer/1978-10-09_v13_030.pdf#page=8"],
+        "rushAttempts": ["https://archives.nd.edu/observer/1978-10-09_v13_030.pdf#page=8"],
+        "yardsPerRush": ["https://archives.nd.edu/observer/1978-10-09_v13_030.pdf#page=8"]
+      },
+      "date": [
+        "https://archive.lib.msu.edu/DMC/state_news/1978/state_news_19781006A.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    },
+    "stats": {
+      "home": {"totalYards": 423, "rushYards": 117},
+      "away": {
+        "totalYards": 410,
+        "passYards": 149,
+        "rushYards": 261,
+        "rushAttempts": 56,
+        "yardsPerRush": 4.7
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 14, 1978 15:40:00 GMT-0400",
+    "date": "Sat Oct 14, 1978 11:40:00 GMT-0500",
     "opponentId": "PITT",
     "score": {"away": 17, "home": 26},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 10, 0, 7], "home": [7, 0, 0, 19]},
     "coverage": ["ABC"],
     "headCoach": "Dan Devine",
-    "rankings": {"away": {"ap": 9}}
+    "rankings": {"away": {"ap": 9}},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=17"],
+      "date": [
+        "https://archives.nd.edu/observer/v13/1978-10-13_v13_034.pdf#page=9",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Oct 21, 1978 18:30:00 GMT-0400",
+    "date": "Sat Oct 21, 1978 13:30:00 GMT-0600",
     "location": {
       "city": "Colorado Springs",
       "state": "CO",
@@ -71,48 +213,194 @@
     },
     "opponentId": "AF",
     "score": {"away": 38, "home": 15},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [10, 14, 14, 0], "home": [0, 7, 0, 8]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 20}},
-    "weather": {"icon": "cloudy", "temperature": 55}
+    "weather": {"icon": "cloudy", "temperature": 55},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=22"],
+      "stats": {"totalYards": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=22"]},
+      "date": [
+        "https://en.wikipedia.org/wiki/1978_Air_Force_Falcons_football_team#Schedule",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    },
+    "stats": {"home": {"totalYards": 270}, "away": {"totalYards": 491}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Oct 28, 1978 17:30:00 GMT-0400",
+    "date": "Sat Oct 28, 1978 13:30:00 GMT-0500",
     "opponentId": "MIAMI",
     "score": {"away": 0, "home": 20},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 0], "home": [0, 7, 10, 3]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 19}},
-    "weather": {"icon": "clear-day", "temperature": 53}
+    "weather": {"icon": "clear-day", "temperature": 53},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=23"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1978-10-31_v13_039.pdf#page=12"],
+        "passYards": ["https://archives.nd.edu/observer/1978-10-31_v13_039.pdf#page=12"]
+      },
+      "date": [
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    },
+    "stats": {"home": {"totalYards": 390}, "away": {"totalYards": 123, "passYards": 18}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 04, 1978 16:50:00 GMT-0500",
+    "date": "Sat Nov 04, 1978 13:50:00 GMT-0500",
     "opponentId": "NAVY",
     "score": {"away": 7, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [0, 0, 0, 7], "home": [10, 14, 0, 3]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 15}, "away": {"ap": 11}},
-    "weather": {"icon": "clear-day", "temperature": 64}
+    "weather": {"icon": "clear-day", "temperature": 64},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=25"],
+      "stats": {
+        "totalYards": ["https://archives.nd.edu/observer/1978-11-06_v13_043.pdf#page=6"],
+        "rushYards": ["https://archives.nd.edu/observer/1978-11-06_v13_043.pdf#page=6"]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1978-11-03_v13_042.pdf#page=20",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    },
+    "stats": {"home": {"totalYards": 530, "rushYards": 375}, "away": {"totalYards": 358}}
   },
   {
     "result": "W",
     "isHomeGame": true,
-    "date": "Sat Nov 11, 1978 16:30:00 GMT-0500",
+    "date": "Sat Nov 11, 1978 13:30:00 GMT-0500",
     "opponentId": "TENN",
     "score": {"away": 14, "home": 31},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [7, 0, 0, 7], "home": [3, 3, 18, 7]},
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 14}},
-    "weather": {"icon": "cloudy", "temperature": 56}
+    "weather": {"icon": "cloudy", "temperature": 56},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=29"],
+      "stats": {
+        "firstDowns": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "thirdDownAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=18"
+        ],
+        "thirdDownConversions": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=18"
+        ],
+        "totalYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "passYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "passCompletions": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "passAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "yardsPerPass": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "interceptionsThrown": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "rushYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "rushAttempts": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "yardsPerRush": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "penalties": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "penaltyYards": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "possession": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=18"
+        ],
+        "fumblesLost": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ],
+        "fumbles": [
+          "https://utsports.com/documents/download/2022/4/22/111178_NotreDame_FinalBook.pdf#page=13",
+          "https://utsports.com/documents/download/2023/4/13/Notredame1978stats.pdf#page=2"
+        ]
+      },
+      "date": [
+        "https://archives.nd.edu/observer/1978-11-10_v13_047.pdf#page=13",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    },
+    "stats": {
+      "home": {
+        "firstDowns": 14,
+        "thirdDownAttempts": 15,
+        "thirdDownConversions": 3,
+        "totalYards": 286,
+        "passYards": 144,
+        "passCompletions": 11,
+        "passAttempts": 26,
+        "yardsPerPass": 5.5,
+        "interceptionsThrown": 0,
+        "rushYards": 142,
+        "rushAttempts": 42,
+        "yardsPerRush": 3.4,
+        "penalties": 5,
+        "penaltyYards": 45,
+        "possession": "27:54",
+        "fumblesLost": 0,
+        "fumbles": 1
+      },
+      "away": {
+        "firstDowns": 16,
+        "thirdDownAttempts": 20,
+        "thirdDownConversions": 9,
+        "totalYards": 299,
+        "passYards": 204,
+        "passCompletions": 17,
+        "passAttempts": 28,
+        "yardsPerPass": 7.3,
+        "interceptionsThrown": 3,
+        "rushYards": 95,
+        "rushAttempts": 45,
+        "yardsPerRush": 2.1,
+        "penalties": 4,
+        "penaltyYards": 29,
+        "possession": "32:06",
+        "fumblesLost": 1,
+        "fumbles": 1
+      }
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
-    "date": "Sat Nov 18, 1978 16:30:00 GMT-0500",
+    "date": "Sat Nov 18, 1978 13:30:00 GMT-0500",
     "location": {
       "city": "Atlanta",
       "state": "GA",
@@ -121,15 +409,22 @@
     },
     "opponentId": "GT",
     "score": {"away": 38, "home": 21},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 14, 7, 14], "home": [0, 7, 0, 14]},
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 10}, "home": {"ap": 20}},
-    "weather": {"icon": "clear-day", "temperature": 65}
+    "weather": {"icon": "clear-day", "temperature": 65},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=30"],
+      "date": [
+        "https://archives.nd.edu/observer/v13/1978-11-17_v13_052.pdf#page=2",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    }
   },
   {
     "result": "L",
     "isHomeGame": false,
-    "date": "Sat Nov 25, 1978 19:10:00 GMT-0500",
+    "date": "Sat Nov 25, 1978 13:10:00 GMT-0800",
     "location": {
       "city": "Los Angeles",
       "state": "CA",
@@ -138,18 +433,25 @@
     },
     "opponentId": "USC",
     "score": {"away": 25, "home": 27},
-    "linescore": {"away": [], "home": []},
+    "linescore": {"away": [3, 0, 3, 19], "home": [6, 11, 7, 3]},
     "coverage": ["ABC"],
     "headCoach": "Dan Devine",
     "rankings": {"away": {"ap": 8}, "home": {"ap": 3}},
-    "weather": {"icon": "partly-cloudy-day", "temperature": 61}
+    "weather": {"icon": "partly-cloudy-day", "temperature": 61},
+    "sources": {
+      "linescore": ["https://archives.nd.edu/Football/Football-1978s.pdf#page=35"],
+      "date": [
+        "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/208c2f53-1c78-416d-812f-b68b742c27e2/content#page=16",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    }
   },
   {
     "result": "W",
     "isHomeGame": false,
     "isBowlGame": true,
     "isNeutralSiteGame": true,
-    "date": "Mon Jan 01, 1979 17:00:00 GMT-0500",
+    "date": "Mon Jan 01, 1979 13:00:00 GMT-0600",
     "location": {
       "city": "Dallas",
       "state": "TX",
@@ -163,6 +465,90 @@
     "nickname": "Cotton Bowl",
     "headCoach": "Dan Devine",
     "rankings": {"home": {"ap": 9}, "away": {"ap": 10}},
-    "weather": {"icon": "cloudy", "temperature": 23}
+    "weather": {"icon": "cloudy", "temperature": 23},
+    "stats": {
+      "home": {
+        "firstDowns": 16,
+        "totalYards": 289,
+        "passYards": 60,
+        "passCompletions": 4,
+        "passAttempts": 13,
+        "yardsPerPass": 4.6,
+        "interceptionsThrown": 0,
+        "rushYards": 229,
+        "rushAttempts": 63,
+        "yardsPerRush": 3.6,
+        "penalties": 6,
+        "penaltyYards": 39,
+        "fumblesLost": 3,
+        "fumbles": 6
+      },
+      "away": {
+        "firstDowns": 13,
+        "totalYards": 294,
+        "passYards": 163,
+        "passCompletions": 13,
+        "passAttempts": 37,
+        "yardsPerPass": 4.4,
+        "interceptionsThrown": 4,
+        "rushYards": 131,
+        "rushAttempts": 40,
+        "yardsPerRush": 3.3,
+        "penalties": 8,
+        "penaltyYards": 74,
+        "fumblesLost": 3,
+        "fumbles": 3
+      }
+    },
+    "sources": {
+      "stats": {
+        "firstDowns": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "totalYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "passYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "passCompletions": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "passAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "yardsPerPass": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "interceptionsThrown": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "rushYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "rushAttempts": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "yardsPerRush": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "penalties": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "penaltyYards": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "fumblesLost": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ],
+        "fumbles": [
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/cottonbowl.sidearmsports.com/documents/2022/12/23/87th_Cotton_Bowl_Classic_Media_Guide.pdf#page=56"
+        ]
+      },
+      "date": [
+        "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/d6151568-22d4-4832-9f5b-35c6db373127/content#page=13",
+        "https://storage.googleapis.com/fightingirish-com/2026/07/2026-NDFB-History-And-Records.pdf#page=157"
+      ]
+    }
   }
 ]
