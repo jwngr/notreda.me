@@ -7,6 +7,7 @@ import {DEFAULT_TEAM_COLOR} from '../../lib/constants';
 import {Teams} from '../../lib/teams';
 import {GameLinescore} from '../../models/games.models';
 import {TeamId} from '../../models/teams.models';
+import theme from '../../resources/theme.json';
 import {FlexColumn, FlexRow} from '../common/Flex';
 import {YouTubeIcon} from '../common/YouTubeIcon';
 
@@ -111,9 +112,13 @@ export const Linescore: React.FC<{
     return null;
   }
 
-  const homeTeamColorStyles = {color: homeTeam.color || DEFAULT_TEAM_COLOR};
+  const homeTeamColorStyles = {
+    color: homeTeam.useBlackText ? theme.colors.black : homeTeam.color || DEFAULT_TEAM_COLOR,
+  };
 
-  const awayTeamColorStyles = {color: awayTeam.color || DEFAULT_TEAM_COLOR};
+  const awayTeamColorStyles = {
+    color: awayTeam.useBlackText ? theme.colors.black : awayTeam.color || DEFAULT_TEAM_COLOR,
+  };
 
   const totalScores = {home: 0, away: 0};
 

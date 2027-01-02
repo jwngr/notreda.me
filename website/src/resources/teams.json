@@ -1,11 +1,18 @@
 {
-  "ADRN": {"name": "Adrian", "nickname": "Bulldogs", "color": "#f4b82e", "espnId": 2003},
+  "ADRN": {
+    "name": "Adrian",
+    "nickname": "Bulldogs",
+    "color": "#f4b82e",
+    "useBlackText": true,
+    "espnId": 2003
+  },
   "AF": {"name": "Air Force", "nickname": "Falcons", "color": "#174f94", "espnId": 2005},
   "AKR": {
     "name": "Buchtel (Akron)",
     "shortName": "Buchtel",
     "nickname": "Zippers",
     "color": "#9c8d6d",
+    "useBlackText": true,
     "espnId": 2006
   },
   "ALB": {"name": "Albion", "nickname": "Britons", "color": "#471668", "espnId": 2790},
@@ -62,17 +69,29 @@
   "CLEM": {"name": "Clemson", "nickname": "Tigers", "color": "#ef6b2e", "espnId": 228},
   "CMU": {"name": "Central Michigan", "nickname": "Chippewas", "color": "#922c46", "espnId": 2117},
   "COE": {"name": "Coe", "nickname": "Kohawks", "color": "#9d0818", "espnId": 2141},
-  "COL": {"name": "Colorado", "nickname": "Buffaloes", "color": "#d6c688", "espnId": 38},
+  "COL": {
+    "name": "Colorado",
+    "nickname": "Buffaloes",
+    "color": "#d6c688",
+    "useBlackText": true,
+    "espnId": 38
+  },
   "CREI": {"name": "Creighton", "nickname": "Bluejays", "color": "#1f5fa6", "espnId": 156},
   "DART": {"name": "Dartmouth", "nickname": "Big Green", "color": "#255b30", "espnId": 159},
-  "DEP": {"name": "DePauw", "nickname": "Tigers", "color": "#fbdb4b", "espnId": 83},
+  "DEP": {
+    "name": "DePauw",
+    "nickname": "Tigers",
+    "color": "#fbdb4b",
+    "useBlackText": true,
+    "espnId": 83
+  },
   "DET": {"name": "Detroit Mercy", "nickname": "Titans", "color": "#992c34"},
   "DLS": {"name": "De La Salle", "nickname": "Green Archers", "color": "#2e6630"},
   "DRKE": {"name": "Drake", "nickname": "Bulldogs", "color": "#195399", "espnId": 2181},
   "DUKE": {"name": "Duke", "nickname": "Blue Devils", "color": "#1a5495", "espnId": 150},
   "ENG": {"name": "Englewood Tech", "nickname": "Eagles"},
   "FLA": {"name": "Florida", "nickname": "Gators", "color": "#e35537", "espnId": 57},
-  "FRA": {"name": "Franklin", "nickname": "Grizzlies", "color": "#fbdc4b"},
+  "FRA": {"name": "Franklin", "nickname": "Grizzlies", "color": "#fbdc4b", "useBlackText": true},
   "FSU": {
     "name": "Florida State",
     "shortName": "Florida St",
@@ -82,7 +101,13 @@
   },
   "GOSH": {"name": "Goshen", "nickname": "Maple Leafs", "color": "#561d87"},
   "GRTLK": {"name": "Great Lakes Navy", "shortName": "Great Lakes", "nickname": "Bluejackets"},
-  "GT": {"name": "Georgia Tech", "nickname": "Yellow Jackets", "color": "#b79a71", "espnId": 59},
+  "GT": {
+    "name": "Georgia Tech",
+    "nickname": "Yellow Jackets",
+    "color": "#b79a71",
+    "useBlackText": true,
+    "espnId": 59
+  },
   "HARP": {"name": "Harvard Prep", "nickname": "Hurricanes", "color": "#d40028"},
   "HASK": {"name": "Haskell", "nickname": "Indians", "color": "#48206d"},
   "HAW": {"name": "Hawaii", "nickname": "Rainbow Warriors", "color": "#27583b", "espnId": 62},
@@ -94,7 +119,13 @@
   "IND": {"name": "Indiana", "nickname": "Hoosiers", "color": "#741e1c", "espnId": 84},
   "INDAR": {"name": "Indianapolis Artillery", "shortName": "Indy Artillery"},
   "IO-PF": {"name": "Iowa Pre-Flight", "nickname": "Seahawks"},
-  "IOWA": {"name": "Iowa", "nickname": "Hawkeyes", "color": "#f9cb46", "espnId": 2294},
+  "IOWA": {
+    "name": "Iowa",
+    "nickname": "Hawkeyes",
+    "color": "#f9cb46",
+    "useBlackText": true,
+    "espnId": 2294
+  },
   "ISU": {"name": "Iowa State", "nickname": "Cyclones", "color": "#83152e", "espnId": 66},
   "KAL": {"name": "Kalamazoo", "nickname": "Fighting Hornets", "color": "#de6e37"},
   "KENT": {
@@ -104,7 +135,7 @@
     "color": "#003976",
     "espnId": 2309
   },
-  "KNOX": {"name": "Knox", "nickname": "Prairie Fire", "color": "#eeab41"},
+  "KNOX": {"name": "Knox", "nickname": "Prairie Fire", "color": "#eeab41", "useBlackText": true},
   "KU": {"name": "Kansas", "nickname": "Jayhawks", "color": "#256aad", "espnId": 2305},
   "LIL": {
     "name": "Loyola (Chicago)",
@@ -129,7 +160,13 @@
   "MICH": {"name": "Michigan", "nickname": "Wolverines", "color": "#00245d", "espnId": 130},
   "MINN": {"name": "Minnesota", "nickname": "Golden Gophers", "color": "#813043", "espnId": 135},
   "MISS": {"name": "Ole Miss", "nickname": "Rebels", "color": "#bd241c", "espnId": 145},
-  "MIZ": {"name": "Missouri", "nickname": "Tigers", "color": "#e4b040", "espnId": 142},
+  "MIZ": {
+    "name": "Missouri",
+    "nickname": "Tigers",
+    "color": "#e4b040",
+    "useBlackText": true,
+    "espnId": 142
+  },
   "MIZ-O": {"name": "Missouri Osteopaths", "shortName": "Missouri Osteo"},
   "MORN": {"name": "Morningside", "nickname": "Mustangs", "color": "#701011"},
   "MORR": {"name": "Morris Harvey", "nickname": "Golden Eagles", "color": "#962c4c"},
@@ -142,7 +179,13 @@
     "espnId": 127
   },
   "MTU": {"name": "Mount Union", "nickname": "Purple Raiders", "color": "#652d8a"},
-  "NAVY": {"name": "Navy", "nickname": "Midshipmen", "color": "#b3a580", "espnId": 2426},
+  "NAVY": {
+    "name": "Navy",
+    "nickname": "Midshipmen",
+    "color": "#b3a580",
+    "useBlackText": true,
+    "espnId": 2426
+  },
   "NCST": {"name": "NC State", "nickname": "Wolfpack", "color": "#d14746", "espnId": 152},
   "ND": {"name": "Notre Dame", "nickname": "Fighting Irish", "color": "#2a8c5f", "espnId": 87},
   "NDHS": {
@@ -186,7 +229,13 @@
   "PITT": {"name": "Pittsburgh", "nickname": "Panthers", "color": "#10233d", "espnId": 221},
   "PRIN": {"name": "Princeton", "nickname": "Tigers", "color": "#ef5d2b", "espnId": 163},
   "PSU": {"name": "Penn State", "nickname": "Nittany Lions", "color": "#0a2f5f", "espnId": 213},
-  "PUR": {"name": "Purdue", "nickname": "Boilermakers", "color": "#d2bf9a", "espnId": 2509},
+  "PUR": {
+    "name": "Purdue",
+    "nickname": "Boilermakers",
+    "color": "#d2bf9a",
+    "useBlackText": true,
+    "espnId": 2509
+  },
   "RICE": {"name": "Rice", "nickname": "Owls", "color": "#0f3d73", "espnId": 242},
   "ROSE": {"name": "Rose Poly", "nickname": "Fighting Engineers", "color": "#7e0000"},
   "RUSH": {"name": "Rush Medical", "shortName": "Rush Med", "color": "#006a38"},
@@ -232,7 +281,13 @@
     "espnId": 2634
   },
   "TEX": {"name": "Texas", "nickname": "Longhorns", "color": "#d37335", "espnId": 251},
-  "TOL": {"name": "Toledo", "nickname": "Rockets", "color": "#fad22a", "espnId": 2649},
+  "TOL": {
+    "name": "Toledo",
+    "nickname": "Rockets",
+    "color": "#fad22a",
+    "useBlackText": true,
+    "espnId": 2649
+  },
   "TOLAA": {"name": "Toledo Athletic Association", "shortName": "Toledo Athl"},
   "TULN": {"name": "Tulane", "nickname": "Green Wave", "color": "#29644b", "espnId": 2655},
   "TULSA": {"name": "Tulsa", "nickname": "Golden Hurricane", "color": "#c2333f", "espnId": 202},
@@ -271,7 +326,13 @@
     "espnId": 2686
   },
   "WAB": {"name": "Wabash", "nickname": "Little Giants", "color": "#ee1b2c", "espnId": 89},
-  "WAKE": {"name": "Wake Forest", "nickname": "Demon Deacons", "color": "#A99E73", "espnId": 154},
+  "WAKE": {
+    "name": "Wake Forest",
+    "nickname": "Demon Deacons",
+    "color": "#A99E73",
+    "useBlackText": true,
+    "espnId": 154
+  },
   "WASH": {"name": "Washington", "nickname": "Huskies", "color": "#2a3261", "espnId": 264},
   "WASHU": {
     "name": "Washington University",
